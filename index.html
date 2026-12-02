@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Silmarilion Indeks | Tolkinov Vodič kroz Likove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-content">
+        <h1 class="app-title">Silmarilion</h1>
+        <p class="app-subtitle">Interaktivni indeks i rodoslov likova</p>
+      </div>
+    </header>
+
+    <!-- Pretraga i Filteri -->
+    <section class="search-section">
+      <div class="search-box-wrapper">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input 
+          type="search" 
+          id="search-input" 
+          class="search-input" 
+          placeholder="Pretraži po imenu, alijasu (npr. Tingol, Gortaur)..." 
+          autocomplete="off" 
+          spellcheck="false"
+        >
+        <button id="clear-search-btn" class="clear-btn" aria-label="Očisti pretragu" hidden>&times;</button>
+      </div>
+
+      <!-- Filter po vrsti/rasi -->
+      <div class="filter-pills" id="filter-pills">
+        <button class="pill active" data-filter="all">Svi</button>
+        <button class="pill" data-filter="Vala">Valari</button>
+        <button class="pill" data-filter="Maja">Majari</button>
+        <button class="pill" data-filter="Vilovnjak">Vilovnjaci</button>
+      </div>
+
+      <!-- Padajući meni / instant rezultati pretrage -->
+      <div id="search-results" class="search-results-dropdown" hidden></div>
+    </section>
+
+    <!-- Glavni prikaz karaktera -->
+    <main class="main-content">
+      <!-- Stanje kada nema izabranog lika -->
+      <div id="empty-state" class="empty-state">
+        <div class="empty-icon">📖</div>
+        <h2>Pretražite likove Arde</h2>
+        <p>Unesite ime ili alijas u pretragu iznad, ili kliknite na neki od predloženih karaktera:</p>
+        <div class="quick-chips" id="quick-chips">
+          <!-- Dinamički popunjeno -->
+        </div>
+      </div>
+
+      <!-- Kartica detalja izabranog lika -->
+      <article id="character-card" class="character-card" hidden>
+        <div class="card-header">
+          <div class="title-group">
+            <h2 id="char-name" class="char-name"></h2>
+            <div id="char-original-name" class="char-original-name"></div>
+          </div>
+          <button id="close-card-btn" class="close-card-btn" title="Povratak na početak" aria-label="Zatvori karticu">&times;</button>
+        </div>
+
+        <!-- Oznake / Tagovi -->
+        <div class="meta-badges" id="char-badges">
+          <span id="badge-race" class="badge badge-race"></span>
+          <span id="badge-house" class="badge badge-house"></span>
+          <span id="badge-gender" class="badge badge-gender"></span>
+        </div>
+
+        <!-- Alijasi -->
+        <div class="aliases-section" id="char-aliases-section">
+          <span class="section-label">Poznat i kao:</span>
+          <div id="char-aliases" class="alias-tags"></div>
+        </div>
+
+        <!-- Porodica i veze -->
+        <section class="family-section">
+          <h3 class="section-heading">Rodoslov i veze</h3>
+          <div class="family-grid">
+            <div class="family-node">
+              <span class="node-label">Otac</span>
+              <div id="char-father" class="node-value">-</div>
+            </div>
+            <div class="family-node">
+              <span class="node-label">Majka</span>
+              <div id="char-mother" class="node-value">-</div>
+            </div>
+            <div class="family-node">
+              <span class="node-label">Supružnik / Partner</span>
+              <div id="char-spouse" class="node-value">-</div>
+            </div>
+            <div class="family-node family-node-full">
+              <span class="node-label">Deca</span>
+              <div id="char-children" class="node-value node-children-list">-</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Opis -->
+        <section class="description-section">
+          <h3 class="section-heading">Biografija i uloga</h3>
+          <p id="char-description" class="char-description"></p>
+        </section>
+
+        <!-- Navigaciona traka unutar kartice -->
+        <div class="card-footer">
+          <button id="back-nav-btn" class="nav-btn" hidden>&larr; Prethodni lik</button>
+          <span id="history-trail" class="history-trail"></span>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
