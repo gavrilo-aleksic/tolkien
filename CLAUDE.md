@@ -10,7 +10,9 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
 - **Biblioteke**: **ZABRANJENO** korišćenje eksternih biblioteka, frejmvorka ili bundlera (bez React-a, Vue-a, jQuery-ja, Tailwind-a, Webpack-a itd.).
 - **Arhitektura**: Čista statička web aplikacija prilagođena za rad preko `live-server`-a i za direktan hosting na **GitHub Pages**.
 - **Baza podataka**: Isključivo statički JSON fajl (`characters.json`).
-- **⛔ `characters.json` SE NIKADA NE MENJA**: Claude ne sme da menja, preformatira, migrira niti briše `characters.json` — nikada, ni delimično. Bazu uređuje isključivo autor. Ako izmena koda zahteva promenu podataka ili šeme, predloži je korisniku, a kod napiši tako da radi sa postojećim podacima.
+- **Podela zaduženja**:
+  - **Claude model**: Održava, refaktoriše i programira frontend kod (`index.html`, `style.css`, `app.js`). Ne menja JSON bazu ručno.
+  - **Asistent**: Isključivo kreira, proširuje i ažurira JSON baze podataka (`characters.json`, `locations.json`...). Ne menja frontend kod nakon ovog podešavanja.
 
 ---
 
@@ -25,13 +27,10 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
    - Parsira format linkova u opisima: `(PRIKAZANI_TEKST)[ID_ENTITETA]` u interaktivne HTML dugmiće.
    - Normalizuje tekst za pretragu (uklanjanje kvačica `č, ć, š, ž, đ` i dijakritika).
    - Sanitizuje HTML (`escapeHTML`).
-3. **`EntityRepository` (SRP & DIP)**:
+3. **`CharacterRepository` (SRP & DIP)**:
    - Učitava `characters.json` preko `fetch()`.
    - Indeksira entitete u `Map` po `id` za pristup u $O(1)$ vremenu.
-   - Pri učitavanju jednom pravi normalizovani indeks pretrage (ime, izvorno ime, alijasi).
-   - Rangira rezultate: tačno poklapanje → počinje sa → počinje reč → sadrži.
-   - Filtrira po grupi rase: deo polja `race` pre zagrade (`"Vilovnjak (Noldor)"` → `"Vilovnjak"`).
-   - Tip entiteta čita iz opcionog polja `type` (`character` | `place` | `group`); podrazumevano `character`.
+   - Sadrži logiku filtriranja po rasama i pretrage (ime, izvorno ime, alijasi).
 4. **`Router` (SRP)**:
    - Sinhronizuje stanje sa `URLSearchParams` (`?char=<id>&inspect=<id>`).
    - Osluškuje `window.addEventListener('popstate')` kako bi podržao Back/Forward dugmad u browseru.
@@ -59,8 +58,6 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
 - **Pretraga umesto beskonačnih listi**:
   - Nema beskonačnog skrolovanja svih 300+ unosa.
   - Pretraga prikazuje do najviše 8 najrelevantnijih rezultata u instant padajućem meniju.
-  - Filter dugmad se generišu iz grupa rasa u bazi. Izabran filter bez upita prikazuje likove te grupe.
-  - Rezultati su dostupni tastaturom (strelice, Enter, Escape) i imaju ARIA combobox/listbox uloge.
 - **Desni panel (Slide-over drawer)**:
   - Klik na bilo koji entitet u opisu `(tekst)[id]` ili rođaka u traci otvara desni panel sa brzim uvidom.
   - Panel ima dugme `Otvori kao glavni profil →` koje promoviše taj lik u glavni prikaz.
@@ -84,7 +81,10 @@ Svaki karakter u `characters.json` mora strogo poštovati sledeću strukturu:
   "mother": "id_majke_ili_null",
   "spouse": "id_supruznika_ili_null",
   "children": ["id_deteta_1", "id_deteta_2"],
-  "description": "Najviše 7-10 rečenica sa sažetom biografijom i ulogom u predanju."
+  "description": "Najviše 7-10 rečenica sa sažetom biografijom i ulogom u predanju.",
+  "warnings": [
+    "Opciona napomena o kanonskim neslaganjima, alternativnim rodoslovima ili nejasnoćama između Silmariliona i Nedovršenih priča"
+  ]
 }
 ```
 
@@ -94,19 +94,11 @@ Svaki karakter u `characters.json` mora strogo poštovati sledeću strukturu:
 3. **Linkovanje u opisu**: Koristiti sintaksu `(PRIKAZANI_TEKST)[ID_LINKA]`.
    - Primer: `...i zakoniti vladar čitave (Arde)[arda]. On je (Iluvatarov)[eru_iluvatar] najdraži stvor i (Melkorov)[melkor] brat...`
    - Prikazani tekst može biti u bilo kom padežu, dok ID uvek pokazuje na tačan `id` iz baze.
+4. **Polje `warnings` (opciono)**: Koristi se isključivo kada postoje kanonske dileme ili varijacije među Tolkinovim tekstovima (npr. rodoslov Gil-galada, Orodret kao brat ili sin Angroda, sudbina Amroda u Losgaru itd.). Frontend može prikazati ovu diskretnu napomenu ako polje postoji.
 
 ---
 
-## 5. Skaliranje i Hosting
-
-- **Obim baze**: Baza će narasti na više stotina unosa, i to ne samo likova već i **mesta** (npr. `arda`, `valinor`) i drugih entiteta. Kod i struktura podataka moraju to podržati bez prepravki.
-- **Hosting**: Aplikacija se hostuje na **GitHub Pages** — nema servera, nema server-side rutiranja ni build koraka.
-  - Sve putanje moraju biti relativne (`./characters.json`), jer sajt radi pod podputanjom (`/<repo>/`).
-  - Rutiranje ostaje preko query parametara (`?char=...`), jer GitHub Pages ne podržava SPA rewrite pravila.
-
----
-
-## 6. Pokretanje i Razvoj
+## 5. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:
@@ -116,11 +108,3 @@ python3 -m http.server 8000
 ```
 
 Otvoriti u pregledaču: `http://localhost:8080` (ili odgovarajući port).
-
-```bash
-# Provera baze (samo čita characters.json, nikad ga ne menja):
-node tools/validate.mjs characters.json
-```
-
-- **Greške** (prekidaju GitHub Action): duplikat `id`, nedostajuća obavezna polja, pogrešni tipovi, nerecipročne veze roditelj ↔ dete.
-- **Upozorenja**: linkovi i rodbina koji pokazuju na `id` koji još ne postoji u bazi, i jednostrani supružnici (npr. Finve je imao dve supruge).
