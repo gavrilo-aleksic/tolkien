@@ -9,12 +9,13 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
 - **Frontend**: Isključivo **Vanilla HTML5, CSS3 i moderni JavaScript (ES6+)**.
 - **Biblioteke**: **ZABRANJENO** korišćenje eksternih biblioteka, frejmvorka ili bundlera (bez React-a, Vue-a, jQuery-ja, Tailwind-a, Webpack-a itd.).
 - **Arhitektura**: Čista statička web aplikacija prilagođena za rad preko `live-server`-a i za direktan hosting na **GitHub Pages**.
-- **Baze podataka**: Isključivo dva statička JSON fajla:
-  - `characters.json` — Glavna i jedina baza likova (duplikat `silmarillion_characters.json` je trajno obrisan).
-  - `locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
-- **Podela zaduženja**:
-  - **Claude model**: Održava, refaktoriše i programira frontend kod (`index.html`, `style.css`, `app.js`). Ne menja JSON bazu ručno.
-  - **Asistent**: Isključivo kreira, proširuje i ažurira JSON baze podataka (`characters.json`, `locations.json`...). Ne menja frontend kod nakon ovog podešavanja.
+- **Baze podataka**: Statički JSON fajlovi u folderu `db/`:
+  - `db/characters.json` — Glavna baza likova (duplikat `silmarillion_characters.json` je trajno obrisan).
+  - `db/races.json` — Zasebna baza za rase, narode i redove bića (Sivi Vilovnjaci / Sindari, Noldori, Edajni, Majari, Valari, Enti, Hobiti itd.).
+  - `db/locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
+- **Podela zaduženja (STRIKTNO PRAVILO)**:
+  - **Claude model (Programer)**: Održava, refaktoriše i programira isključivo frontend kod (`index.html`, `style.css`, `app.js`). **STROGO ZABRANJENO: Claude model NE SME da menja, prepisuje niti dopunjuje JSON fajlove u folderu `db/` (`characters.json`, `races.json`, `locations.json`)**. Ove fajlove Claude sme samo da učitava i čita preko `fetch()` u frontend kodu.
+  - **Asistent**: Isključivo kreira, proširuje i održava sadržaj u JSON bazama podataka u folderu `db/`. Ne menja frontend kod nakon inicijalnog podešavanja.
 
 ---
 
@@ -63,10 +64,6 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
 - **Desni panel (Slide-over drawer)**:
   - Klik na bilo koji entitet u opisu `(tekst)[id]` ili rođaka u traci otvara desni panel sa brzim uvidom.
   - Panel ima dugme `Otvori kao glavni profil →` koje promoviše taj lik u glavni prikaz.
-  - Klik na bilo koji link ili rođaka **unutar** panela zatvara panel i otvara taj lik kao glavni profil (ne otvara novi panel).
-- **Prethodni / Sledeći**:
-  - Na dnu kartice, ispod opisa, dugmad `← Prethodni` i `Sledeći →` vode na prethodni/sledeći unos po redosledu u `characters.json`.
-  - Na prvom unosu `Prethodni` je onemogućen, na poslednjem `Sledeći` (bez kružnog prelaza).
 
 ---
 
@@ -127,7 +124,28 @@ Geografski pojmovi se čuvaju u zasebnom fajlu `locations.json` i prate sledeću
 
 ---
 
-## 6. Pokretanje i Razvoj
+## 6. Format i Konvencije za Rase i Narode (`races.json`)
+
+Pojmovi koji se odnose na rase, narode, redove bića i vilovnjačke podele (npr. Sivi Vilovnjaci / Sindari, Noldori, Edajni, Majari, Valari, Enti, Hobiti...) čuvaju se u zasebnom fajlu `races.json`:
+
+```json
+{
+  "id": "jedinstveni_string_id",
+  "name": "Ime rase / naroda na srpskom (npr. Sivi Vilovnjaci)",
+  "name_original": "Izvorno ime (npr. Sindar)",
+  "aliases": ["Druga imena", "Sinonimi", "Nazivi na drugim jezicima"],
+  "description": "Opis rase, poreklo, jezik i uloga u predanju sa sintaksom (TEKST)[ID_ENTITETA].",
+  "warnings": [
+    "Opciona napomena o varijacijama ili terminološkim nedoumicama"
+  ]
+}
+```
+
+> **VAŽNA NAPOMENA ZA CLAUDE:** Claude model **NE SME** da menja sadržaj ovog fajla (`races.json`). Tvoj programerski zadatak je isključivo da prilagodiš frontend (`app.js`, `index.html`) tako da učitava i prikazuje podatke iz njega (npr. kada korisnik klikne na link rase u biografiji ili u desnom panelu).
+
+---
+
+## 7. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:

@@ -695,6 +695,10 @@ body {
   border-color: var(--gold);
 }
 
+.random-btn {
+  margin-top: 8px;
+}
+
 .nav-btn:disabled {
   opacity: 0.4;
   cursor: default;

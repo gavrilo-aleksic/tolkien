@@ -1,0 +1,179 @@
+[
+  {
+    "id": "ainuri",
+    "name": "Ainuri",
+    "name_original": "Ainur",
+    "aliases": [
+      "Sveti",
+      "Božanski duhovi",
+      "Prvorođeni iz Eruove misli"
+    ],
+    "description": "Ainuri su sveta, besmrtna duhovna bića koja je (Eru Iluvatar)[eru_iluvatar] stvorio iz svojih misli pre postanka Vremena i materijalnog sveta. Pred njih je izneo Veliku Muziku kroz koju su u viziji začeli postojanje sveta. Oni među njima koji su poželeli da ostvare tu viziju sišli su u stvoreni univerzum kako bi ga uredili za dolazak Dece Iluvatara. U samom svetu podeljeni su na dva reda: silnije (Valare)[valari] i njihove pomoćnike (Majare)[majari]. Najmoćniji od svih Ainura bio je (Melkor)[melkor], koji je uneo nesklad u Muziku i postao izvor svakog zla."
+  },
+  {
+    "id": "valari",
+    "name": "Valari",
+    "name_original": "Valar",
+    "aliases": [
+      "Sile Arde",
+      "Gospodari Zapada",
+      "Kraljevi Valinora"
+    ],
+    "description": "Valari (u jednini Vala za muške, Valijera za ženske) jesu četrnaest najuzvišenijih i najmoćnijih (Ainura)[ainuri] koji su sišli u svet da njime upravljaju. Njihov zakoniti predvodnik je (Manve)[manwe], a prebivaju u blaženoj zemlji (Valinoru)[valinor] na zapadnom kontinentu Amanu. Svaki Vala upravlja određenim delom tvorevine: vodama (Ulma)[ulmo], zemljom i zanatima (Aulea)[aule], zvezdama (Varde)[varda], rastinjem (Javane)[javana] ili sudovima mrtvih (Mandosa)[namo_mandos]. Petnaesti među njima bio je (Melkor)[melkor], koji je zbog pobune i oholosti izbrisan iz njihovog broja i nazvan Morgot."
+  },
+  {
+    "id": "majari",
+    "name": "Majari",
+    "name_original": "Maiar",
+    "aliases": [
+      "Niži božanski duhovi",
+      "Narod Valara"
+    ],
+    "description": "Majari su božanski duhovi istog porekla kao i (Valari)[valari], ali manjeg ranga i moći. U Valinoru služe kao pomoćnici, učenici i glasnici Velikih Sila. Među najistaknutijim Majarima su (Eonve)[eonve] (Manveov štitonoša), (Ose)[ose] i (Uinen)[uinen] (gospodari mora), te (Melijana)[melijana] koja je sišla u Belerijand i venčala se sa kraljem (Tingolom)[tingol]. Pojedine Majare je (Melkor)[melkor] zaveo u tamu, uključujući (Saurona)[mairon_sauron] i Balroge predvođene (Gotmogom)[gotmog]. U Trećem dobu petorica Majara poslata su u Srednju zemlju u telima staraca kao čarobnjaci Istari, među kojima su (Gandalf)[gandalf], (Saruman)[saruman] i (Radagast)[radagast]."
+  },
+  {
+    "id": "eldari",
+    "name": "Eldari",
+    "name_original": "Eldar",
+    "aliases": [
+      "Narod Zvezda",
+      "Zapadni Vilovnjaci"
+    ],
+    "description": "Eldari (Narod Zvezda) jeste naziv koji je Vala (Orome)[orome] podario svim Vilovnjacima pri njihovom buđenju kraj jezera Kuivijenon pod zvezdama. Kasnije se ovaj naziv odnosio na ona tri vilovnjačka naroda koja su prihvatila poziv Valara i krenula na Veliko putovanje ka Zapadu: (Vanjare)[vanjari], (Noldore)[noldori] i (Telere)[teleri]. Oni Vilovnjaci koji su odbili poziv i ostali u mraku Srednje zemlje nazvani su Avari (Nevoljni). Eldari su stekli najvišu mudrost, umetnost i lepotu podučavani od samih Valara u Amanu."
+  },
+  {
+    "id": "vanjari",
+    "name": "Vanjari",
+    "name_original": "Vanyar",
+    "aliases": [
+      "Plavokosi Vilovnjaci",
+      "Prvi Rod",
+      "Svetli Vilovnjaci"
+    ],
+    "description": "Vanjari su prvi, najplemenitiji i najmudriji od tri roda (Eldara)[eldari]. Njihov uzvišeni kralj bio je (Ingve)[ingve], priznat za Vrhovnog Kralja svih Vilovnjaka na svetu. Odlikovali su se zlatno-plavom kosom i neizmernom odanošću (Manveu)[manwe] i (Vardi)[varda], u čijoj su blizini živeli na planini Tanikvetil. Svi do jednog su prešli more u Valinor i nikada se nisu vraćali u Srednju zemlju, osim u Ratu Besnih kada su predvodili vojsku Zapada protiv Morgota. Iz njihovog roda poticala je (Indis)[indis], druga supruga kralja (Finvea)[finve]."
+  },
+  {
+    "id": "noldori",
+    "name": "Noldori",
+    "name_original": "Noldor",
+    "aliases": [
+      "Dubokoumni Vilovnjaci",
+      "Drugi Rod",
+      "Gnjurci za Znanjem",
+      "Kovači"
+    ],
+    "race": null,
+    "description": "Noldori (Dubokoumni ili Učeni) bili su drugi rod (Eldara)[eldari] koji je na Zapad doveo kralj (Finve)[finve]. Bili su najobdareniji u nauci, zanatima, kovanju i obradi dragog kamenja, čemu ih je podučio lično Vala (Aule)[aule]. Iz ovog roda potekao je (Feanor)[feanor], koji je stvorio tri (Silmarila)[silmarili]. Zbog Morgotove krađe Silmarila i ubistva Finvea, Noldori su podigli pobunu, počinili Prvo Rodoubijanje u Alkvalondeu i pobegli u Srednju zemlju pod Kletvom Mandosa. Tamo su osnovali velika kraljevstva i vodili vekovne tragične ratove protiv (Melkora)[melkor]."
+  },
+  {
+    "id": "teleri",
+    "name": "Teleri",
+    "name_original": "Teleri",
+    "aliases": [
+      "Treći Rod",
+      "Vilovnjaci Mora",
+      "Pomorci"
+    ],
+    "description": "Teleri (Poslednji ili Oni koji Oklevaju) bili su treći i najbrojniji rod (Eldara)[eldari] koji je krenuo na Veliko putovanje pod vođstvom braće (Elvea)[tingol] i (Olvea)[olve]. Bili su zaljubljeni u vodu, pesmu i vetar, a Maja (Ose)[ose] ih je podučio muzici mora. Mnogi Teleri su oklevali na putu: oni koji su prešli more sa Olveom sagradili su luku labudovih brodova (Alkvalonde)[alkvalonde] u Valinoru, dok su oni koji su ostali u Belerijandu u potrazi za nestalim Elveom postali poznati kao (Sindari)[sindari] (Sivi Vilovnjaci)."
+  },
+  {
+    "id": "sindari",
+    "name": "Sivi Vilovnjaci",
+    "name_original": "Sindar",
+    "aliases": [
+      "Sindari",
+      "Sivi Narod",
+      "Narod Sumraka",
+      "Vilovnjaci Belerijanda"
+    ],
+    "description": "Sivi Vilovnjaci (Sindari) jesu oni (Teleri)[teleri] koji nisu otplovili preko mora u Valinor, već su ostali u šumama i na obalama Belerijanda. Njihov gospodar bio je Elu (Tingol)[tingol], koji je sa Majom (Melijanom)[melijana] osnovao zaštićeno šumsko kraljevstvo (Dorijat)[dorijat]. Iako nisu videli Svetlost Drveća Valinora, pod Melijaninom i Tingolovom mudrošću Sindari su postali najuzvišeniji i najmoćniji među Vilovnjacima Srednje zemlje. Govorili su sindarinskim jezikom, koji je postao opšti jezik svih Vilovnjaka i Edajna u Belerijandu."
+  },
+  {
+    "id": "edajni",
+    "name": "Edajni",
+    "name_original": "Edain",
+    "aliases": [
+      "Tri Kuće Ljudi",
+      "Vilovnjački Prijatelji",
+      "Atani"
+    ],
+    "description": "Edajni (od sindarinske reči za 'Ljude' ili 'Drugorođene') bio je počasni naziv za one Ljude koji su u Prvom dobu prvi prešli Plave planine i ušli u savez sa (Eldarima)[eldari] protiv Morgota. Delili su se na Tri Kuće: Prvu Kuću (Beorovu)[beor], Drugu Kuću (Haletinu)[haleta] i Treću Kuću (Hadorovu)[hador]. Zbog njihove vernosti, patnji i junaštva u borbi protiv tame, Valari su preživelim Edajnima nakon Rata Besnih podarili novo ostrvo Numenor i produžen životni vek, od kojih su nastali Numenorejci."
+  },
+  {
+    "id": "dunedajni",
+    "name": "Dúnedaini",
+    "name_original": "Dúnedain",
+    "aliases": [
+      "Ljudi sa Zapada",
+      "Numenorejci",
+      "Kraljevski rod"
+    ],
+    "description": "Dúnedaini (Ljudi sa Zapada) jesu potomci onih (Edajna)[edajni] koji su na početku Drugog doba naselili ostrvo Numenor pod vođstvom kralja (Elrosa)[elros]. Bili su obdareni stasom, mudrošću i životnim vekom koji je višestruko premašivao ostale Ljude. Nakon pada i Potapanja Numenora, Verni Dúnedaini pod vođstvom (Elendila)[elendil] osnovali su kraljevstva Arnor na severu i Gondor na jugu Srednje zemlje. Preko ove loze očuvano je kraljevsko nasleđe sve do kralja (Aragorna)[aragorn] Elesara."
+  },
+  {
+    "id": "patuljci",
+    "name": "Patuljci",
+    "name_original": "Naugrim (Khazâd)",
+    "aliases": [
+      "Naugrimi",
+      "Kazadi",
+      "Gonhirimi",
+      "Gospodari Kamena"
+    ],
+    "description": "Patuljci su rasa koju je u tajnosti stvorio Vala (Aule)[aule] iz nestrpljenja pre buđenja Vilovnjaka. Iluvatar im je udelio milost i udahnuo istinski život, odredivši da se probude tek nakon Prvorođenih. Odlikuju se niskim, zbijenim i snažnim stasom, neizmernom izdržljivošću, gustom bradom i ljubavlju prema kamenu, metalima i rudarstvu. U Prvom dobu njihovi slavni gradovi u Plavim planinama bili su Nogrod i Belegost, a u kasnijim dobima Kazad-dum (Morija) i Erebor pod Samotnom planinom."
+  },
+  {
+    "id": "enti",
+    "name": "Enti",
+    "name_original": "Onodrim (Ents)",
+    "aliases": [
+      "Pastiri Drveća",
+      "Onodrimi"
+    ],
+    "description": "Enti su drevna rasa divovskih čuvara šuma, koje je stvorio Iluvatar na molbu Valijere (Javane)[javana] kako bi zaštitila drveće od sekira Patuljaka i Ljudi. Izgledom podsećaju na živo, koračajuće drveće različitih vrsta, izuzetno su spori u govoru i promišljanju, ali poseduju strahovitu fizičku snagu kojom mogu drobiti stene. Najstariji među njima bio je (Drvobrad)[drvobrad]. U Trećem dobu postali su usamljeni i tužni narod jer su njihove saputnice Ent-žene nestale u davnim ratovima."
+  },
+  {
+    "id": "hobiti",
+    "name": "Hobiti",
+    "name_original": "Hobbits (Halflings)",
+    "aliases": [
+      "Polutani",
+      "Perianati",
+      "Mali Narod"
+    ],
+    "description": "Hobiti (Polutani) jesu skrovit i miroljubiv ogranak ljudskog roda, prosečne visine između tri i četiri stope. Odlikuju se dlakavim stopalima sa tvrdim đonovima zbog kojih ne nose obuću, ljubavlju prema mirnom životu, dobroj hrani, baštovanstvu i duvanu. Delili su se na tri plemena: Harfute, Šturove i Falohide. Nastanili su se u plodnom Okrugu u Trećem dobu. Uprkos skromnosti, posedovali su skrivenu unutrašnju otpornost na zlo, zbog čega su (Bilbo)[bilbo], (Frodo)[frodo] i (Sem)[sem] odigrali presudnu ulogu u sudbini Srednje zemlje."
+  },
+  {
+    "id": "orci",
+    "name": "Orci",
+    "name_original": "Orcs (Yrch)",
+    "aliases": [
+      "Goblini",
+      "Irh",
+      "Vojnici Tame"
+    ],
+    "description": "Orci su zla i unakažena bića koja je (Melkor)[melkor] stvorio u pradavna vremena u Utumnu izrugivanjem i mučenjem zarobljenih Vilovnjaka pre prvog izlaska Sunca. Bili su slepo potčinjeni volji Mračnog Gospodara i njegovog naslednika (Saurona)[mairon_sauron], mrzeći sve lepo i svetlo, a naročito Sunce. Služili su kao udarna pešadija u svim ratovima protiv Vilovnjaka i Ljudi. U Trećem dobu (Saruman)[saruman] i Sauron stvorili su Uruk-haie, krupniju i nemilosrdniju podvrstu orka koja je mogla neometano da maršira po dnevnoj svetlosti."
+  },
+  {
+    "id": "balrozi",
+    "name": "Balrozi",
+    "name_original": "Valaraukar (Balrogs)",
+    "aliases": [
+      "Demoni Vatre",
+      "Valaraukari",
+      "Bičevi Tame"
+    ],
+    "description": "Balrozi (na kvenijskom Valaraukari, 'Bičevi Moći') bili su vatreni demoni, prvobitno (Majari)[majari] koje je (Melkor)[melkor] privukao na svoju stranu u pradavnim danima. Njihova tela bila su satkana od crne senke i ognja, naoružani vatrenim bičevima i plamenim mačevima. Njihov vrhovni vođa bio je (Gotmog)[gotmog], Gospodar Balroga. Većina ih je uništena u Ratu Besnih, ali su pojedini pobegli i zaspali u najdubljim korenima sveta, poput Zla iz Durinovog Ponora koga su Patuljci probudili u Moriji i koga je ubio (Gandalf)[gandalf]."
+  },
+  {
+    "id": "zmajevi",
+    "name": "Zmajevi",
+    "name_original": "Urulóki (Dragons)",
+    "aliases": [
+      "Uruloki",
+      "Guje iz Angbanda",
+      "Vatreni zmajevi"
+    ],
+    "description": "Zmajevi (Uruloki) bili su najstrašnije nemani koje je (Melkor)[melkor] uzgojio u tmini Angbanda tokom opsada Belerijanda. Prvi među njima bio je bezkrili (Glaurung)[glaurung], Otac Zmajeva, koji je sejao oganj i hipnotisao žrtve. U Ratu Besnih Morgot je oslobodio eskadrilu krilatih zmajeva predvođenu divovskim (Ankalagonom)[ankalagon] Crnim. Ovi inteligentni, pohlepni i oholi stvorovi voleli su da otimaju zlato i dragulje, a njihov poslednji veliki predstavnik u Trećem dobu bio je (Smaug)[smaug] koji je opustošio Erebor."
+  }
+]

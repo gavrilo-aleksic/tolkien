@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 
-const file = process.argv[2] || 'characters.json';
+const file = process.argv[2] || 'db/characters.json';
 const LINK_PATTERN = /\(([^)]+)\)\[([^\]]+)\]/g;
 const ID_PATTERN = /^[a-z0-9_]+$/;
 const TYPES = ['character', 'place', 'group'];

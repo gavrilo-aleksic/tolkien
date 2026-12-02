@@ -16,8 +16,13 @@
   const TYPE_LABELS = {
     character: 'Lik',
     place: 'Mesto',
-    group: 'Grupa'
+    group: 'Grupa',
+    race: 'Rasa'
   };
+  const DATA_SOURCES = [
+    { url: './db/characters.json' },
+    { url: './db/races.json', type: 'race' }
+  ];
 
   // =========================================================================
   // 1. STORAGE SERVICE (Upravljanje localStorage istorijom pregleda)
@@ -115,12 +120,18 @@
       this.searchIndex = [];
     }
 
-    async fetchEntities(url = './characters.json') {
+    static async fetchSource({ url, type }) {
       const response = await fetch(url);
       if (!response.ok) {
-        throw new Error(`Neuspešno učitavanje baze: ${response.status}`);
+        throw new Error(`Neuspešno učitavanje baze ${url}: ${response.status}`);
       }
-      this.entities = await response.json();
+      const entities = await response.json();
+      return type ? entities.map(entity => ({ type, ...entity })) : entities;
+    }
+
+    async fetchEntities(sources) {
+      const results = await Promise.all(sources.map(source => EntityRepository.fetchSource(source)));
+      this.entities = results.flat();
       this.entityMap.clear();
       this.indexMap.clear();
       this.entities.forEach((entity, index) => {
@@ -157,6 +168,12 @@
         prev: this.entities[index - 1] || null,
         next: this.entities[index + 1] || null
       };
+    }
+
+    getRandom(excludeId) {
+      const candidates = this.entities.filter(entity => entity.id !== excludeId);
+      if (candidates.length === 0) return null;
+      return candidates[Math.floor(Math.random() * candidates.length)];
     }
 
     getDisplayName(id) {
@@ -268,6 +285,7 @@
         // Glavna kartica
         characterCard: document.getElementById('character-card'),
         closeCardBtn: document.getElementById('close-card-btn'),
+        randomCharBtn: document.getElementById('random-char-btn'),
         charName: document.getElementById('char-name'),
         charOriginalName: document.getElementById('char-original-name'),
         badgeRace: document.getElementById('badge-race'),
@@ -492,7 +510,7 @@
       this.dom.searchInput.removeAttribute('aria-activedescendant');
 
       if (results.length === 0) {
-        this.dom.searchResults.innerHTML = '<div class="no-results-msg" role="status">Nema pronađenih likova.</div>';
+        this.dom.searchResults.innerHTML = '<div class="no-results-msg" role="status">Nema pronađenih rezultata.</div>';
         this.showSearchResults();
         return;
       }
@@ -634,7 +652,7 @@
 
     async start() {
       try {
-        await this.repo.fetchEntities('./characters.json');
+        await this.repo.fetchEntities(DATA_SOURCES);
       } catch (e) {
         console.error('Greška pri učitavanju karaktera:', e);
         this.view.renderLoadError();
@@ -686,6 +704,11 @@
 
     selectMainCharacter(charId) {
       this.router.navigate(charId, null, true);
+    }
+
+    selectRandomCharacter() {
+      const random = this.repo.getRandom(this.router.getRoute().charId);
+      if (random) this.selectMainCharacter(random.id);
     }
 
     selectFromSearch(charId) {
@@ -751,6 +774,8 @@
       this.view.dom.closeCardBtn.addEventListener('click', () => {
         this.router.navigate(null, null, true);
       });
+
+      this.view.dom.randomCharBtn.addEventListener('click', () => this.selectRandomCharacter());
 
       // Brisanje istorije
       this.view.dom.clearHistoryBtn.addEventListener('click', () => {
