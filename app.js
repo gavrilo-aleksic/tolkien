@@ -1,6 +1,6 @@
 /**
  * Silmarilion Indeks - Arhitektura bazirana na SOLID i DRY principima
- * 
+ *
  * S: Single Responsibility (Storage, Parser, Repository, Router, View, Controller)
  * O: Open/Closed (Lako proširivo za nove tipove entiteta i metapodatke)
  * L: Liskov Substitution
@@ -10,6 +10,14 @@
 
 (function () {
   'use strict';
+
+  const APP_TITLE = 'Silmarilion Indeks';
+  const DEFAULT_TYPE = 'character';
+  const TYPE_LABELS = {
+    character: 'Lik',
+    place: 'Mesto',
+    group: 'Grupa'
+  };
 
   // =========================================================================
   // 1. STORAGE SERVICE (Upravljanje localStorage istorijom pregleda)
@@ -62,11 +70,11 @@
      */
     static linkify(text, currentId) {
       if (!text) return '';
-      return text.replace(/\(([^)]+)\)\[([^\]]+)\]/g, (match, label, entityId) => {
+      return this.escapeHTML(text).replace(/\(([^)]+)\)\[([^\]]+)\]/g, (match, label, entityId) => {
         if (entityId === currentId) {
-          return `<span class="desc-self-ref">${this.escapeHTML(label)}</span>`;
+          return `<span class="desc-self-ref">${label}</span>`;
         }
-        return `<button type="button" class="desc-entity-link" data-entity-id="${this.escapeHTML(entityId)}" title="Brzi uvid">${this.escapeHTML(label)}</button>`;
+        return `<button type="button" class="desc-entity-link" data-action="inspect" data-entity-id="${entityId}" title="Brzi uvid">${label}</button>`;
       });
     }
 
@@ -77,10 +85,6 @@
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .replace(/đ/g, 'dj')
-        .replace(/č/g, 'c')
-        .replace(/ć/g, 'c')
-        .replace(/š/g, 's')
-        .replace(/ž/g, 'z')
         .trim();
     }
 
@@ -101,48 +105,88 @@
   }
 
   // =========================================================================
-  // 3. REPOSITORY (Izvor istine za podatke o likovima)
+  // 3. REPOSITORY (Izvor istine za entitete: likove, mesta, grupe)
   // =========================================================================
-  class CharacterRepository {
+  class EntityRepository {
     constructor() {
-      this.characters = [];
-      this.characterMap = new Map();
+      this.entities = [];
+      this.entityMap = new Map();
+      this.searchIndex = [];
     }
 
-    async fetchCharacters(url = './characters.json') {
+    async fetchEntities(url = './characters.json') {
       const response = await fetch(url);
       if (!response.ok) {
         throw new Error(`Neuspešno učitavanje baze: ${response.status}`);
       }
-      this.characters = await response.json();
-      this.characterMap.clear();
-      this.characters.forEach(char => this.characterMap.set(char.id, char));
-      return this.characters;
+      this.entities = await response.json();
+      this.entityMap.clear();
+      this.entities.forEach(entity => this.entityMap.set(entity.id, entity));
+      this.searchIndex = this.entities.map(entity => ({
+        entity,
+        group: EntityRepository.getRaceGroup(entity),
+        names: [entity.name, entity.name_original, ...(entity.aliases || [])]
+          .filter(Boolean)
+          .map(n => TextParser.normalize(n))
+      }));
+      return this.entities;
+    }
+
+    static getType(entity) {
+      return (entity && entity.type) || DEFAULT_TYPE;
+    }
+
+    static getRaceGroup(entity) {
+      if (!entity || !entity.race) return null;
+      return entity.race.replace(/\s*\(.*\)\s*$/, '').trim();
     }
 
     getById(id) {
-      return this.characterMap.get(id) || null;
+      return this.entityMap.get(id) || null;
     }
 
     getDisplayName(id) {
-      const char = this.getById(id);
-      return char ? char.name : TextParser.formatIdToTitle(id);
+      const entity = this.getById(id);
+      return entity ? entity.name : TextParser.formatIdToTitle(id);
+    }
+
+    getRaceGroups() {
+      const groups = [];
+      this.searchIndex.forEach(({ group }) => {
+        if (group && !groups.includes(group)) groups.push(group);
+      });
+      return groups;
+    }
+
+    static scoreName(name, query) {
+      if (name === query) return 0;
+      if (name.startsWith(query)) return 1;
+      if (name.includes(' ' + query)) return 2;
+      if (name.includes(query)) return 3;
+      return Infinity;
     }
 
     search(query, raceFilter = 'all', limit = 8) {
       const normQ = TextParser.normalize(query);
+      const scored = [];
 
-      return this.characters
-        .filter(char => {
-          if (raceFilter !== 'all' && !char.race.toLowerCase().includes(raceFilter.toLowerCase())) {
-            return false;
-          }
-          if (TextParser.normalize(char.name).includes(normQ)) return true;
-          if (TextParser.normalize(char.name_original).includes(normQ)) return true;
-          if (char.aliases && char.aliases.some(a => TextParser.normalize(a).includes(normQ))) return true;
-          return false;
-        })
-        .slice(0, limit);
+      this.searchIndex.forEach(({ entity, group, names }) => {
+        if (raceFilter !== 'all' && group !== raceFilter) return;
+        if (!normQ) {
+          scored.push({ entity, score: 0 });
+          return;
+        }
+        const best = names.reduce((min, name, i) => {
+          const s = EntityRepository.scoreName(name, normQ) * 2 + (i === 0 ? 0 : 1);
+          return Math.min(min, s);
+        }, Infinity);
+        if (best !== Infinity) scored.push({ entity, score: best });
+      });
+
+      return scored
+        .sort((a, b) => a.score - b.score || a.entity.name.localeCompare(b.entity.name, 'sr'))
+        .slice(0, limit)
+        .map(s => s.entity);
     }
   }
 
@@ -152,6 +196,10 @@
   class Router {
     constructor(onRouteChange) {
       this.onRouteChange = onRouteChange;
+      if (!window.history.state || typeof window.history.state.depth !== 'number') {
+        const { charId, inspectId } = this.getRoute();
+        window.history.replaceState({ char: charId, inspect: inspectId, depth: 0 }, '', window.location.href);
+      }
       window.addEventListener('popstate', () => {
         this.onRouteChange(this.getRoute());
       });
@@ -159,17 +207,15 @@
 
     getRoute() {
       const params = new URLSearchParams(window.location.search);
-      let charId = params.get('char');
-      const inspectId = params.get('inspect');
-
-      if (!charId && window.location.hash) {
-        charId = window.location.hash.replace('#', '');
-      }
-
       return {
-        charId: charId || null,
-        inspectId: inspectId || null
+        charId: params.get('char') || null,
+        inspectId: params.get('inspect') || null
       };
+    }
+
+    getDepth() {
+      const state = window.history.state;
+      return state && typeof state.depth === 'number' ? state.depth : 0;
     }
 
     navigate(charId, inspectId, pushHistory = true) {
@@ -177,14 +223,15 @@
       if (charId) params.set('char', charId);
       if (inspectId) params.set('inspect', inspectId);
 
-      const query = params.toString() ? '?' + params.toString() : window.location.pathname;
+      const search = params.toString() ? '?' + params.toString() : '';
+      const url = search || window.location.pathname;
 
       if (pushHistory) {
-        if (window.location.search !== (params.toString() ? '?' + params.toString() : '')) {
-          window.history.pushState({ char: charId, inspect: inspectId }, '', query);
+        if (window.location.search !== search) {
+          window.history.pushState({ char: charId, inspect: inspectId, depth: this.getDepth() + 1 }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, inspect: inspectId }, '', query);
+        window.history.replaceState({ char: charId, inspect: inspectId, depth: this.getDepth() }, '', url);
       }
 
       this.onRouteChange({ charId, inspectId });
@@ -196,12 +243,16 @@
   // =========================================================================
   class View {
     constructor() {
+      this.activeResultIndex = -1;
+      this.panelReturnFocus = null;
+
       this.dom = {
         searchInput: document.getElementById('search-input'),
         clearSearchBtn: document.getElementById('clear-search-btn'),
         filterPills: document.getElementById('filter-pills'),
         searchResults: document.getElementById('search-results'),
         emptyState: document.getElementById('empty-state'),
+        loadError: document.getElementById('load-error'),
         quickChips: document.getElementById('quick-chips'),
 
         // Istorija
@@ -221,6 +272,7 @@
         charAliases: document.getElementById('char-aliases'),
 
         // Rodbina
+        charFamilyBar: document.getElementById('char-family-bar'),
         charFather: document.getElementById('char-father'),
         charMother: document.getElementById('char-mother'),
         charSpouse: document.getElementById('char-spouse'),
@@ -248,7 +300,15 @@
       };
     }
 
-    renderMainCard(char, repository) {
+    renderLoadError() {
+      this.dom.loadError.hidden = false;
+    }
+
+    renderDocumentTitle(entity) {
+      document.title = entity ? `${entity.name} | ${APP_TITLE}` : `${APP_TITLE} | Tolkinov Vodič kroz Likove`;
+    }
+
+    renderMainCard(char, repository, canGoBack) {
       if (!char) {
         this.dom.characterCard.hidden = true;
         this.dom.emptyState.hidden = false;
@@ -262,7 +322,7 @@
       this.dom.charOriginalName.textContent = char.name_original || '';
 
       // Badges
-      this.dom.badgeRace.textContent = char.race || 'Nepoznato';
+      this.dom.badgeRace.textContent = this.getPrimaryBadgeText(char, 'Nepoznato');
       this.dom.badgeRace.className = `badge badge-race ${this.getRaceClass(char.race)}`;
 
       this.renderBadge(this.dom.badgeHouse, char.house);
@@ -279,6 +339,7 @@
       }
 
       // Rodbina (kompaktna traka)
+      this.dom.charFamilyBar.hidden = EntityRepository.getType(char) !== DEFAULT_TYPE;
       this.renderFamilyRelation(this.dom.charFather, this.dom.famFatherWrap, char.father, repository);
       this.renderFamilyRelation(this.dom.charMother, this.dom.famMotherWrap, char.mother, repository);
       this.renderFamilyRelation(this.dom.charSpouse, this.dom.famSpouseWrap, char.spouse, repository);
@@ -286,10 +347,10 @@
 
       // Opis sa linkovanim entitetima
       this.dom.charDescription.innerHTML = TextParser.linkify(char.description, char.id);
-      this.dom.backNavBtn.hidden = window.history.length <= 1;
+      this.dom.backNavBtn.hidden = !canGoBack;
     }
 
-    renderSidePanel(entity, repository, onPromote, onSelectRelation) {
+    renderSidePanel(entity, repository) {
       if (!entity) {
         this.closeSidePanel();
         return;
@@ -298,7 +359,7 @@
       this.dom.panelCharName.textContent = entity.name;
       this.dom.panelCharOriginalName.textContent = entity.name_original || '';
 
-      this.dom.panelBadgeRace.textContent = entity.race || 'Biće Arde';
+      this.dom.panelBadgeRace.textContent = this.getPrimaryBadgeText(entity, 'Biće Arde');
       this.dom.panelBadgeRace.className = `badge badge-race ${this.getRaceClass(entity.race)}`;
       this.renderBadge(this.dom.panelBadgeHouse, entity.house);
 
@@ -315,35 +376,48 @@
       if (relations.length > 0) {
         this.dom.panelFamilySection.hidden = false;
         relations.forEach(rel => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'panel-chip';
-          btn.textContent = `${rel.label}: ${repository.getDisplayName(rel.id)}`;
-          btn.addEventListener('click', () => onSelectRelation(rel.id));
-          this.dom.panelFamilyChips.appendChild(btn);
+          this.dom.panelFamilyChips.appendChild(
+            this.createEntityButton('panel-chip', 'inspect', rel.id, `${rel.label}: ${repository.getDisplayName(rel.id)}`)
+          );
         });
       } else {
         this.dom.panelFamilySection.hidden = true;
       }
 
       // Dugme za otvaranje kao glavni profil
-      this.dom.panelPromoteBtn.onclick = onPromote;
+      this.dom.panelPromoteBtn.dataset.entityId = entity.id;
 
       this.openSidePanel();
     }
 
     openSidePanel() {
+      const wasOpen = this.dom.sidePanel.classList.contains('open');
+      if (!wasOpen && !this.dom.sidePanel.contains(document.activeElement)) {
+        this.panelReturnFocus = document.activeElement;
+      }
+
       this.dom.sidePanel.hidden = false;
       this.dom.sidePanelBackdrop.hidden = false;
       requestAnimationFrame(() => {
         this.dom.sidePanel.classList.add('open');
         this.dom.sidePanelBackdrop.classList.add('open');
       });
+      this.dom.sidePanelCloseBtn.focus({ preventScroll: true });
     }
 
     closeSidePanel() {
+      const wasOpen = this.dom.sidePanel.classList.contains('open');
       this.dom.sidePanel.classList.remove('open');
       this.dom.sidePanelBackdrop.classList.remove('open');
+
+      if (wasOpen) {
+        const target = this.panelReturnFocus;
+        this.panelReturnFocus = null;
+        if (target && document.body.contains(target) && !this.dom.sidePanel.contains(target)) {
+          target.focus({ preventScroll: true });
+        }
+      }
+
       setTimeout(() => {
         if (!this.dom.sidePanel.classList.contains('open')) {
           this.dom.sidePanel.hidden = true;
@@ -352,7 +426,7 @@
       }, 280);
     }
 
-    renderHistory(historyIds, repository, onSelect) {
+    renderHistory(historyIds, repository) {
       if (!historyIds || historyIds.length === 0) {
         this.dom.historySection.hidden = true;
         return;
@@ -360,56 +434,134 @@
 
       this.dom.historyChips.innerHTML = '';
       historyIds.forEach(id => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'history-chip';
-        btn.textContent = repository.getDisplayName(id);
-        btn.addEventListener('click', () => onSelect(id));
-        this.dom.historyChips.appendChild(btn);
+        this.dom.historyChips.appendChild(
+          this.createEntityButton('history-chip', 'select', id, repository.getDisplayName(id))
+        );
       });
       this.dom.historySection.hidden = false;
     }
 
-    renderQuickChips(ids, repository, onSelect) {
+    renderQuickChips(ids, repository) {
       this.dom.quickChips.innerHTML = '';
       ids.forEach(id => {
         const char = repository.getById(id);
         if (char) {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'chip-btn';
-          btn.textContent = char.name;
-          btn.addEventListener('click', () => onSelect(char.id));
-          this.dom.quickChips.appendChild(btn);
+          this.dom.quickChips.appendChild(this.createEntityButton('chip-btn', 'select', char.id, char.name));
         }
       });
     }
 
-    renderSearchResults(results, onSelect) {
+    renderFilterPills(groups) {
+      this.dom.filterPills.innerHTML = '';
+      ['all', ...groups].forEach(group => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = group === 'all' ? 'pill active' : 'pill';
+        pill.dataset.filter = group;
+        pill.setAttribute('aria-pressed', String(group === 'all'));
+        pill.textContent = group === 'all' ? 'Svi' : group;
+        this.dom.filterPills.appendChild(pill);
+      });
+    }
+
+    setActiveFilterPill(pill) {
+      this.dom.filterPills.querySelectorAll('.pill').forEach(p => {
+        const isActive = p === pill;
+        p.classList.toggle('active', isActive);
+        p.setAttribute('aria-pressed', String(isActive));
+      });
+    }
+
+    renderSearchResults(results) {
       this.dom.searchResults.innerHTML = '';
+      this.activeResultIndex = -1;
+      this.dom.searchInput.removeAttribute('aria-activedescendant');
+
       if (results.length === 0) {
-        this.dom.searchResults.innerHTML = '<div class="no-results-msg">Nema pronađenih likova.</div>';
-        this.dom.searchResults.hidden = false;
+        this.dom.searchResults.innerHTML = '<div class="no-results-msg" role="status">Nema pronađenih likova.</div>';
+        this.showSearchResults();
         return;
       }
 
-      results.forEach(char => {
-        const item = document.createElement('div');
+      results.forEach((char, i) => {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.id = `search-option-${i}`;
         item.className = 'search-result-item';
+        item.setAttribute('role', 'option');
+        item.setAttribute('aria-selected', 'false');
+        item.tabIndex = -1;
+        item.dataset.action = 'search-select';
+        item.dataset.entityId = char.id;
         item.innerHTML = `
-          <div class="result-main">
+          <span class="result-main">
             <span class="result-name">${TextParser.escapeHTML(char.name)}</span>
             <span class="result-sub">${TextParser.escapeHTML(char.name_original || '')}</span>
-          </div>
-          <span class="result-badge">${TextParser.escapeHTML(char.race)}</span>
+          </span>
+          <span class="result-badge">${TextParser.escapeHTML(this.getPrimaryBadgeText(char, ''))}</span>
         `;
-        item.addEventListener('click', () => onSelect(char.id));
         this.dom.searchResults.appendChild(item);
       });
+      this.showSearchResults();
+    }
+
+    showSearchResults() {
       this.dom.searchResults.hidden = false;
+      this.dom.searchInput.setAttribute('aria-expanded', 'true');
+    }
+
+    hideSearchResults() {
+      this.dom.searchResults.hidden = true;
+      this.activeResultIndex = -1;
+      this.dom.searchInput.setAttribute('aria-expanded', 'false');
+      this.dom.searchInput.removeAttribute('aria-activedescendant');
+    }
+
+    resetSearch() {
+      this.dom.searchInput.value = '';
+      this.dom.clearSearchBtn.hidden = true;
+      this.hideSearchResults();
+    }
+
+    moveActiveResult(step) {
+      const items = this.dom.searchResults.querySelectorAll('.search-result-item');
+      if (this.dom.searchResults.hidden || items.length === 0) return;
+
+      this.activeResultIndex = (this.activeResultIndex + step + items.length) % items.length;
+      items.forEach((item, i) => {
+        const isActive = i === this.activeResultIndex;
+        item.classList.toggle('highlighted', isActive);
+        item.setAttribute('aria-selected', String(isActive));
+      });
+
+      const active = items[this.activeResultIndex];
+      this.dom.searchInput.setAttribute('aria-activedescendant', active.id);
+      active.scrollIntoView({ block: 'nearest' });
+    }
+
+    getActiveResultId() {
+      if (this.dom.searchResults.hidden || this.activeResultIndex < 0) return null;
+      const items = this.dom.searchResults.querySelectorAll('.search-result-item');
+      const active = items[this.activeResultIndex];
+      return active ? active.dataset.entityId : null;
     }
 
     // Pomoćne metode renderera
+    createEntityButton(className, action, entityId, label) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = className;
+      btn.dataset.action = action;
+      btn.dataset.entityId = entityId;
+      btn.textContent = label;
+      return btn;
+    }
+
+    getPrimaryBadgeText(entity, fallback) {
+      if (entity.race) return entity.race;
+      return TYPE_LABELS[EntityRepository.getType(entity)] || fallback;
+    }
+
     renderBadge(badgeEl, value) {
       if (value) {
         badgeEl.textContent = value;
@@ -419,6 +571,10 @@
       }
     }
 
+    renderEntityLink(relId, repository) {
+      return `<button type="button" class="node-link" data-action="inspect" data-entity-id="${TextParser.escapeHTML(relId)}">${TextParser.escapeHTML(repository.getDisplayName(relId))}</button>`;
+    }
+
     renderFamilyRelation(valEl, wrapEl, relId, repository) {
       if (!relId) {
         wrapEl.hidden = true;
@@ -426,12 +582,7 @@
         return;
       }
       wrapEl.hidden = false;
-      const char = repository.getById(relId);
-      if (char) {
-        valEl.innerHTML = `<button type="button" class="node-link" data-entity-id="${char.id}">${TextParser.escapeHTML(char.name)}</button>`;
-      } else {
-        valEl.innerHTML = `<button type="button" class="node-link" data-entity-id="${relId}">${TextParser.escapeHTML(TextParser.formatIdToTitle(relId))}</button>`;
-      }
+      valEl.innerHTML = this.renderEntityLink(relId, repository);
     }
 
     renderChildren(valEl, wrapEl, childrenIds, repository) {
@@ -441,11 +592,7 @@
         return;
       }
       wrapEl.hidden = false;
-      valEl.innerHTML = childrenIds.map(childId => {
-        const char = repository.getById(childId);
-        const name = char ? char.name : TextParser.formatIdToTitle(childId);
-        return `<button type="button" class="node-link" data-entity-id="${childId}">${TextParser.escapeHTML(name)}</button>`;
-      }).join(', ');
+      valEl.innerHTML = childrenIds.map(childId => this.renderEntityLink(childId, repository)).join(', ');
     }
 
     getRaceClass(race) {
@@ -465,7 +612,7 @@
   class TolkienApp {
     constructor() {
       this.storage = new StorageService();
-      this.repo = new CharacterRepository();
+      this.repo = new EntityRepository();
       this.view = new View();
       this.router = new Router(this.onRouteChanged.bind(this));
       this.currentFilter = 'all';
@@ -473,9 +620,10 @@
 
     async start() {
       try {
-        await this.repo.fetchCharacters('./characters.json');
+        await this.repo.fetchEntities('./characters.json');
       } catch (e) {
         console.error('Greška pri učitavanju karaktera:', e);
+        this.view.renderLoadError();
       }
 
       this.bindEvents();
@@ -487,20 +635,23 @@
 
     renderInitialViews() {
       const featured = ['manwe', 'ulmo', 'tingol', 'melijana', 'mairon_sauron', 'finve', 'tulkas'];
-      this.view.renderQuickChips(featured, this.repo, id => this.selectMainCharacter(id));
+      this.view.renderQuickChips(featured, this.repo);
+      this.view.renderFilterPills(this.repo.getRaceGroups());
       this.updateHistoryView();
     }
 
     updateHistoryView() {
-      this.view.renderHistory(this.storage.getHistory(), this.repo, id => this.selectMainCharacter(id));
+      const validIds = this.storage.getHistory().filter(id => this.repo.getById(id));
+      this.view.renderHistory(validIds, this.repo);
     }
 
     onRouteChanged({ charId, inspectId }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
-      this.view.renderMainCard(mainChar, this.repo);
+      this.view.renderMainCard(mainChar, this.repo, this.router.getDepth() > 0);
+      this.view.renderDocumentTitle(mainChar);
 
-      if (charId) {
-        this.storage.add(charId);
+      if (mainChar) {
+        this.storage.add(mainChar.id);
         this.updateHistoryView();
       }
 
@@ -513,12 +664,7 @@
           description: 'Ovaj lik se pominje u hronikama Prvog doba i biće detaljno opisan u bazi.'
         };
 
-        this.view.renderSidePanel(
-          inspectEntity,
-          this.repo,
-          () => this.selectMainCharacter(inspectEntity.id),
-          relId => this.openInspector(relId)
-        );
+        this.view.renderSidePanel(inspectEntity, this.repo);
       } else {
         this.view.closeSidePanel();
       }
@@ -526,6 +672,11 @@
 
     selectMainCharacter(charId) {
       this.router.navigate(charId, null, true);
+    }
+
+    selectFromSearch(charId) {
+      this.view.resetSearch();
+      this.selectMainCharacter(charId);
     }
 
     openInspector(entityId) {
@@ -538,18 +689,35 @@
       this.router.navigate(charId, null, true);
     }
 
+    updateSearchResults() {
+      const q = this.view.dom.searchInput.value.trim();
+      this.view.dom.clearSearchBtn.hidden = q.length === 0;
+      if (!q && this.currentFilter === 'all') {
+        this.view.hideSearchResults();
+        return;
+      }
+      this.view.renderSearchResults(this.repo.search(q, this.currentFilter));
+    }
+
+    handleEntityAction(action, entityId) {
+      if (!entityId) return;
+      if (action === 'inspect') this.openInspector(entityId);
+      else if (action === 'select') this.selectMainCharacter(entityId);
+      else if (action === 'search-select') this.selectFromSearch(entityId);
+    }
+
     bindEvents() {
-      // Delegirani klik na entitete i rodbinske linkove
+      // Delegirani klik na sve entitete (linkovi, rodbina, čipovi, rezultati pretrage)
       document.addEventListener('click', e => {
-        const link = e.target.closest('.desc-entity-link, .node-link');
-        if (link) {
+        const target = e.target.closest('[data-action]');
+        if (target) {
           e.preventDefault();
-          this.openInspector(link.dataset.entityId);
+          this.handleEntityAction(target.dataset.action, target.dataset.entityId);
           return;
         }
 
         if (!e.target.closest('.search-section')) {
-          this.view.dom.searchResults.hidden = true;
+          this.view.hideSearchResults();
         }
       });
 
@@ -561,7 +729,7 @@
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           if (!this.view.dom.sidePanel.hidden) this.closeInspector();
-          else this.view.dom.searchResults.hidden = true;
+          else this.view.hideSearchResults();
         }
       });
 
@@ -580,26 +748,23 @@
       });
 
       // Pretraga
-      this.view.dom.searchInput.addEventListener('input', e => {
-        const q = e.target.value.trim();
-        this.view.dom.clearSearchBtn.hidden = q.length === 0;
-        if (!q) {
-          this.view.dom.searchResults.hidden = true;
-          return;
+      this.view.dom.searchInput.addEventListener('input', () => this.updateSearchResults());
+
+      this.view.dom.searchInput.addEventListener('keydown', e => {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          this.view.moveActiveResult(e.key === 'ArrowDown' ? 1 : -1);
+        } else if (e.key === 'Enter') {
+          const activeId = this.view.getActiveResultId();
+          if (activeId) {
+            e.preventDefault();
+            this.selectFromSearch(activeId);
+          }
         }
-        const matches = this.repo.search(q, this.currentFilter);
-        this.view.renderSearchResults(matches, id => {
-          this.view.dom.searchResults.hidden = true;
-          this.view.dom.searchInput.value = '';
-          this.view.dom.clearSearchBtn.hidden = true;
-          this.selectMainCharacter(id);
-        });
       });
 
       this.view.dom.clearSearchBtn.addEventListener('click', () => {
-        this.view.dom.searchInput.value = '';
-        this.view.dom.clearSearchBtn.hidden = true;
-        this.view.dom.searchResults.hidden = true;
+        this.view.resetSearch();
         this.view.dom.searchInput.focus();
       });
 
@@ -607,15 +772,9 @@
       this.view.dom.filterPills.addEventListener('click', e => {
         const pill = e.target.closest('.pill');
         if (!pill) return;
-        this.view.dom.filterPills.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
-        pill.classList.add('active');
+        this.view.setActiveFilterPill(pill);
         this.currentFilter = pill.dataset.filter;
-
-        const q = this.view.dom.searchInput.value.trim();
-        if (q) {
-          const matches = this.repo.search(q, this.currentFilter);
-          this.view.renderSearchResults(matches, id => this.selectMainCharacter(id));
-        }
+        this.updateSearchResults();
       });
     }
   }

@@ -10,6 +10,7 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
 - **Biblioteke**: **ZABRANJENO** korišćenje eksternih biblioteka, frejmvorka ili bundlera (bez React-a, Vue-a, jQuery-ja, Tailwind-a, Webpack-a itd.).
 - **Arhitektura**: Čista statička web aplikacija prilagođena za rad preko `live-server`-a i za direktan hosting na **GitHub Pages**.
 - **Baza podataka**: Isključivo statički JSON fajl (`characters.json`).
+- **⛔ `characters.json` SE NIKADA NE MENJA**: Claude ne sme da menja, preformatira, migrira niti briše `characters.json` — nikada, ni delimično. Bazu uređuje isključivo autor. Ako izmena koda zahteva promenu podataka ili šeme, predloži je korisniku, a kod napiši tako da radi sa postojećim podacima.
 
 ---
 
@@ -91,7 +92,16 @@ Svaki karakter u `characters.json` mora strogo poštovati sledeću strukturu:
 
 ---
 
-## 5. Pokretanje i Razvoj
+## 5. Skaliranje i Hosting
+
+- **Obim baze**: Baza će narasti na više stotina unosa, i to ne samo likova već i **mesta** (npr. `arda`, `valinor`) i drugih entiteta. Kod i struktura podataka moraju to podržati bez prepravki.
+- **Hosting**: Aplikacija se hostuje na **GitHub Pages** — nema servera, nema server-side rutiranja ni build koraka.
+  - Sve putanje moraju biti relativne (`./characters.json`), jer sajt radi pod podputanjom (`/<repo>/`).
+  - Rutiranje ostaje preko query parametara (`?char=...`), jer GitHub Pages ne podržava SPA rewrite pravila.
+
+---
+
+## 6. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:

@@ -2,7 +2,7 @@
 <html lang="sr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Silmarilion Indeks | Tolkinov Vodič kroz Likove</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -30,26 +30,30 @@
             placeholder="Pretraži (npr. Tingol, Melkor, Sauron, Eru)..." 
             autocomplete="off" 
             spellcheck="false"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="search-results"
+            aria-label="Pretraga likova"
           >
           <button id="clear-search-btn" class="clear-btn" aria-label="Očisti pretragu" hidden>&times;</button>
         </div>
 
         <!-- Filter po rasi / vrsti -->
-        <div class="filter-pills" id="filter-pills">
-          <button class="pill active" data-filter="all">Svi</button>
-          <button class="pill" data-filter="Vala">Valari</button>
-          <button class="pill" data-filter="Maja">Majari</button>
-          <button class="pill" data-filter="Vilovnjak">Vilovnjaci</button>
-        </div>
+        <div class="filter-pills" id="filter-pills"></div>
 
         <!-- Padajući meni za brze rezultate pretrage -->
-        <div id="search-results" class="search-results-dropdown" hidden></div>
+        <div id="search-results" class="search-results-dropdown" role="listbox" aria-label="Rezultati pretrage" hidden></div>
       </section>
 
       <!-- Glavni prikaz karaktera -->
       <main class="main-content">
         <!-- Početno stanje kada ništa nije izabrano -->
         <div id="empty-state" class="empty-state">
+          <div id="load-error" class="load-error" role="alert" hidden>
+            Baza likova nije mogla da se učita. Osvežite stranicu ili pokušajte kasnije.
+          </div>
+
           <!-- Sekcija istorije pregledanih (localStorage) -->
           <div id="history-section" class="history-section" hidden>
             <div class="history-header">
@@ -156,7 +160,7 @@
       </div>
 
       <div class="side-panel-footer">
-        <button id="panel-promote-btn" class="promote-btn">
+        <button id="panel-promote-btn" class="promote-btn" type="button" data-action="select">
           Otvori kao glavni profil &rarr;
         </button>
       </div>
