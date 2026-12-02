@@ -11,7 +11,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Eru je jedini i vrhovni Tvorac svega što postoji u Tolkinovom univerzumu. Iz svojih misli stvorio je Ainure, sveta božanska bića pre postanka materijalnog sveta. Pred njih je izneo Veliku Muziku kojom je začeta vizija Arde i Eje (Sveta koji jeste). Poslao je Neugasivi plamen u srce Praznine kako bi svet postao stvaran, a ne samo vizija. Samostalno je stvorio Decu Iluvatara — Vilovnjake (Prvorođene) i Ljude (Mlađe), čija sudbina leži isključivo u njegovim rukama. Ljudima je podario smrtnost kao poseban dar, tajnu koju čak ni Valari ne razumeju u potpunosti. Iako retko direktno interveniše, njegova volja vodi sudbinu sveta i ispravlja zlo."
+    "description": "Eru je jedini i vrhovni Tvorac svega što postoji u Tolkinovom univerzumu. Iz svojih misli stvorio je Ainure, sveta božanska bića pre postanka materijalnog sveta. Pred njih je izneo Veliku Muziku kojom je začeta vizija (Arde)[arda] i Eje (Sveta koji jeste). Poslao je Neugasivi plamen u srce Praznine kako bi svet postao stvaran, a ne samo vizija. Samostalno je stvorio Decu Iluvatara — Vilovnjake (Prvorođene) i Ljude (Mlađe), čija sudbina leži isključivo u njegovim rukama. Ljudima je podario smrtnost kao poseban dar, tajnu koju čak ni (Valari)[valari] ne razumeju u potpunosti. Iako retko direktno interveniše, njegova volja vodi sudbinu sveta i ispravlja zlo."
   },
   {
     "id": "manwe",
@@ -25,7 +25,7 @@
     "mother": null,
     "spouse": "varda",
     "children": [],
-    "description": "Manve je vrhovni vođa Valara i zakoniti vladar čitave Arde. On je Iluvatarov najdraži stvor i Melkorov brat u Eruovim mislima. Njegova oblast su nebo, vetar, vazduh i ptice, a orlovi su njegovi verni glasnici i oči. Stoluje na vrhu najviše planine Tanikvetil u Valinoru, zajedno sa svojom suprugom Vardom. Potpuno je čist od zla i ne može do kraja da pojmi Melkorovu zlobu, zbog čega mu je jednom čak podario pomilovanje. Ipak, njegova mudrost i pravda održavaju red među silama Valinora."
+    "description": "Manve je vrhovni vođa (Valara)[valari] i zakoniti vladar čitave (Arde)[arda]. On je (Iluvatarov)[eru_iluvatar] najdraži stvor i (Melkorov)[melkor] brat u Eruovim mislima. Njegova oblast su nebo, vetar, vazduh i ptice, a orlovi su njegovi verni glasnici i oči. Stoluje na vrhu najviše planine Tanikvetil u (Valinoru)[valinor], zajedno sa svojom suprugom (Vardom)[varda]. Potpuno je čist od zla i ne može do kraja da pojmi Melkorovu zlobu, zbog čega mu je jednom čak podario pomilovanje. Ipak, njegova mudrost i pravda održavaju red među silama Valinora."
   },
   {
     "id": "varda",
@@ -39,7 +39,7 @@
     "mother": null,
     "spouse": "manwe",
     "children": [],
-    "description": "Varda je kraljica Valara, supruga Manvea i stvoriteljka zvezda. Njena lepota je neopisiva jer u njenom licu sija nebeska svetlost Iluvatara. Melkor se nje najviše plašio i mrzeo ju je više od svih, jer ga je prozrela i odbila još pre stvaranja Arde. Stvorila je nove, sjajnije zvezde kako bi obasjala buđenje Vilovnjaka u Srednjoj zemlji. Zbog toga je Vilovnjaci obožavaju više od svih sila i u pesmama je sa strahopoštovanjem zovu Elberet. Kada boravi pored Manvea na Tanikvetilu, njen sluh je najbistriji u čitavom svetu."
+    "description": "Varda je kraljica (Valara)[valari], supruga (Manvea)[manwe] i stvoriteljka zvezda. Njena lepota je neopisiva jer u njenom licu sija nebeska svetlost (Iluvatara)[eru_iluvatar]. (Melkor)[melkor] se nje najviše plašio i mrzeo ju je više od svih, jer ga je prozrela i odbila još pre stvaranja (Arde)[arda]. Stvorila je nove, sjajnije zvezde kako bi obasjala buđenje Vilovnjaka u Srednjoj zemlji. Zbog toga je Vilovnjaci obožavaju više od svih sila i u pesmama je sa strahopoštovanjem zovu Elberet. Kada boravi pored Manvea na Tanikvetilu, njen sluh je najbistriji u čitavom svetu."
   },
   {
     "id": "ulmo",
@@ -53,7 +53,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Ulmo je Gospodar voda i posle Manvea najmoćniji među Valarima. Za razliku od ostalih Valara, retko boravi u Valinoru i nema stalni dvor, već krstari dubinama okeana i rekama. Nikada nije napustio Vilovnjake i Ljude Srednje zemlje, čak ni pod najmračnijom Morgotovom senkom. Kroz žubor voda šalje poruke, savete i proročanstva onima koji umeju da slušaju. Lično je poslao Tuora u skriveni grad Gondolin da upozori kralja Turgona na propast. Zvuk njegovih rogova od belih školjki (Ulumuri) budi neprolaznu čežnju za Morem."
+    "description": "Ulmo je Gospodar voda i posle (Manvea)[manwe] najmoćniji među (Valarima)[valari]. Za razliku od ostalih Valara, retko boravi u (Valinoru)[valinor] i nema stalni dvor, već krstari dubinama okeana i rekama. Nikada nije napustio Vilovnjake i Ljude Srednje zemlje, čak ni pod najmračnijom (Morgotovom)[melkor] senkom. Kroz žubor voda šalje poruke, savete i proročanstva onima koji umeju da slušaju. Lično je poslao (Tuora)[tuor] u skriveni grad (Gondolin)[gondolin] da upozori kralja (Turgona)[turgon] na propast. Zvuk njegovih rogova od belih školjki (Ulumuri) budi neprolaznu čežnju za Morem."
   },
   {
     "id": "aule",
@@ -67,7 +67,7 @@
     "mother": null,
     "spouse": "javana",
     "children": [],
-    "description": "Aule je Vala zadužen za materiju od koje je svet sačinjen, zemaljske dubine, metale i kamenje. Majstor je svih zanata i veština, a njegova dela su oblikovala izgled kopna Arde. Iz nestrpljenja i želje za bićima koja bi podučavao, tajno je stvorio Sedam Otaca Patuljaka. Kada ga je Iluvatar prekorio, ponizno se pokajao i podigao čekić da ih uništi, ali im je Eru udelio milost i udahnuo istinski život. Noldorski vilovnjaci su od njega naučili obradu dragulja i kovaštvo. Njegovi nekadašnji učenici među Majarima bili su Mairon (Sauron) i Kurumo (Saruman)."
+    "description": "Aule je (Vala)[valari] zadužen za materiju od koje je svet sačinjen, zemaljske dubine, metale i kamenje. Majstor je svih zanata i veština, a njegova dela su oblikovala izgled kopna (Arde)[arda]. Iz nestrpljenja i želje za bićima koja bi podučavao, tajno je stvorio (Sedam Otaca Patuljaka)[patuljci]. Kada ga je (Iluvatar)[eru_iluvatar] prekorio, ponizno se pokajao i podigao čekić da ih uništi, ali im je Eru udelio milost i udahnuo istinski život. Noldorski vilovnjaci su od njega naučili obradu dragulja i kovaštvo. Njegovi nekadašnji učenici među (Majarima)[majari] bili su Mairon ((Sauron))[mairon_sauron] i Kurumo ((Saruman))[saruman]."
   },
   {
     "id": "javana",
@@ -81,7 +81,7 @@
     "mother": null,
     "spouse": "aule",
     "children": [],
-    "description": "Javana je supruga Aulea i zaštitnica svega što raste iz zemlje, od drevnih šuma do sitne mahovine. Smatra se jednom od najmoćnijih Valijera, zaduženom za bujanje života. Njeno najveće delo bilo je pevanje uz koje su na brdu Ezellohar iznikla Dva Drveta Valinora — Telperion i Laurelin. Kako bi zaštitila šume od nekontrolisane seče i uništenja, izmolila je stvaranje Pastira Drveća, odnosno Enta. Tokom mračnih doba često je posećivala Srednju zemlju lečeći rane koje joj je naneo Melkor."
+    "description": "Javana je supruga (Aulea)[aule] i zaštitnica svega što raste iz zemlje, od drevnih šuma do sitne mahovine. Smatra se jednom od najmoćnijih Valijera, zaduženom za bujanje života. Njeno najveće delo bilo je pevanje uz koje su na brdu Ezellohar iznikla (Dva Drveta Valinora)[dva_drveta] — Telperion i Laurelin. Kako bi zaštitila šume od nekontrolisane seče i uništenja, izmolila je stvaranje Pastira Drveća, odnosno (Enta)[enti]. Tokom mračnih doba često je posećivala Srednju zemlju lečeći rane koje joj je naneo (Melkor)[melkor]."
   },
   {
     "id": "namo_mandos",
@@ -95,7 +95,7 @@
     "mother": null,
     "spouse": "vaire",
     "children": [],
-    "description": "Namo, poznatiji po imenu svojih dvora kao Mandos, jeste čuvar Kuća Mrtvih na krajnjem zapadu Valinora. Zna sudbinu svih stvari koja je zapisana u Iluvatarovoj muzici, osim onoga što je Eru zadržao u tajnosti. Hladan je, strog i nepokolebljiv, a presude izriče samo po Manveovom nalogu. Izrekao je čuvenu Kob Noldora nakon rodoubijanja u Alkvalondeu i njihovog bekstva iz Valinora. Jedini put kada je osetio sažaljenje bilo je kada mu je Lutijena pevala o svojoj i Berenovoj tragičnoj sudbini."
+    "description": "Namo, poznatiji po imenu svojih dvora kao (Mandos)[namo_mandos], jeste čuvar Kuća Mrtvih na krajnjem zapadu (Valinora)[valinor]. Zna sudbinu svih stvari koja je zapisana u (Iluvatarovoj)[eru_iluvatar] muzici, osim onoga što je Eru zadržao u tajnosti. Hladan je, strog i nepokolebljiv, a presude izriče samo po (Manveovom)[manwe] nalogu. Izrekao je čuvenu Kob Noldora nakon rodoubijanja u (Alkvalondeu)[alkvalonde] i njihovog bekstva iz Valinora. Jedini put kada je osetio sažaljenje bilo je kada mu je (Lutijena)[lutijena] pevala o svojoj i (Berenovoj)[beren] tragičnoj sudbini."
   },
   {
     "id": "niena",
@@ -109,7 +109,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Nijena je sestra Mandosa i Irmoa, koja boravi sama na zapadnim obalama Valinora gledajući u Prazninu. Njena suština je tuga, ali njene suze ne donose beznađe već mudrost, saosećanje i snagu duha. Oplakivala je svaku ranu koju je Melkor naneo Ardi tokom stvaranja sveta. Svojim suzama zalivala je Ezellohar i omogućila rađanje Dva Drveta Valinora. Najmudriji među Majarima, Olorin (Gandalf), učio je od nje o strpljenju i milosrđu pre nego što je poslat u Srednju zemlju."
+    "description": "Nijena je sestra (Mandosa)[namo_mandos] i Irmoa, koja boravi sama na zapadnim obalama (Valinora)[valinor] gledajući u Prazninu. Njena suština je tuga, ali njene suze ne donose beznađe već mudrost, saosećanje i snagu duha. Oplakivala je svaku ranu koju je (Melkor)[melkor] naneo (Ardi)[arda] tokom stvaranja sveta. Svojim suzama zalivala je Ezellohar i omogućila rađanje (Dva Drveta Valinora)[dva_drveta]. Najmudriji među (Majarima)[majari], Olorin ((Gandalf))[gandalf], učio je od nje o strpljenju i milosrđu pre nego što je poslat u Srednju zemlju."
   },
   {
     "id": "orome",
@@ -123,7 +123,7 @@
     "mother": null,
     "spouse": "vana",
     "children": [],
-    "description": "Orome je siloviti lovac među Valarima, gospodar divljih zveri i nepreglednih šuma. Dok su ostali Valari uglavnom mirovali u Valinoru, on je na svom konju Naharu neustrašivo jahao kroz tminu Srednje zemlje goneći Melkorove nemani. Upravo je on prvi nabasao na Vilovnjake pored jezera Kuivijenon kada su se probudili pod zvezdama. Nazvao ih je Eldarima (Narodom Zvezda) i bio im vodič na Velikom maršu ka Zapadu. Zvuk njegovog roga Valarome ulivao je strah u kosti svim zlim stvorenjima."
+    "description": "Orome je siloviti lovac među (Valarima)[valari], gospodar divljih zveri i nepreglednih šuma. Dok su ostali Valari uglavnom mirovali u (Valinoru)[valinor], on je na svom konju Naharu neustrašivo jahao kroz tminu Srednje zemlje goneći (Melkorove)[melkor] nemani. Upravo je on prvi nabasao na Vilovnjake pored jezera Kuivijenon kada su se probudili pod zvezdama. Nazvao ih je Eldarima (Narodom Zvezda) i bio im vodič na Velikom maršu ka Zapadu. Zvuk njegovog roga Valarome ulivao je strah u kosti svim zlim stvorenjima."
   },
   {
     "id": "tulkas",
@@ -137,7 +137,7 @@
     "mother": null,
     "spouse": "nesa",
     "children": [],
-    "description": "Tulkas, zvan Astaldo Hrabri, poslednji je od Valara koji je stupio u Ardu kako bi doneo prevagu u ratu protiv Melkora. Ne koristi oružje niti jaše konja jer je brži i jači od bilo kog stvora, a bori se golim rukama. Uvek se radosno smeje, kako u nadmetanjima tako i usred najžešćeg okršaja. Lično se rvao sa Melkorom, oborio ga na tlo i okovao lancem Angainorom tokom Opsade Utumna. Nije sklon dugim većanjima, ali je neustrašiv prijatelj i stub odbrane protiv sila tame."
+    "description": "Tulkas, zvan Astaldo Hrabri, poslednji je od (Valara)[valari] koji je stupio u (Ardu)[arda] kako bi doneo prevagu u ratu protiv (Melkora)[melkor]. Ne koristi oružje niti jaše konja jer je brži i jači od bilo kog stvora, a bori se golim rukama. Uvek se radosno smeje, kako u nadmetanjima tako i usred najžešćeg okršaja. Lično se rvao sa Melkorom, oborio ga na tlo i okovao lancem Angainorom tokom Opsade Utumna. Nije sklon dugim većanjima, ali je neustrašiv prijatelj i stub odbrane protiv sila tame."
   },
   {
     "id": "melkor",
@@ -151,7 +151,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Melkor je bio najobdareniji i najmoćniji među silama koje su sišle u svet, sa udelom u svim darovima ostalih božanskih sila. Tokom Velike Muzike počeo je da unosi sopstvenu neskladnu temu želeći da nadvlada Erua i zagospodari novim bićima. U Ardi je rušio sve što su drugi Valari gradili, uništio Prve Svetiljke i posejao seme zla u svaku tvorevinu. Sa paukolikom Ungolijantom uništio je Dva Drveta Valinora, ubio kralja Finvea i oteo dragulje Silmarile. Feanor ga je prokleo imenom Morgot ('Crni Neprijatelj Sveta'), pod kojim je sejao teror u Belerijandu iz tvrđave Angband. Nakon Rata Besnih, zbačen je i proteran kroz Vrata Noći u Večnu Prazninu."
+    "description": "Melkor je bio najobdareniji i najmoćniji među silama koje su sišle u svet, sa udelom u svim darovima ostalih božanskih sila. Tokom Velike Muzike počeo je da unosi sopstvenu neskladnu temu želeći da nadvlada (Erua)[eru_iluvatar] i zagospodari novim bićima. U (Ardi)[arda] je rušio sve što su drugi (Valari)[valari] gradili, uništio Prve Svetiljke i posejao seme zla u svaku tvorevinu. Sa paukolikom (Ungolijantom)[ungolijant] uništio je (Dva Drveta Valinora)[dva_drveta], ubio kralja (Finvea)[finve] i oteo dragulje (Silmarile)[silmarili]. (Feanor)[feanor] ga je prokleo imenom Morgot ('Crni Neprijatelj Sveta'), pod kojim je sejao teror u Belerijandu iz tvrđave Angband. Nakon Rata Besnih, zbačen je i proteran kroz Vrata Noći u Večnu Prazninu."
   },
   {
     "id": "mairon_sauron",
@@ -165,7 +165,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Prvobitno Maja po imenu Mairon u službi kovača Aulea, bio je posvećen poretku, preciznosti i savršenstvu zanata. Zaveo ga je Melkor obećanjem moći i bržeg preuređenja sveta, postavši njegov najsposobniji i najverniji vojskovođa. U Prvom dobu zapovedao je zloglasnom tvrđavom Tol-in-Gaurhot (Ostrvo Vukodlaka) gde je zarobio Berena i Finroda Felagunda. Nakon Morgotovog pada, preuzeo je zvanje novog Mračnog Gospodara u Mordoru. U Drugom dobu prevario je vilovnjačke kovače Eregiona i iskovao Jedinstveni Prsten kako bi zagospodario svetom. Konačno je uništen tek krajem Trećeg doba kada je Prsten bačen u vatru Planine Usuda."
+    "description": "Prvobitno (Maja)[majari] po imenu Mairon u službi kovača (Aulea)[aule], bio je posvećen poretku, preciznosti i savršenstvu zanata. Zaveo ga je (Melkor)[melkor] obećanjem moći i bržeg preuređenja sveta, postavši njegov najsposobniji i najverniji vojskovođa. U Prvom dobu zapovedao je zloglasnom tvrđavom Tol-in-Gaurhot (Ostrvo Vukodlaka) gde je zarobio (Berena)[beren] i (Finroda Felagunda)[finrod]. Nakon (Morgotovog)[melkor] pada, preuzeo je zvanje novog Mračnog Gospodara u Mordoru. U Drugom dobu prevario je vilovnjačke kovače Eregiona i iskovao Jedinstveni Prsten kako bi zagospodario svetom. Konačno je uništen tek krajem Trećeg doba kada je Prsten bačen u vatru Planine Usuda."
   },
   {
     "id": "melijana",
@@ -179,7 +179,7 @@
     "mother": null,
     "spouse": "tingol",
     "children": ["lutijena"],
-    "description": "Melijana je Maja izuzetne lepote i mudrosti koja je u Valinoru služila Vanu i Este i pevala u Lorijenskim vrtovima. Dolaskom u Srednju zemlju, u šumi Nan Elmot opčinila je vilovnjačkog kralja Elvea (Tingola) svojom pesmom. Njih dvoje su osnovali skriveno kraljevstvo Dorijat, gde je uspostavila 'Melijanin Pojas' — neprobojnu magijsku barijeru protiv zlih sila. Iz njihovog braka rođena je Lutijena, najlepša među svom decom Arde. Melijana je jedina među Majarima koja se udala za nekog od Iluvatarove dece i unela božansku lozu među Vilovnjake i Ljude. Nakon Tingolove pogibije i pada Dorijata, vratila se u Valinor skrhana tugom."
+    "description": "Melijana je (Maja)[majari] izuzetne lepote i mudrosti koja je u (Valinoru)[valinor] služila Vanu i Este i pevala u Lorijenskim vrtovima. Dolaskom u Srednju zemlju, u šumi Nan Elmot opčinila je vilovnjačkog kralja Elvea ((Tingola))[tingol] svojom pesmom. Njih dvoje su osnovali skriveno kraljevstvo (Dorijat)[dorijat], gde je uspostavila 'Melijanin Pojas' — neprobojnu magijsku barijeru protiv zlih sila. Iz njihovog braka rođena je (Lutijena)[lutijena], najlepša među svom decom (Arde)[arda]. Melijana je jedina među Majarima koja se udala za nekog od (Iluvatarove)[eru_iluvatar] dece i unela božansku lozu među Vilovnjake i Ljude. Nakon Tingolove pogibije i pada Dorijata, vratila se u Valinor skrhana tugom."
   },
   {
     "id": "eonve",
@@ -193,7 +193,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Eonve je glavni glasnik i štitonoša Uzvišenog Kralja Manvea, smatran najboljim ratnikom i oružarem u čitavoj Ardi. Kada su Valari uslišili Earendilovu molbu za pomoć, Eonve je predvodio silnu vojsku Zapada u Ratu Besnih protiv Morgota. Njegov glas je bio toliko moćan da je odjekivao poput ratnih truba preko celog Belerijanda. Nakon sloma Angbanda, oduzeo je preostala dva Silmarila iz Morgotove gvozdene krune i čuvao ih u svom logoru. Primio je i pokajanog Saurona na predaju, uputivši ga da se vrati u Aman na presudu pred Valarima."
+    "description": "Eonve je glavni glasnik i štitonoša Uzvišenog Kralja (Manvea)[manwe], smatran najboljim ratnikom i oružarem u čitavoj (Ardi)[arda]. Kada su (Valari)[valari] uslišili (Earendilovu)[earendil] molbu za pomoć, Eonve je predvodio silnu vojsku Zapada u Ratu Besnih protiv (Morgota)[melkor]. Njegov glas je bio toliko moćan da je odjekivao poput ratnih truba preko celog Belerijanda. Nakon sloma Angbanda, oduzeo je preostala dva (Silmarila)[silmarili] iz Morgotove gvozdene krune i čuvao ih u svom logoru. Primio je i pokajanog (Saurona)[mairon_sauron] na predaju, uputivši ga da se vrati u Aman na presudu pred Valarima."
   },
   {
     "id": "ose",
@@ -207,7 +207,7 @@
     "mother": null,
     "spouse": "uinen",
     "children": [],
-    "description": "Ose je Maja u službi Ulma koji upravlja morima, talasima i priobaljem Srednje zemlje. Njegova narav je divlja, buntovna i sklona nepredvidivim olujama, zbog čega su ga se mornari oduvek plašili. U pradavna vremena Melkor je pokušao da ga privoli sebi obećavajući mu gospodstvo nad svim vodama, ali ga je supruga Uinen obuzdala. Razvio je duboko prijateljstvo sa Vilovnjacima Telerima na obalama Belerijanda, učeći ih brodogradnji i pesmama vetra. Iako odan Ulmu, njegova plahovita priroda povremeno i dalje izaziva nemire na morskim pučinama."
+    "description": "Ose je (Maja)[majari] u službi (Ulma)[ulmo] koji upravlja morima, talasima i priobaljem Srednje zemlje. Njegova narav je divlja, buntovna i sklona nepredvidivim olujama, zbog čega su ga se mornari oduvek plašili. U pradavna vremena (Melkor)[melkor] je pokušao da ga privoli sebi obećavajući mu gospodstvo nad svim vodama, ali ga je supruga (Uinen)[uinen] obuzdala. Razvio je duboko prijateljstvo sa Vilovnjacima Telerima na obalama Belerijanda, učeći ih brodogradnji i pesmama vetra. Iako odan Ulmu, njegova plahovita priroda povremeno i dalje izaziva nemire na morskim pučinama."
   },
   {
     "id": "uinen",
@@ -221,7 +221,7 @@
     "mother": null,
     "spouse": "ose",
     "children": [],
-    "description": "Uinen je Maja i supruga Osea, čije se smirujuće prisustvo oseća u morskim strujama i bićima morskih dubina. Za razliku od svog burnog muža, ona donosi spokoj i smiruje talase koje Ose uzburka. Mornari i Numenorejci su joj se molili za mirno more, poštujući je kao svoju zaštitnicu. Volela je Vilovnjake Telere i gorko je plakala kada su Noldori izvršili pokolj nad njima u luci Alkvalonde. Zbog njenih suza i gneva mora, mnogi noldorski brodovi potonuli su u buri na putu ka Srednjoj zemlji."
+    "description": "Uinen je (Maja)[majari] i supruga (Osea)[ose], čije se smirujuće prisustvo oseća u morskim strujama i bićima morskih dubina. Za razliku od svog burnog muža, ona donosi spokoj i smiruje talase koje Ose uzburka. Mornari i Numenorejci su joj se molili za mirno more, poštujući je kao svoju zaštitnicu. Volela je Vilovnjake Telere i gorko je plakala kada su Noldori izvršili pokolj nad njima u luci (Alkvalonde)[alkvalonde]. Zbog njenih suza i gneva mora, mnogi noldorski brodovi potonuli su u buri na putu ka Srednjoj zemlji."
   },
   {
     "id": "ingve",
@@ -235,7 +235,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Ingve je bio predvodnik Vanjara (Plavokosih Vilovnjaka) i priznat je kao Uzvišeni Kralj svih Vilovnjaka na svetu. Bio je jedan od trojice poslanika koje je Orome poveo u Valinor kako bi se uverili u lepotu Drveća pre polaska čitavog naroda. Nakon dolaska na Zapad, nastanio se podno planine Tanikvetil blizu samog Manvea, koga je neizmerno poštovao. On i njegov narod nikada se nisu vratili u Srednju zemlju niti su učestvovali u pobunama Noldora. Smatra se najmudrijim i najuglednijim od svih vilovnjačkih prvaka prvog naraštaja."
+    "description": "Ingve je bio predvodnik Vanjara (Plavokosih Vilovnjaka) i priznat je kao Uzvišeni Kralj svih Vilovnjaka na svetu. Bio je jedan od trojice poslanika koje je (Orome)[orome] poveo u (Valinor)[valinor] kako bi se uverili u lepotu (Dva Drveta)[dva_drveta] pre polaska čitavog naroda. Nakon dolaska na Zapad, nastanio se podno planine Tanikvetil blizu samog (Manvea)[manwe], koga je neizmerno poštovao. On i njegov narod nikada se nisu vratili u Srednju zemlju niti su učestvovali u pobunama Noldora. Smatra se najmudrijim i najuglednijim od svih vilovnjačkih prvaka prvog naraštaja."
   },
   {
     "id": "finve",
@@ -249,7 +249,7 @@
     "mother": null,
     "spouse": "mirijela",
     "children": ["feanor", "fingolfin", "finarfin"],
-    "description": "Finve je bio vođa i prvi Uzvišeni Kralj Noldora (Dubokoumnih Vilovnjaka) koga je narod pratio na Velikom putovanju u Valinor. Sa prvom suprugom Mirijelom dobio je sina Feanora, najvećeg vilovnjačkog tvorca i kovača Silmarila. Nakon što je iscrpljena Mirijela zauvek usnula u Lorijenu, Finve se uz odobrenje Valara oženio Indisom iz roda Vanjara, dobivši Fingolfina i Finarfina. Taj drugi brak uneo je razdor i ljubomoru u porodicu, mada je Finve neizmerno voleo svog prvenca. Ubio ga je lično Melkor na kapiji utvrđenja Forminos prilikom krađe Silmarila, što je bila prva krv prolivena u Valinoru."
+    "description": "Finve je bio vođa i prvi Uzvišeni Kralj Noldora (Dubokoumnih Vilovnjaka) koga je narod pratio na Velikom putovanju u (Valinor)[valinor]. Sa prvom suprugom (Mirijelom)[mirijela] dobio je sina (Feanora)[feanor], najvećeg vilovnjačkog tvorca i kovača (Silmarila)[silmarili]. Nakon što je iscrpljena Mirijela zauvek usnula u Lorijenu, Finve se uz odobrenje (Valara)[valari] oženio (Indisom)[indis] iz roda Vanjara, dobivši (Fingolfina)[fingolfin] i (Finarfina)[finarfin]. Taj drugi brak uneo je razdor i ljubomoru u porodicu, mada je Finve neizmerno voleo svog prvenca. Ubio ga je lično (Melkor)[melkor] na kapiji utvrđenja Forminos prilikom krađe Silmarila, što je bila prva krv prolivena u Valinoru."
   },
   {
     "id": "tingol",
@@ -263,7 +263,7 @@
     "mother": null,
     "spouse": "melijana",
     "children": ["lutijena"],
-    "description": "Elve, u Belerijandu kasnije opštepoznat kao Elu Tingol, bio je kralj Telerija koji je predvodio svoj narod na maršu ka Zapadu. U začaranoj šumi Nan Elmot opčinila ga je pesma Maje Melijane, te je proveo vekove nepomičan gledajući u njene oči dok su mnogi saputnici nastavili put. Sa Melijanom se venčao i osnovao zaštićeno šumsko kraljevstvo Dorijat, postavši kralj Sindara (Sivih Vilovnjaka). Bio je najviši od svih Vilovnjaka i jedini Sindar koji je lično video svetlost Drveća pre dolaska tame. Zbog ponosa je postavio Berenu naizgled nemoguć zadatak da mu donese Silmaril za ruku ćerke Lutijene. Taj Silmaril postao je kletva njegovog kraljevstva, a sam Tingol je na kraju ubijen od strane patuljaka kovača iz Nogroda u sopstvenim riznicama."
+    "description": "Elve, u Belerijandu kasnije opštepoznat kao Elu Tingol, bio je kralj Telerija koji je predvodio svoj narod na maršu ka Zapadu. U začaranoj šumi Nan Elmot opčinila ga je pesma (Maje)[majari] (Melijane)[melijana], te je proveo vekove nepomičan gledajući u njene oči dok su mnogi saputnici nastavili put. Sa Melijanom se venčao i osnovao zaštićeno šumsko kraljevstvo (Dorijat)[dorijat], postavši kralj Sindara (Sivih Vilovnjaka). Bio je najviši od svih Vilovnjaka i jedini Sindar koji je lično video svetlost (Dva Drveta)[dva_drveta] pre dolaska tame. Zbog ponosa je postavio (Berenu)[beren] naizgled nemoguć zadatak da mu donese (Silmaril)[silmarili] za ruku ćerke (Lutijene)[lutijena]. Taj Silmaril postao je kletva njegovog kraljevstva, a sam Tingol je na kraju ubijen od strane patuljaka kovača iz Nogroda u sopstvenim riznicama."
   },
   {
     "id": "olve",
@@ -277,6 +277,6 @@
     "mother": null,
     "spouse": null,
     "children": ["earvena"],
-    "description": "Olve je mlađi brat Elu Tingola (Elvea) koji je preuzeo vođstvo nad Telerima nakon što je njegov brat misteriozno nestao u šumama Belerijanda. Doveo je svoj narod preko Velikog Mora do obala Eldamara, gde su sagradili prelepu labudovu luku Alkvalonde. Njegovi podanici postali su vrhunski graditelji belih jedrenjaka i ronioci za biserima podučeni od Osea. Kada je Feanor zahtevao njihove brodove radi progona Morgota, Olve je to dostojanstveno i nepokolebljivo odbio. Njegovo odbijanje dovelo je do Prvog Rodoubijanja, kada su Noldori mačevima napali nenaoružane Vilovnjake Telere u luci. Njegova kćerka Earvena udala se za Finarfina, povezujući dve kraljevske loze."
+    "description": "Olve je mlađi brat Elu (Tingola)[tingol] koji je preuzeo vođstvo nad Telerima nakon što je njegov brat misteriozno nestao u šumama Belerijanda. Doveo je svoj narod preko Velikog Mora do obala Eldamara, gde su sagradili prelepu labudovu luku (Alkvalonde)[alkvalonde]. Njegovi podanici postali su vrhunski graditelji belih jedrenjaka i ronioci za biserima podučeni od (Osea)[ose]. Kada je (Feanor)[feanor] zahtevao njihove brodove radi progona (Morgota)[melkor], Olve je to dostojanstveno i nepokolebljivo odbio. Njegovo odbijanje dovelo je do Prvog Rodoubijanja, kada su Noldori mačevima napali nenaoružane Vilovnjake Telere u luci. Njegova kćerka (Earvena)[earvena] udala se za (Finarfina)[finarfin], povezujući dve kraljevske loze."
   }
 ]

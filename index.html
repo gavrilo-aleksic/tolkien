@@ -50,10 +50,21 @@
       <main class="main-content">
         <!-- Početno stanje kada ništa nije izabrano -->
         <div id="empty-state" class="empty-state">
-          <div class="empty-icon">📖</div>
-          <h2>Pretražite likove Arde</h2>
-          <p>Izaberite nekog od predloženih karaktera ili upotrebite pretragu iznad:</p>
-          <div class="quick-chips" id="quick-chips"></div>
+          <!-- Sekcija istorije pregledanih (localStorage) -->
+          <div id="history-section" class="history-section" hidden>
+            <div class="history-header">
+              <span class="history-label">🕒 Nedavno pregledano</span>
+              <button id="clear-history-btn" class="clear-history-btn" title="Obriši istoriju">Očisti</button>
+            </div>
+            <div class="history-chips" id="history-chips"></div>
+          </div>
+
+          <div class="empty-prompt">
+            <div class="empty-icon">📖</div>
+            <h2>Pretražite likove Arde</h2>
+            <p>Izaberite nekog od predloženih karaktera ili upotrebite pretragu iznad:</p>
+            <div class="quick-chips" id="quick-chips"></div>
+          </div>
         </div>
 
         <!-- Glavna kartica lika (kompaktan dizajn bez nepotrebnog skrolovanja) -->
@@ -106,8 +117,8 @@
 
           <!-- Navigaciono dno kartice -->
           <footer class="card-footer">
-            <button id="back-nav-btn" class="nav-btn" hidden>&larr; Prethodni lik</button>
-            <span class="desc-hint">💡 Klik na označena imena otvara brzi uvid sa desne strane</span>
+            <button id="back-nav-btn" class="nav-btn" hidden>&larr; Prethodni</button>
+            <span class="desc-hint">💡 Klik na linkove u tekstu otvara desni panel</span>
           </footer>
         </article>
       </main>
