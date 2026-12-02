@@ -25,10 +25,13 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
    - Parsira format linkova u opisima: `(PRIKAZANI_TEKST)[ID_ENTITETA]` u interaktivne HTML dugmiće.
    - Normalizuje tekst za pretragu (uklanjanje kvačica `č, ć, š, ž, đ` i dijakritika).
    - Sanitizuje HTML (`escapeHTML`).
-3. **`CharacterRepository` (SRP & DIP)**:
+3. **`EntityRepository` (SRP & DIP)**:
    - Učitava `characters.json` preko `fetch()`.
    - Indeksira entitete u `Map` po `id` za pristup u $O(1)$ vremenu.
-   - Sadrži logiku filtriranja po rasama i pretrage (ime, izvorno ime, alijasi).
+   - Pri učitavanju jednom pravi normalizovani indeks pretrage (ime, izvorno ime, alijasi).
+   - Rangira rezultate: tačno poklapanje → počinje sa → počinje reč → sadrži.
+   - Filtrira po grupi rase: deo polja `race` pre zagrade (`"Vilovnjak (Noldor)"` → `"Vilovnjak"`).
+   - Tip entiteta čita iz opcionog polja `type` (`character` | `place` | `group`); podrazumevano `character`.
 4. **`Router` (SRP)**:
    - Sinhronizuje stanje sa `URLSearchParams` (`?char=<id>&inspect=<id>`).
    - Osluškuje `window.addEventListener('popstate')` kako bi podržao Back/Forward dugmad u browseru.
@@ -56,6 +59,8 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
 - **Pretraga umesto beskonačnih listi**:
   - Nema beskonačnog skrolovanja svih 300+ unosa.
   - Pretraga prikazuje do najviše 8 najrelevantnijih rezultata u instant padajućem meniju.
+  - Filter dugmad se generišu iz grupa rasa u bazi. Izabran filter bez upita prikazuje likove te grupe.
+  - Rezultati su dostupni tastaturom (strelice, Enter, Escape) i imaju ARIA combobox/listbox uloge.
 - **Desni panel (Slide-over drawer)**:
   - Klik na bilo koji entitet u opisu `(tekst)[id]` ili rođaka u traci otvara desni panel sa brzim uvidom.
   - Panel ima dugme `Otvori kao glavni profil →` koje promoviše taj lik u glavni prikaz.
@@ -111,3 +116,11 @@ python3 -m http.server 8000
 ```
 
 Otvoriti u pregledaču: `http://localhost:8080` (ili odgovarajući port).
+
+```bash
+# Provera baze (samo čita characters.json, nikad ga ne menja):
+node tools/validate.mjs characters.json
+```
+
+- **Greške** (prekidaju GitHub Action): duplikat `id`, nedostajuća obavezna polja, pogrešni tipovi, nerecipročne veze roditelj ↔ dete.
+- **Upozorenja**: linkovi i rodbina koji pokazuju na `id` koji još ne postoji u bazi, i jednostrani supružnici (npr. Finve je imao dve supruge).
