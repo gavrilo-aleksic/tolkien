@@ -9,7 +9,9 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
 - **Frontend**: Isključivo **Vanilla HTML5, CSS3 i moderni JavaScript (ES6+)**.
 - **Biblioteke**: **ZABRANJENO** korišćenje eksternih biblioteka, frejmvorka ili bundlera (bez React-a, Vue-a, jQuery-ja, Tailwind-a, Webpack-a itd.).
 - **Arhitektura**: Čista statička web aplikacija prilagođena za rad preko `live-server`-a i za direktan hosting na **GitHub Pages**.
-- **Baza podataka**: Isključivo statički JSON fajl (`characters.json`).
+- **Baze podataka**: Isključivo dva statička JSON fajla:
+  - `characters.json` — Glavna i jedina baza likova (duplikat `silmarillion_characters.json` je trajno obrisan).
+  - `locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
 - **Podela zaduženja**:
   - **Claude model**: Održava, refaktoriše i programira frontend kod (`index.html`, `style.css`, `app.js`). Ne menja JSON bazu ručno.
   - **Asistent**: Isključivo kreira, proširuje i ažurira JSON baze podataka (`characters.json`, `locations.json`...). Ne menja frontend kod nakon ovog podešavanja.
@@ -98,7 +100,30 @@ Svaki karakter u `characters.json` mora strogo poštovati sledeću strukturu:
 
 ---
 
-## 5. Pokretanje i Razvoj
+## 5. Format i Konvencije za Lokacije (`locations.json`)
+
+Geografski pojmovi se čuvaju u zasebnom fajlu `locations.json` i prate sledeću strukturu:
+
+```json
+{
+  "id": "jedinstveni_string_id",
+  "name": "Ime prilagođeno srpskom jeziku",
+  "name_original": "Izvorno vilenjačko / englesko ime",
+  "aliases": ["Druga imena"],
+  "type": "Kraljevstvo | Grad | Tvrđava | Reka | Planina | Šuma | Ostrvo | Regija",
+  "region": "Belerijand | Aman | Numenor | Srednja zemlja",
+  "rulers": ["id_vladara_1", "id_vladara_2"],
+  "notable_inhabitants": ["id_stanovnika_1", "id_stanovnika_2"],
+  "description": "Opis lokacije, značaj i istorijski događaji sa sintaksom (TEKST)[ID_ENTITETA].",
+  "warnings": [
+    "Opciona napomena o promeni imena, geografskim nedoumicama ili varijacijama u mapama"
+  ]
+}
+```
+
+---
+
+## 6. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:
