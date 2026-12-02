@@ -7,115 +7,149 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="app-container">
-    <header class="app-header">
-      <div class="header-content">
-        <h1 class="app-title">Silmarilion</h1>
-        <p class="app-subtitle">Interaktivni indeks i rodoslov likova</p>
-      </div>
-    </header>
-
-    <!-- Pretraga i Filteri -->
-    <section class="search-section">
-      <div class="search-box-wrapper">
-        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input 
-          type="search" 
-          id="search-input" 
-          class="search-input" 
-          placeholder="Pretraži po imenu, alijasu (npr. Tingol, Gortaur)..." 
-          autocomplete="off" 
-          spellcheck="false"
-        >
-        <button id="clear-search-btn" class="clear-btn" aria-label="Očisti pretragu" hidden>&times;</button>
-      </div>
-
-      <!-- Filter po vrsti/rasi -->
-      <div class="filter-pills" id="filter-pills">
-        <button class="pill active" data-filter="all">Svi</button>
-        <button class="pill" data-filter="Vala">Valari</button>
-        <button class="pill" data-filter="Maja">Majari</button>
-        <button class="pill" data-filter="Vilovnjak">Vilovnjaci</button>
-      </div>
-
-      <!-- Padajući meni / instant rezultati pretrage -->
-      <div id="search-results" class="search-results-dropdown" hidden></div>
-    </section>
-
-    <!-- Glavni prikaz karaktera -->
-    <main class="main-content">
-      <!-- Stanje kada nema izabranog lika -->
-      <div id="empty-state" class="empty-state">
-        <div class="empty-icon">📖</div>
-        <h2>Pretražite likove Arde</h2>
-        <p>Unesite ime ili alijas u pretragu iznad, ili kliknite na neki od predloženih karaktera:</p>
-        <div class="quick-chips" id="quick-chips">
-          <!-- Dinamički popunjeno -->
+  <div class="app-layout">
+    <div class="app-container">
+      <header class="app-header">
+        <div class="header-content">
+          <h1 class="app-title">Silmarilion</h1>
+          <p class="app-subtitle">Interaktivni indeks i rodoslov likova</p>
         </div>
-      </div>
+      </header>
 
-      <!-- Kartica detalja izabranog lika -->
-      <article id="character-card" class="character-card" hidden>
-        <div class="card-header">
-          <div class="title-group">
-            <h2 id="char-name" class="char-name"></h2>
-            <div id="char-original-name" class="char-original-name"></div>
+      <!-- Pretraga i Filteri -->
+      <section class="search-section">
+        <div class="search-box-wrapper">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input 
+            type="search" 
+            id="search-input" 
+            class="search-input" 
+            placeholder="Pretraži (npr. Tingol, Melkor, Sauron, Eru)..." 
+            autocomplete="off" 
+            spellcheck="false"
+          >
+          <button id="clear-search-btn" class="clear-btn" aria-label="Očisti pretragu" hidden>&times;</button>
+        </div>
+
+        <!-- Filter po rasi / vrsti -->
+        <div class="filter-pills" id="filter-pills">
+          <button class="pill active" data-filter="all">Svi</button>
+          <button class="pill" data-filter="Vala">Valari</button>
+          <button class="pill" data-filter="Maja">Majari</button>
+          <button class="pill" data-filter="Vilovnjak">Vilovnjaci</button>
+        </div>
+
+        <!-- Padajući meni za brze rezultate pretrage -->
+        <div id="search-results" class="search-results-dropdown" hidden></div>
+      </section>
+
+      <!-- Glavni prikaz karaktera -->
+      <main class="main-content">
+        <!-- Početno stanje kada ništa nije izabrano -->
+        <div id="empty-state" class="empty-state">
+          <div class="empty-icon">📖</div>
+          <h2>Pretražite likove Arde</h2>
+          <p>Izaberite nekog od predloženih karaktera ili upotrebite pretragu iznad:</p>
+          <div class="quick-chips" id="quick-chips"></div>
+        </div>
+
+        <!-- Glavna kartica lika (kompaktan dizajn bez nepotrebnog skrolovanja) -->
+        <article id="character-card" class="character-card" hidden>
+          <div class="card-header">
+            <div class="title-group">
+              <div class="name-row">
+                <h2 id="char-name" class="char-name"></h2>
+                <span id="char-original-name" class="char-original-name"></span>
+              </div>
+              <div class="meta-badges" id="char-badges">
+                <span id="badge-race" class="badge badge-race"></span>
+                <span id="badge-house" class="badge badge-house"></span>
+                <span id="badge-gender" class="badge badge-gender"></span>
+              </div>
+            </div>
+            <button id="close-card-btn" class="close-btn" title="Povratak na početak" aria-label="Zatvori karticu">&times;</button>
           </div>
-          <button id="close-card-btn" class="close-card-btn" title="Povratak na početak" aria-label="Zatvori karticu">&times;</button>
-        </div>
 
-        <!-- Oznake / Tagovi -->
-        <div class="meta-badges" id="char-badges">
-          <span id="badge-race" class="badge badge-race"></span>
-          <span id="badge-house" class="badge badge-house"></span>
-          <span id="badge-gender" class="badge badge-gender"></span>
-        </div>
+          <!-- Alijasi (jedan kompaktan red) -->
+          <div class="aliases-compact-row" id="char-aliases-section">
+            <span class="compact-label">Alijasi:</span>
+            <div id="char-aliases" class="alias-tags"></div>
+          </div>
 
-        <!-- Alijasi -->
-        <div class="aliases-section" id="char-aliases-section">
-          <span class="section-label">Poznat i kao:</span>
-          <div id="char-aliases" class="alias-tags"></div>
-        </div>
-
-        <!-- Porodica i veze -->
-        <section class="family-section">
-          <h3 class="section-heading">Rodoslov i veze</h3>
-          <div class="family-grid">
-            <div class="family-node">
-              <span class="node-label">Otac</span>
-              <div id="char-father" class="node-value">-</div>
+          <!-- Kompaktna rodbinska traka (zauzima minimalno vertikalnog prostora) -->
+          <div class="compact-family-bar" id="char-family-bar">
+            <div class="family-item" id="fam-father-wrap">
+              <span class="fam-label">Otac:</span>
+              <span id="char-father" class="fam-val">-</span>
             </div>
-            <div class="family-node">
-              <span class="node-label">Majka</span>
-              <div id="char-mother" class="node-value">-</div>
+            <div class="family-item" id="fam-mother-wrap">
+              <span class="fam-label">Majka:</span>
+              <span id="char-mother" class="fam-val">-</span>
             </div>
-            <div class="family-node">
-              <span class="node-label">Supružnik / Partner</span>
-              <div id="char-spouse" class="node-value">-</div>
+            <div class="family-item" id="fam-spouse-wrap">
+              <span class="fam-label">Supružnik:</span>
+              <span id="char-spouse" class="fam-val">-</span>
             </div>
-            <div class="family-node family-node-full">
-              <span class="node-label">Deca</span>
-              <div id="char-children" class="node-value node-children-list">-</div>
+            <div class="family-item family-item-children" id="fam-children-wrap">
+              <span class="fam-label">Deca:</span>
+              <div id="char-children" class="fam-children-list">-</div>
             </div>
           </div>
-        </section>
 
-        <!-- Opis -->
-        <section class="description-section">
-          <h3 class="section-heading">Biografija i uloga</h3>
-          <p id="char-description" class="char-description"></p>
-        </section>
+          <!-- Opis sa interaktivnim linkovima ka entitetima -->
+          <section class="description-section">
+            <p id="char-description" class="char-description"></p>
+          </section>
 
-        <!-- Navigaciona traka unutar kartice -->
-        <div class="card-footer">
-          <button id="back-nav-btn" class="nav-btn" hidden>&larr; Prethodni lik</button>
-          <span id="history-trail" class="history-trail"></span>
+          <!-- Navigaciono dno kartice -->
+          <footer class="card-footer">
+            <button id="back-nav-btn" class="nav-btn" hidden>&larr; Prethodni lik</button>
+            <span class="desc-hint">💡 Klik na označena imena otvara brzi uvid sa desne strane</span>
+          </footer>
+        </article>
+      </main>
+    </div>
+
+    <!-- Zatamnjenje pozadine za mobilne uređaje -->
+    <div id="side-panel-backdrop" class="side-panel-backdrop" hidden></div>
+
+    <!-- Desni panel (Slide-over drawer za brzi uvid u kliknuti entitet) -->
+    <aside id="side-panel" class="side-panel" aria-label="Brzi uvid u entitet" hidden>
+      <div class="side-panel-header">
+        <div class="panel-header-title">
+          <span class="panel-eyebrow">Brzi uvid</span>
+          <h3 id="panel-char-name" class="panel-title"></h3>
+          <span id="panel-char-original-name" class="panel-subtitle"></span>
         </div>
-      </article>
-    </main>
+        <button id="side-panel-close-btn" class="close-btn" aria-label="Zatvori desni panel">&times;</button>
+      </div>
+
+      <div class="side-panel-body">
+        <div class="meta-badges" id="panel-badges">
+          <span id="panel-badge-race" class="badge badge-race"></span>
+          <span id="panel-badge-house" class="badge badge-house"></span>
+        </div>
+
+        <div class="panel-section">
+          <h4 class="panel-section-title">O liku</h4>
+          <p id="panel-char-description" class="panel-description"></p>
+        </div>
+
+        <div class="panel-section" id="panel-family-section">
+          <h4 class="panel-section-title">Ključne veze</h4>
+          <div class="panel-family-chips" id="panel-family-chips"></div>
+        </div>
+      </div>
+
+      <div class="side-panel-footer">
+        <button id="panel-promote-btn" class="promote-btn">
+          Otvori kao glavni profil &rarr;
+        </button>
+      </div>
+    </aside>
   </div>
 
   <script src="app.js"></script>
