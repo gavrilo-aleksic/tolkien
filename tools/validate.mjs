@@ -82,8 +82,29 @@ byId.forEach((entity, id) => {
     }
   });
 
-  for (const [, , linkId] of (entity.description || '').matchAll(LINK_PATTERN)) {
-    if (!byId.has(linkId)) warnings.push(`${id}: link u opisu → "${linkId}" još ne postoji u bazi`);
+  const desc = entity.description || '';
+
+  // Validacija sintakse linkova i zagrada
+  if (/\(\(|\)\)|\[\[|\]\]/.test(desc)) {
+    errors.push(`${id}: neispravne dvostruke zagrade u opisu (npr. "((", "))", "[[", "]]")`);
+  }
+
+  if (/\(\s*\)\[/.test(desc)) {
+    errors.push(`${id}: prazan tekst u linku "()[id]"`);
+  }
+
+  if (/\]\s*\[/.test(desc)) {
+    errors.push(`${id}: neispravna sintaksa uzastopnih uglastih zagrada "][ "`);
+  }
+
+  for (const [fullMatch, linkText, linkId] of desc.matchAll(LINK_PATTERN)) {
+    if (!linkId || linkId.trim().length === 0) {
+      errors.push(`${id}: prazan ID u linku "${fullMatch}"`);
+    } else if (!ID_PATTERN.test(linkId)) {
+      errors.push(`${id}: neispravan ID linka "${linkId}" u "${fullMatch}"`);
+    } else if (!byId.has(linkId)) {
+      warnings.push(`${id}: link u opisu → "${linkId}" još ne postoji u bazi`);
+    }
   }
 });
 

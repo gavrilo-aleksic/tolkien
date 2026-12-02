@@ -87,7 +87,7 @@
     "mother": null,
     "spouse": "javana",
     "children": [],
-    "description": "Aule je (Vala)[valari] zadužen za materiju od koje je svet sačinjen, zemaljske dubine, metale i kamenje. Majstor je svih zanata i veština, a njegova dela su oblikovala izgled kopna (Arde)[arda]. Iz nestrpljenja i želje za bićima koja bi podučavao, tajno je stvorio (Sedam Otaca Patuljaka)[patuljci]. Kada ga je (Iluvatar)[eru_iluvatar] prekorio, ponizno se pokajao i podigao čekić da ih uništi, ali im je Eru udelio milost i udahnuo istinski život. Noldorski vilovnjaci su od njega naučili obradu dragulja i kovaštvo. Njegovi nekadašnji učenici među (Majarima)[majari] bili su Mairon ((Sauron))[mairon_sauron] i Kurumo ((Saruman))[saruman]."
+    "description": "Aule je (Vala)[valari] zadužen za materiju od koje je svet sačinjen, zemaljske dubine, metale i kamenje. Majstor je svih zanata i veština, a njegova dela su oblikovala izgled kopna (Arde)[arda]. Iz nestrpljenja i želje za bićima koja bi podučavao, tajno je stvorio (Sedam Otaca Patuljaka)[patuljci]. Kada ga je (Iluvatar)[eru_iluvatar] prekorio, ponizno se pokajao i podigao čekić da ih uništi, ali im je Eru udelio milost i udahnuo istinski život. Noldorski vilovnjaci su od njega naučili obradu dragulja i kovaštvo. Njegovi nekadašnji učenici među (Majarima)[majari] bili su Mairon (kasnije (Sauron)[mairon_sauron]) i Kurumo (kasnije (Saruman)[saruman])."
   },
   {
     "id": "javana",
@@ -139,7 +139,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Nijena je sestra (Mandosa)[namo_mandos] i Irmoa, koja boravi sama na zapadnim obalama (Valinora)[valinor] gledajući u Prazninu. Njena suština je tuga, ali njene suze ne donose beznađe već mudrost, saosećanje i snagu duha. Oplakivala je svaku ranu koju je (Melkor)[melkor] naneo (Ardi)[arda] tokom stvaranja sveta. Svojim suzama zalivala je Ezellohar i omogućila rađanje (Dva Drveta Valinora)[dva_drveta]. Najmudriji među (Majarima)[majari], Olorin ((Gandalf))[gandalf], učio je od nje o strpljenju i milosrđu pre nego što je poslat u Srednju zemlju."
+    "description": "Nijena je sestra (Mandosa)[namo_mandos] i Irmoa, koja boravi sama na zapadnim obalama (Valinora)[valinor] gledajući u Prazninu. Njena suština je tuga, ali njene suze ne donose beznađe već mudrost, saosećanje i snagu duha. Oplakivala je svaku ranu koju je (Melkor)[melkor] naneo (Ardi)[arda] tokom stvaranja sveta. Svojim suzama zalivala je Ezellohar i omogućila rađanje (Dva Drveta Valinora)[dva_drveta]. Najmudriji među (Majarima)[majari], Olorin (kasnije (Gandalf)[gandalf]), učio je od nje o strpljenju i milosrđu pre nego što je poslat u Srednju zemlju."
   },
   {
     "id": "orome",
@@ -233,7 +233,7 @@
     "children": [
       "lutijena"
     ],
-    "description": "Melijana je (Maja)[majari] izuzetne lepote i mudrosti koja je u (Valinoru)[valinor] služila Vanu i Este i pevala u Lorijenskim vrtovima. Dolaskom u Srednju zemlju, u šumi Nan Elmot opčinila je vilovnjačkog kralja Elvea ((Tingola))[tingol] svojom pesmom. Njih dvoje su osnovali skriveno kraljevstvo (Dorijat)[dorijat], gde je uspostavila 'Melijanin Pojas' — neprobojnu magijsku barijeru protiv zlih sila. Iz njihovog braka rođena je (Lutijena)[lutijena], najlepša među svom decom (Arde)[arda]. Melijana je jedina među Majarima koja se udala za nekog od (Iluvatarove)[eru_iluvatar] dece i unela božansku lozu među Vilovnjake i Ljude. Nakon Tingolove pogibije i pada Dorijata, vratila se u Valinor skrhana tugom."
+    "description": "Melijana je (Maja)[majari] izuzetne lepote i mudrosti koja je u (Valinoru)[valinor] služila Vanu i Este i pevala u Lorijenskim vrtovima. Dolaskom u Srednju zemlju, u šumi Nan Elmot opčinila je vilovnjačkog kralja Elvea (kasnije (Tingola)[tingol]) svojom pesmom. Njih dvoje su osnovali skriveno kraljevstvo (Dorijat)[dorijat], gde je uspostavila 'Melijanin Pojas' — neprobojnu magijsku barijeru protiv zlih sila. Iz njihovog braka rođena je (Lutijena)[lutijena], najlepša među svom decom (Arde)[arda]. Melijana je jedina među Majarima koja se udala za nekog od (Iluvatarove)[eru_iluvatar] dece i unela božansku lozu među Vilovnjake i Ljude. Nakon Tingolove pogibije i pada Dorijata, vratila se u Valinor skrhana tugom."
   },
   {
     "id": "eonve",
@@ -860,8 +860,10 @@
     "gender": "ženski",
     "father": "finarfin",
     "mother": "earvena",
-    "spouse": null,
-    "children": [],
+    "spouse": "celeborn",
+    "children": [
+      "kelebrijana"
+    ],
     "description": "Galadrijela je bila najmlađe dete i jedina kći (Finarfina)[finarfin] i (Earvene)[earvena], najmoćnija i najlepša među svim Vilovnjakinjama koje su kročile Srednjom zemljom. Njena kosa od zlata i srebra blistala je takvim sjajem da se govorilo kako je u njoj uhvaćena svetlost (Dva Drveta Valinora)[dva_drveta], što je nadahnulo (Feanora)[feanor] da stvori (Silmarile)[silmarili]. Vođena ponosom i željom da vlada sopstvenim zemljama, napustila je (Valinor)[valinor] i prešla smrtonosni Helkarakse sa (Fingolfinovim)[fingolfin] narodom. U Belerijandu je dugo boravila u (Dorijatu)[dorijat], gde je stekla mudrost od kraljice (Melijane)[melijana] i zavolela plemenitog Sindara Keleborna. Bila je jedna od retkih koja je od samog početka prozrela (Sauronove)[mairon_sauron] obmane pod krinkom Anatara u Drugom dobu. Od (Kelebrimbora)[kelebrimbor] je dobila Neniju, Prsten Vode, kojim je vekovima štitila i održavala netaknutu lepotu šumskog kraljevstva Lotlorijen. Na kraju Trećeg doba odolela je iskušenju Jedinstvenog Prstena koji joj je ponudio Frodo, prihvativši sudbinu i povratak na Zapad gde joj je oprošteno izgnanstvo."
   },
   {
@@ -880,7 +882,9 @@
     "father": "tingol",
     "mother": "melijana",
     "spouse": "beren",
-    "children": [],
+    "children": [
+      "dior"
+    ],
     "description": "Lutijena je bila kći kralja Elu (Tingola)[tingol] i (Maje)[majari] (Melijane)[melijana], slavljena kao najlepše i najdraže biće ikada rođeno u (Ardi)[arda]. Njen glas i ples u šumama Neldoreta očarali su smrtnika (Berena)[beren], koji ju je nazvao Tinuvijel ('Kći Sutona' ili 'Slavuj'). Kada je Tingol zatražio (Silmaril)[silmarili] iz krune (Morgota)[melkor] kao cenu za njenu ruku, Lutijena je pobegla iz Dorijata da pomogne voljenom. Uz pomoć vernog vukača Huana srušila je (Sauronovu)[mairon_sauron] kulu Tol-in-Gaurhot i oslobodila utamničenog Berena. Preobučena u vučje i slepomišje ruho, stupila je u najdublju dvoranu Angbanda i svojom magičnom pesmom uspavala samog Morgota i čitav njegov dvor. Dok je Mračni Gospodar ležao u snu, Beren je nožem isekao Silmaril iz njegove gvozdene krune. Nakon Berenove pogibije od zveri Karkarota, Lutijena je umrla od tuge i pred dvorom (Mandosa)[namo_mandos] otpevala pesmu tolikog bola da je ganula samog sudiju mrtvih. Dobila je jedinstven izbor: da se sa Berenom vrati u Srednju zemlju kao smrtno biće, odreknuvši se besmrtnosti radi večne ljubavi."
   },
   {
@@ -988,7 +992,9 @@
     "father": null,
     "mother": null,
     "spouse": null,
-    "children": [],
+    "children": [
+      "sejkoba"
+    ],
     "description": "Ungolijant je bila drevna, zlokobna neman u obličju džinovskog pauka čije poreklo ni sami Eldari nisu poznavali, začeta u tami koja okružuje (Ardu)[arda]. Obitavala je na pustim južnim liticama Avatara, tkajući paučinu od crne Netmine koja je gutala i proždirala svaku svetlost. (Melkor)[melkor] ju je pridobio obećanjem da će utoliti njenu večnu, neutoljivu glad svim blagom koje poželi ukoliko mu pomogne u osveti. Zaogrnuti plaštom crne magle prikrali su se brdu Ezellohar u (Valinoru)[valinor], gde je svojim otrovnim rilom probila (Dva Drveta)[dva_drveta], isisala njihove svetlosne sokove i zatrovala ih do korena. Tokom bekstva u Srednju zemlju narasla je do zastrašujućih razmera, proždravši sve dragulje Forminosa, a zatim zatražila i same (Silmarile)[silmarili]. Kada je Melkor odbio da joj preda dragulje, obavila ga je crnom mrežom i počela da ga guši, nateravši ga da ispusti strašan krik koji je probudio balroge podno Angbanda. Spasao ga je (Gotmog)[gotmog] sa vatrenim bičevima koji su rasterali pauka i naterali je u bekstvo u klance Nan Dungorteba. Tamo se parila sa drugim paukolikim stvorenjima ostavivši za sobom zao porod, a prema predanju na kraju je u neutoljivoj gladi proždrla samu sebe."
   },
   {
@@ -1078,7 +1084,9 @@
     "father": "barahir",
     "mother": null,
     "spouse": "lutijena",
-    "children": [],
+    "children": [
+      "dior"
+    ],
     "description": "Beren, sin (Barahira)[barahir], bio je najveći junak među Ljudima Prvog doba. Nakon pogibije svog oca i družine na Tarn Aeluinu, sam je godinama prkosio silama (Melkora)[melkor] u Dordonionu, pre nego što je preko strašnih planina Gorgorota prešao u skriveni (Dorijat)[dorijat]. Tamo je ugledao (Lutijenu)[lutijena], kćer kralja (Tingola)[tingol] i (Melijane)[melijana], i među njima se rodila večna ljubav. Kako bi dobio njenu ruku, prihvatio je Tingolov nemogući zahtev da donese (Silmaril)[silmarili] iz Morgotove gvozdene krune u Angbandu. Uz pomoć Lutijene, (Finroda Felagunda)[finrod] i velikog psa Huana, uspeo je da otme dragulj, ali mu je ruku sa Silmarilom odgrizao vuk (Karkarot)[karkarot]. Nakon tragične smrti u lovu na zver, Lutijenina pesma pred (Mandosom)[namo_mandos] izmolila je da oboje budu vraćeni u život kao smrtnici, te su proživeli mirne dane na Tol Galenu."
   },
   {
@@ -1344,8 +1352,8 @@
     "race": "Polu-vilovnjak",
     "house": "Kuća Tingolova / Kuća Beorova",
     "gender": "ženski",
-    "father": null,
-    "mother": null,
+    "father": "dior",
+    "mother": "nimlota",
     "spouse": "earendil",
     "children": [
       "elrond",
@@ -1366,8 +1374,10 @@
     "gender": "muški",
     "father": "earendil",
     "mother": "elvinga",
-    "spouse": null,
-    "children": [],
+    "spouse": "kelebrijana",
+    "children": [
+      "arvena"
+    ],
     "description": "Elrond Polu-vilovnjak, sin (Earendila)[earendil] i (Elvinge)[elvinga], jedan je od najmudrijih i najplemenitijih likova čitave istorije Srednje zemlje. Kao dečaka su ga tokom pada Ušća Siriona zarobili (Maedros)[maedros] i (Maglor)[maglor], koji su se prema njemu odnosili sa pažnjom. Nakon Rata Besnih izabrao je da pripada Prvorođenima, dok je njegov brat (Elros)[elros] izabrao sudbinu Ljudi. U Drugom dobu služio je kao vojskovođa (Gil-galada)[gil_galad] i osnovao utočište Imladris (Rivendel) tokom rata protiv (Saurona)[mairon_sauron]. Bio je nosilac Vilovnjačkog Prstena Vilje i čuvar nasledstva i sećanja Drevnih Dana kroz Treće doba."
   },
   {
@@ -1539,5 +1549,727 @@
     "spouse": null,
     "children": [],
     "description": "Finduilas Faelivrin bila je kći kralja (Orodreta)[orodret] i princeza Nargotronda. Zbog svoje nežne lepote i hoda poput sunca na jezeru Ivrin, Vilovnjaci su je zvali Faelivrin. Bila je zaručena za Gwindora, ali se nakon njegovog povratka u nju zaljubio (Turin)[turin], prema kome je i sama gajila duboku ljubav. Prilikom Pada Nargotronda zarobili su je orci. Dok su je vodili u Angband, Turin zaveden lažima zmaja (Glaurunga)[glaurung] nije krenuo za njom. Kada su ljudi iz Brehila pokušali da je oslobode na prelazima Teiglina, orci su je prikovali kopljem za drvo kod Haudh-en-Elleth."
+  },
+  {
+    "id": "irmo_lorien",
+    "name": "Irmo (Lorijen)",
+    "name_original": "Irmo (Lórien)",
+    "aliases": [
+      "Lorijen",
+      "Gospodar Snova"
+    ],
+    "race": "Vala",
+    "house": "Feanturi",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": "este",
+    "children": [],
+    "description": "Irmo, koga svi u (Valinoru)[valinor] zovu Lorijen po imenu njegovih prelepih vrtova, jeste Gospodar vizija, snova i spokoja. Njegovi vrtovi u Amanu najlepše su mesto na svetu, ispunjeni srebrnim vrbama i jezerima gde se čak i sami (Valari)[valari] odmaraju od tereta upravljanja (Ardom)[arda]. Mlađi je brat (Mandosa)[namo_mandos] i sa njim čini braću Feanture (Gospodare Duhova). U njegovim dvorima boravila je i (Melijana)[melijana] pre odlaska u Srednju zemlju. Donosi isceljenje umornim dušama kroz blaženi san i mirne vizije."
+  },
+  {
+    "id": "este",
+    "name": "Este",
+    "name_original": "Estë",
+    "aliases": [
+      "Este Nežna",
+      "Isceliteljka"
+    ],
+    "race": "Vala",
+    "house": "Feanturi",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "irmo_lorien",
+    "children": [],
+    "description": "Este Nežna je supruga (Irmoa)[irmo_lorien], Valijera zadužena za odmor, isceljenje rana i olakšanje od umora. Nosi sivo ruho, a njen dar celom svetu je miran počinak. Ne hoda danju, već spava na šumovitom ostrvu usred jezera Lorelin u vrtovima Lorijena. Svi stanovnici Valinora piju sa njenih izvora i nalaze okrepljenje. Nije sklona ratu niti velelepnim građevinama, ali je njeno milosrđe lek za svaku bol i tugu u (Ardi)[arda]."
+  },
+  {
+    "id": "vaire",
+    "name": "Vaire",
+    "name_original": "Vairë",
+    "aliases": [
+      "Vaire Tkalja"
+    ],
+    "race": "Vala",
+    "house": "Feanturi",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "namo_mandos",
+    "children": [],
+    "description": "Vaire Tkalja je supruga (Mandosa)[namo_mandos], koja boravi u njegovim prostranim dvoranama na zapadu Amana. Njen zadatak je tkanje istorije: sve što se ikada dogodilo u vremenu od Velike Muzike ona prepliće u svoje čudesne tapiserije. Kako doba odmiču, njene tkane priče prekrivaju sve zidove Kuća Mrtvih, tako da dvorane Mandosa čuvaju celokupno sećanje na sudbinu sveta. Preko njenih tapiserija duše umrlih mogu videti istoriju svojih naroda dok čekaju konačnu presudu."
+  },
+  {
+    "id": "vana",
+    "name": "Vana",
+    "name_original": "Vána",
+    "aliases": [
+      "Vana Večno-mlada"
+    ],
+    "race": "Vala",
+    "house": "Aratari",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "orome",
+    "children": [],
+    "description": "Vana Večno-mlada je mlađa sestra (Javane)[javana] i supruga silnog lovca (Oromea)[orome]. Sve cveće procveta kada ona prođe i otvara se njenom pogledu, a sve ptice pevaju radosno pri njenom dolasku. Živi u prelepim vrtovima prepunim zlatnog cveća u Valinoru i često prati svog supruga u pohodima kroz šume. Njena suština je mladost, prolećno buđenje i neprolazna svežina života."
+  },
+  {
+    "id": "nesa",
+    "name": "Nesa",
+    "name_original": "Nessa",
+    "aliases": [
+      "Nesa Igračica"
+    ],
+    "race": "Vala",
+    "house": null,
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "tulkas",
+    "children": [],
+    "description": "Nesa Igračica je sestra (Oromea)[orome] i supruga veselog (Tulkasa)[tulkas]. Čuvena je po neverovatnoj hitrini i gipkosti — brža je od šumskih jelena koji je prate u trku kroz zelena polja Valinora. Uživa u plesu na uvek zelenim travnjacima Ezellohara pod svetlošću Drveća. Kada je Tulkas ušao u (Ardu)[arda] i doveo do prvog povlačenja (Melkora)[melkor], njihovo venčanje proslavljeno je kao najveće slavlje proleća Arde."
+  },
+  {
+    "id": "gandalf",
+    "name": "Gandalf",
+    "name_original": "Gandalf (Olórin)",
+    "aliases": [
+      "Olorin",
+      "Mitrandir",
+      "Beli Jahač",
+      "Sivi Hodočasnik",
+      "Inkanus",
+      "Tarkun"
+    ],
+    "race": "Maja (Istari)",
+    "house": "Narod Manvea i Nijene",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Prvobitno Maja po imenu Olorin, bio je najmudriji među Majarima koji je učio o saosećanju i strpljenju od (Nijene)[niena] u Valinoru. U Trećem dobu poslat je u Srednju zemlju kao jedan od petorice Istara (Čarobnjaka) kako bi podstakao otpor protiv (Saurona)[mairon_sauron]. (Kirdan)[kirdan] mu je na dolasku poverio Narju, Vilovnjački Prsten Vatre. Za razliku od (Sarumana)[saruman], ostao je nepokolebljivo veran svom zadatku, neumorno lutajući i bodreći Vilovnjake, Ljude i Hobite. Poginuo je u dvoboju sa Balrogom u rudnicima Morije, ali ga je sam (Eru Iluvatar)[eru_iluvatar] vratio kao Gandalfa Belog sa uvećanom moći. Bio je glavni arhitekta pobede u Ratu za Prsten."
+  },
+  {
+    "id": "saruman",
+    "name": "Saruman",
+    "name_original": "Saruman (Curumo)",
+    "aliases": [
+      "Kurumo",
+      "Kurunir",
+      "Saruman Beli",
+      "Mnogobojni",
+      "Šarki"
+    ],
+    "race": "Pali Maja (Istari)",
+    "house": "Nekada Auleov narod",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Prvobitno Maja Kurumo iz naroda (Aulea)[aule], Saruman je bio poglavar Reda Istara i vođa Belog Veća. Vrhunski stručnjak za zanate i istoriju Prstenova Moći, nastanio se u kuli Ortank u Izengardu. Međutim, ponos i potajna želja za sopstvenom vlašću naveli su ga da koristi Palantir, preko koga ga je zaveo i potčinio (Sauron)[mairon_sauron]. Izdao je Veće, stvorio vojsku Uruk-haia i napao Rohan, ali su njegovu tvrđavu uništili Enti predvođeni (Drvobradom)[drvobrad]. Nakon gubitka moći i proterivanja iz Izengarda, pobegao je u Okrug gde je sejao teror pod imenom Šarki, dok ga nije ubio sopstveni sluga Crvotočina."
+  },
+  {
+    "id": "radagast",
+    "name": "Radagast",
+    "name_original": "Radagast (Aiwendil)",
+    "aliases": [
+      "Aivendil",
+      "Radagast Smeđi",
+      "Prijatelj Zveri"
+    ],
+    "race": "Maja (Istari)",
+    "house": "Javanin narod",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Radagast Smeđi, prvobitno Maja Aivendil u službi (Javane)[javana], poslat je u Srednju zemlju na njen izričit zahtev kao zaštitnik flore i faune. Nastanio se u Rosgobelu blizu južnih granica Mrke šume. Bio je vrstan poznavalac bilja, divljih zveri i ptica, sa kojima je mogao slobodno da razgovara. Iako je zanemario primarnu borbu protiv Saurona posvetivši se brizi o životinjama, ptice pod njegovim vođstvom služile su kao oči i saveznici (Gandalfa)[gandalf] i Belog Veća."
+  },
+  {
+    "id": "celeborn",
+    "name": "Keleborn",
+    "name_original": "Celeborn",
+    "aliases": [
+      "Gospodar Lorijena",
+      "Teleporno"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": "Kuća Tingolova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": "galadrijela",
+    "children": [
+      "kelebrijana"
+    ],
+    "description": "Keleborn je bio plemić iz (Dorijata)[dorijat], srodnik kralja (Tingola)[tingol]. U šumama Dorijata upoznao je i zavoleo noldorsku princezu (Galadrijelu)[galadrijela], sa kojom je stupio u brak i proživeo sva tri doba sveta. Nakon pada Belerijanda prešao je u Eregion, a u Trećem dobu zajedno sa Galadrijelom vladao je šumskim carstvom Lotlorijenom kao Gospodar Šume. Bio je mudar i staložen vođa, cenjen među svim Vilovnjacima. Posle Odlasaka na Zapad još neko vreme je boravio u Rivendelu pre nego što je i sam zaplovio ka Amanu.",
+    "warnings": [
+      "U objavljenom Silmarilionu Keleborn je Sindar iz Dorijata, dok je u kasnijim tekstovima u Nedovršenim pričama Tolkin razmatrao verziju po kojoj je on Teleri princ iz Alkvalondea pod imenom Teleporno."
+    ]
+  },
+  {
+    "id": "kelebrijana",
+    "name": "Kelebrijana",
+    "name_original": "Celebrían",
+    "aliases": [
+      "Gospa Celebríana"
+    ],
+    "race": "Vilovnjak (Noldor / Sindar)",
+    "house": "Kuća Finarfinova",
+    "gender": "ženski",
+    "father": "celeborn",
+    "mother": "galadrijela",
+    "spouse": "elrond",
+    "children": [
+      "arvena"
+    ],
+    "description": "Kelebrijana je bila kći (Keleborna)[celeborn] i (Galadrijele)[galadrijela], u čijim venama su se spojile kraljevske loze Noldora i Sindara. U Drugom dobu udala se za (Elronda)[elrond] i rodila mu kćer (Arvenu)[arvena] i sinove blizance Eladana i Elrohira. U Trećem dobu, dok je putovala preko Crvenog roga u posetu roditeljima u Lorijen, upala je u zasedu orka koji su je zarobili i mučili otrovnim oružjem. Iako su je sinovi spasili a Elrond izlečio njene telesne rane, trauma je bila neizlečiva, te je naredne godine otplovila preko Mora u Valinor tražeći večni spokoj."
+  },
+  {
+    "id": "dior",
+    "name": "Dior",
+    "name_original": "Dior Eluchíl",
+    "aliases": [
+      "Dior Aranel",
+      "Eluhil",
+      "Tingolov Naslednik"
+    ],
+    "race": "Polu-vilovnjak",
+    "house": "Kuća Tingolova / Kuća Beorova",
+    "gender": "muški",
+    "father": "beren",
+    "mother": "lutijena",
+    "spouse": "nimlota",
+    "children": [
+      "elvinga"
+    ],
+    "description": "Dior Eluhil (Tingolov Naslednik) bio je sin (Berena)[beren] i (Lutijene)[lutijena], prvi rođeni Polu-vilovnjak u istoriji Arde, sa primesom božanske krvi Maje (Melijane)[melijana]. Oženio se (Nimlotom)[nimlota] i nasledio presto Dorijata nakon Tingolove pogibije, obnovivši sjaj Menegrota. Kada su Beren i Lutijena konačno preminuli, dobio je ogrlicu Nauglamir sa (Silmarilom)[silmarili]. Zbog zakletve, sinovi (Feanora)[feanor] su napali Dorijat u Drugom Rodoubijanju. Dior se hrabro borio i lično ubio (Kelegorma)[kelegorm], a ranio (Kurufina)[kurufin] i (Karantira)[karantir] pre nego što je pao. Njegova kćerka (Elvinga)[elvinga] uspela je da pobegne sa Silmarilom."
+  },
+  {
+    "id": "nimlota",
+    "name": "Nimlota",
+    "name_original": "Nimloth",
+    "aliases": [
+      "Kraljica Dorijata"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": "Kuća Tingolova",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "dior",
+    "children": [
+      "elvinga"
+    ],
+    "description": "Nimlota je bila sindarinska plemkinja iz šuma Belerijanda koja se udala za (Diora)[dior], sina Berena i Lutijene. Postala je kraljica obnovljenog kraljevstva (Dorijat)[dorijat] i majka (Elvinge)[elvinga] i sinova Elureda i Elurina. Poginula je u Menegrotu tokom Drugog Rodoubijanja kada su Feanorovi sinovi napali grad radi otimanja Silmarila."
+  },
+  {
+    "id": "glorfindel",
+    "name": "Glorfindel",
+    "name_original": "Glorfindel",
+    "aliases": [
+      "Glorfindel Zlatokosi",
+      "Gospodar Kuće Zlatnog Cveta"
+    ],
+    "race": "Vilovnjak (Noldor)",
+    "house": "Kuća Fingolfinova / Gondolin",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Glorfindel je bio plemić Gondolina i vođa Kuće Zlatnog Cveta, slavan po junaštvu i zlatnoj kosi. Prilikom Pada Gondolina, pokrivao je odstupnicu izbeglicama koje su predvodili (Tuor)[tuor] i (Idril)[idril] kroz klanac Kirith Toronath. Tamo se sukobio sa Balrogom u legendarnom dvoboju na litici i pobedio neman, ali je zajedno sa njom pao u ponor. Zbog njegove nesebične žrtve, Valari su mu povratili telo u Amanu i poslali ga nazad u Srednju zemlju u Drugom dobu. U Trećem dobu služio je (Elrondu)[elrond] u Rivendelu i spasao (Froda)[frodo] od Crnih Jahača na gazu Bruinena.",
+    "warnings": [
+      "Tolkin je u kasnijim esejima potvrdio da je Glorfindel iz Gondolina i Glorfindel iz Rivendela jedna te ista ličnost koja je reinkarnirana u Valinoru i poslata nazad u Srednju zemlju."
+    ]
+  },
+  {
+    "id": "huan",
+    "name": "Huan",
+    "name_original": "Huan",
+    "aliases": [
+      "Huan Pas od Valinora"
+    ],
+    "race": "Zver",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Huan je bio veliki lovački pas Valinora koga je Vala (Orome)[orome] poklonio (Kelegormu)[kelegorm]. Pratio je svog gospodara u pobuni Noldora, ali je njegova vernost pripala (Lutijeni)[lutijena] kada je shvatio zlu nameru braće. Proročanstvo je nalagalo da Huan može progovoriti samo tri puta u životu i da će poginuti tek od najstrašnijeg vuka na svetu. Sam je pobedio sve vukodlake Tol-in-Gaurhota, savladao (Draugluina)[draugluin] i naterao u bekstvo samog (Saurona)[mairon_sauron]. Pratio je (Berena)[beren] i Lutijenu u potrazi za Silmarilom, a stradao je u dvoboju ubivši vuka (Karkarota)[karkarot]."
+  },
+  {
+    "id": "elendil",
+    "name": "Elendil",
+    "name_original": "Elendil the Tall",
+    "aliases": [
+      "Elendil Visoki",
+      "Voronda",
+      "Prvi Uzvišeni Kralj"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Loza Elrosa / Kuća Andunije",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "isildur",
+      "anarion"
+    ],
+    "description": "Elendil Visoki bio je vođa Vernih Numenorejaca i sin Amandila, poslednjeg gospodara Andunije. Kada je oholi kralj Ar-Farazon zaveo Numenor u propast pod Sauronovim uticajem, Elendil je sa sinovima (Isildurom)[isildur] i (Anarionom)[anarion] na devet brodova pobegao od Potapanja Numenora u Srednju zemlju. Tamo je osnovao kraljevstva Arnor na severu i Gondor na jugu, postavši prvi Uzvišeni Kralj Dúnedaina. Sa kraljem (Gil-galadom)[gil_galad] sklopio je Poslednji Savez Vilovnjaka i Ljudi. U podnožju Planine Usuda lično se borio sa (Sauronom)[mairon_sauron] i pao u boju, pri čemu se njegov mač Narsil slomio pod njegovim telom."
+  },
+  {
+    "id": "isildur",
+    "name": "Isildur",
+    "name_original": "Isildur",
+    "aliases": [
+      "Kralj Gondora i Arnora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "elendil",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Isildur je bio stariji sin (Elendila)[elendil], hrabri princ koji je u Numenoru rizikovao život da spase mladicu Belog Drveta Nimleta pre nego što ga je Sauron spalio. U Srednjoj zemlji osnovao je grad Minas Itil i vladao Gondorom zajedno sa bratom (Anarionom)[anarion]. U opsadi Barad-dura, nakon očeve pogibije, odlomkom mača Narsila odsekao je Jedinstveni Prsten sa Sauronove ruke. Odbio je savete (Elronda)[elrond] da uništi Prsten u vatri Planine Usuda, zadržavši ga kao nasledstvo svog roda. Na putu na sever upao je u zasedu orka na Poljima Perunika, gde ga je Prsten izdao skliznuvši sa prsta u reci Anduin, ostavivši ga na milost orkovskim strelama."
+  },
+  {
+    "id": "anarion",
+    "name": "Anarion",
+    "name_original": "Anárion",
+    "aliases": [
+      "Kralj Gondora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "elendil",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Anarion je bio mlađi sin (Elendila)[elendil] i suvladar Gondora sa bratom (Isildurom)[isildur]. Osnovao je grad Minas Anor (kasnije Minas Tirit). Godinama je uspešno branio Osgilijat i granice Gondora od Sauronovih napada dok je Isildur tražio pomoć na severu. Tokom dugogodišnje Opsade Barad-dura u Ratu Poslednjeg Saveza poginuo je od kamena bačenog sa Mračne Kule, pre nego što je tvrđava konačno pala."
+  },
+  {
+    "id": "frodo",
+    "name": "Frodo Bagins",
+    "name_original": "Frodo Baggins",
+    "aliases": [
+      "Nosilac Prstena",
+      "Devetoprsti"
+    ],
+    "race": "Hobit",
+    "house": "Baginsi od Bagrema",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Frodo Bagins iz Okruga bio je Nosilac Jedinstvenog Prstena u Ratu za Prsten. Nasledio je Prsten i dvor Bagrem od svog strica (Bilba)[bilbo]. Na savet (Gandalfa)[gandalf], prihvatio je na Elrondovom savetu u Rivendelu zastrašujući zadatak da odnese Prsten u samo srce Mordora i uništi ga u vatri Planine Usuda. Iako je trpeo rane od Morgul-sečiva i strahovito duhovno breme Prstena, uz neprocenjivu pomoć (Sema Gemdžija)[sem] i (Goluma)[golum] stigao je do Pukotina Usuda. Tamo je podlegao moći Prstena, ali ga je Golumovo otimanje nehotično uništilo. Zbog neisceljenih rana, dopušteno mu je da zajedno sa Gandalfom, Bilbom i (Galadrijelom)[galadrijela] otplovi na Zapad u Valinor."
+  },
+  {
+    "id": "sem",
+    "name": "Semvajs Gemdži",
+    "name_original": "Samwise Gamgee",
+    "aliases": [
+      "Sem Hrabri",
+      "Vrtlar"
+    ],
+    "race": "Hobit",
+    "house": "Gemdžiji",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Semvajs Gemdži bio je Frodov odani baštovan i saputnik, čija su nesebična vernost, hrabrost i nepokolebljivo srce omogućili uspeh misije Uništenja Prstena. Pratio je (Froda)[frodo] kroz sve opasnosti, odbranio ga od džinovskog pauka (Šelobe)[sejkoba] i nosio ga na sopstvenim leđima uz padine Planine Usuda. Kratko je i sam nosio Prsten, ali je ostao čist od njegove pohlepe. Nakon Rata obnovio je opustošeni Okrug sadeći drveće pomoću Galadrijelinog vilovnjačkog praha, i dugi niz godina služio kao omiljeni gradonačelnik pre nego što je i sam, kao poslednji Nosilac Prstena, otplovio na Zapad."
+  },
+  {
+    "id": "bilbo",
+    "name": "Bilbo Bagins",
+    "name_original": "Bilbo Baggins",
+    "aliases": [
+      "Gospodin Bagins",
+      "Pronalazač Prstena"
+    ],
+    "race": "Hobit",
+    "house": "Baginsi od Bagrema",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Bilbo Bagins bio je hobit iz Okruga koga je (Gandalf)[gandalf] neočekivano poveo na pohod sa (Torinom Hrastokožem)[torin_hrastostit] radi preotimanja Samotne planine od zmaja (Smauga)[smaug]. Tokom tog putovanja pronašao je Jedinstveni Prsten u pećinama pod Maglenim planinama, nadmudrivši biće (Goluma)[golum] u zagonetkama. Postao je prvi Nosilac koji se svojom voljom odrekao Prstena, prepustivši ga (Frodu)[frodo]. Autor je dela Tamo i opet natrag i vilovnjačkih prevoda u Rivendelu, a na kraju života otplovio je u Aman."
+  },
+  {
+    "id": "golum",
+    "name": "Golum (Smagol)",
+    "name_original": "Gollum (Sméagol)",
+    "aliases": [
+      "Smagol",
+      "Ljigavac",
+      "Gospodar Blaga"
+    ],
+    "race": "Hobit (soj Šturova)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Prvobitno hobit rečnog roda po imenu Smagol, ubio je svog rođaka Deagola kako bi se domogao Jedinstvenog Prstena koji je pronađen u Anduinu. Iskvaren tamnom moći Prstena tokom skoro pet vekova života u mračnim tunelima Maglenih planina, deformisao se u stvorenje poznato kao Golum. Kada mu je (Bilbo)[bilbo] uzeo Prsten, proganjao ga je decenijama. Služio je kao dvolični vodič (Frodu)[frodo] i (Semu)[sem] do Mordora. Na samim Pukotinama Usuda odgrizao je prst Frodu i zgrabio Prsten, ali se u pobedničkom plesu okliznuo i pao u lavu, dovevši do uništenja Prstena i sopstvene propasti."
+  },
+  {
+    "id": "aragorn",
+    "name": "Aragorn",
+    "name_original": "Aragorn II Elessar",
+    "aliases": [
+      "Koračnik",
+      "Elesar",
+      "Zvezdani Dragulj",
+      "Kralj Ponovo Uspostavljenog Kraljevstva"
+    ],
+    "race": "Čovek (Dúnadan)",
+    "house": "Loza Isildurova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": "arvena",
+    "children": [],
+    "description": "Aragorn II, sin Aratornov, bio je zakoniti naslednik (Isildura)[isildur] i poglavar Dúnedaina Severa. Odrastao je u tajnosti u Rivendelu kod (Elronda)[elrond], gde je saznao za svoje poreklo i zavoleo Elrondovu kćer (Arvenu)[arvena]. Kao Koračnik štitio je granice i vodio (Froda)[frodo] do Rivendela, a zatim postao ključni vođa Družine Prstena. Nosilac prekovanog mača Andurila, prošao je kroz Staze Mrtvih, poveo flotu i preokrenuo tok Bitke na Pelenskim poljima. Predvodio je vojsku Zapada do Crnih Dveri kako bi skrenuo Sauronovu pažnju sa Froda. Nakon pobede krunisan je kao kralj Elesar i obnovio Ujedinjeno Kraljevstvo Arnora i Gondora u novom zlatnom dobu mira."
+  },
+  {
+    "id": "arvena",
+    "name": "Arvena",
+    "name_original": "Arwen Undómiel",
+    "aliases": [
+      "Undomijela",
+      "Večernja Zvezda"
+    ],
+    "race": "Polu-vilovnjak (izabrala sudbinu Ljudi)",
+    "house": "Kuća Elrondova",
+    "gender": "ženski",
+    "father": "elrond",
+    "mother": "kelebrijana",
+    "spouse": "aragorn",
+    "children": [],
+    "description": "Arvena Undomijela (Večernja Zvezda) bila je kći (Elronda)[elrond] i (Kelebrijane)[kelebrijana], smatrana najlepšom među Vilovnjacima Trećeg doba u kojoj se ponovila lepota njene pretkinje (Lutijene)[lutijena]. Zaljubila se u smrtnika (Aragorna)[aragorn] i na brdu Kerin Amrot u Lorijenu zavetovala mu se na večnu vernost, izabravši sudbinu Smrtnih Ljudi. Nakon Sauronovog pada udala se za kralja Elesara, postajući kraljica Gondora i Arnora. Posle Aragornove smrti u dubokoj starosti, otišla je u opusteli Lotlorijen gde je pod velom zime mirno izdahnula na zelenoj travi."
+  },
+  {
+    "id": "boromir",
+    "name": "Boromir",
+    "name_original": "Boromir",
+    "aliases": [
+      "Kapetan Bele Kule",
+      "Princ Gondora"
+    ],
+    "race": "Čovek (Gondorac)",
+    "house": "Loza Namesnika Gondora",
+    "gender": "muški",
+    "father": "denetor",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Boromir je bio stariji sin Namesnika Gondora (Denetora)[denetor], voljeni vojskovođa i šampion Minas Tirita. Na Elrondovom savetu predstavljao je Ljude u Družini Prstena. Iako je bio plemenit i odan, pao je pod iskušenje Jedinstvenog Prstena verujući da bi on mogao da spase njegov voljeni grad od propasti. Pokušao je da otme Prsten od (Froda)[frodo] na Amon Henu, ali se smesta pokajao. U junačkom pokušaju da zaštiti Merija i Pipina od napada Uruk-haia, borio se sam protiv mnoštva neprijatelja, trubeći u Veliki Rog Gondora sve dok nije pao probijen mnogim strelama. Aragorn ga je položio u čun na vodopadima Raurosa."
+  },
+  {
+    "id": "faramir",
+    "name": "Faramir",
+    "name_original": "Faramir",
+    "aliases": [
+      "Kapetan Rendžera Itilijena",
+      "Princ Itilijena"
+    ],
+    "race": "Čovek (Gondorac)",
+    "house": "Loza Namesnika Gondora",
+    "gender": "muški",
+    "father": "denetor",
+    "mother": null,
+    "spouse": "eovina",
+    "children": [],
+    "description": "Faramir je bio mlađi sin Namesnika (Denetora)[denetor] i kapetan graničara Itilijena. Za razliku od svog brata (Boromira)[boromir], posedovao je mudrost drevnih Numenorejaca, voleo muziku i znanje više od slave oružja. Kada je u Itilijenu presreo (Froda)[frodo] sa Prstenom, pokazao je izuzetnu snagu volje odbivši da prigrabi Prsten. Teško ranjen tokom odbrane Ozgilijata, izbegao je očevo ludilo zahvaljujući (Gandalfu)[gandalf], a iscelio ga je (Aragorn)[aragorn]. U Kućama Isceljenja upoznao je i zavoleo gospu (Eovinu)[eovina]. Postao je Princ Itilijena i Namesnik pod kraljem Elesarom."
+  },
+  {
+    "id": "denetor",
+    "name": "Denetor II",
+    "name_original": "Denethor II",
+    "aliases": [
+      "Poslednji Vladajući Namesnik Gondora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Loza Namesnika Gondora",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "boromir",
+      "faramir"
+    ],
+    "description": "Denetor II bio je dvadeset šesti i poslednji vladajući Namesnik Gondora, otac (Boromira)[boromir] i (Faramira)[faramir]. Posedovao je izuzetan um i autoritet pravog numenorejskog kralja, ali ga je upotreba Palantira iz kule Minas Tirita dovela pod suptilan psihički uticaj (Saurona)[mairon_sauron]. Slomljen Boromirovom smrću i Sauronovim prividima o neizbežnoj propasti Zapada, pao je u očaj i ludilo tokom Opsade Minas Tirita. Pokušao je da spali sebe i ranjenog Faramira na lomači u grobnicama kraljeva, gde je skončao u plamenu."
+  },
+  {
+    "id": "teoden",
+    "name": "Teoden",
+    "name_original": "Théoden",
+    "aliases": [
+      "Teoden Obnovljeni",
+      "Kralj Rohana"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": "Kuća Eorlova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Teoden je bio sedamnaesti kralj Rohana iz Kuće Eorlove. U starosti je pao pod zli uticaj svog savetnika Grime Crvotočine koji je radio za (Sarumana)[saruman], dok ga (Gandalf)[gandalf] nije oslobodio tame. Preporođen, poveo je svoj narod do pobede u Helmovom Ponoru. U presudnom trenutku Rata za Prsten odgovorio je na crvenu strelu Gondora i poveo šest hiljada konjanika Rohana u juriš na Pelenskim poljima, preokrenuvši tok bitke. Poginuo je junački kada ga je prignječio sopstveni konj nakon napada Vešca-kralja od Angmara."
+  },
+  {
+    "id": "eomer",
+    "name": "Eomer",
+    "name_original": "Éomer",
+    "aliases": [
+      "Eomer Eadig",
+      "Treći Maršal Marke",
+      "Kralj Rohana"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": "Kuća Eorlova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Eomer je bio sestrić kralja (Teodena)[teoden] i brat (Eovine)[eovina]. Kao Treći Maršal Marke neumorno je progonio orke i Sarumanove trupe. Nakon Teodenove pogibije na Pelenskim poljima preuzeo je krunu Rohana i borio se rame uz rame sa (Aragornom)[aragorn] kod Crnih Dveri Mordora. Vladao je Rohana šezdeset pet godina u miru i blagostanju, održavajući večni savez sa Ujedinjenim Kraljevstvom."
+  },
+  {
+    "id": "eovina",
+    "name": "Eovina",
+    "name_original": "Éowyn",
+    "aliases": [
+      "Gospa od Štitonoša",
+      "Bela Gospa od Rohana",
+      "Dernhelm"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": "Kuća Eorlova",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "faramir",
+    "children": [],
+    "description": "Eovina je bila plemkinja Rohana, sestra (Eomera)[eomer] i sestričina kralja (Teodena)[teoden]. Prerušena u vojnika pod imenom Dernhelm, krišom je pošla sa vojskom u Bitku na Pelenskim poljima. Tamo je stala u odbranu smrtno ranjenog ujaka pred najstrašnijim neprijateljem — (Vešcem-kraljem od Angmara)[vestac_kralj]. Ispunjavajući proročanstvo da Gospodara Nazgula ne može ubiti nijedan živi čovek, oborila ga je i probola mačem kroz lice. Nakon isceljenja udala se za (Faramira)[faramir] i postala kneginja Itilijena."
+  },
+  {
+    "id": "legolas",
+    "name": "Legolas",
+    "name_original": "Legolas Greenleaf",
+    "aliases": [
+      "Zelenlist"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": "Kraljevska kuća Mrke šume",
+    "gender": "muški",
+    "father": "tranduil",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Legolas Zelenlist bio je vilovnjački princ iz Mrke šume, sin kralja (Tranduila)[tranduil]. Predstavljao je Vilovnjake u Družini Prstena, gde se istakao neverovatnom veštinom u rukovanju lukom, oštrim vidom i hodom po snegu. Tokom pohoda razvio je legendarno i neraskidivo prijateljstvo sa patuljkom (Gimlijem)[gimli], prevazišavši viševekovnu netrpeljivost njihovih rasa. Nakon Rata osnovao je vilovnjačku koloniju u Itilijenu, a posle Aragornove smrti sagradio je sivi brod i zajedno sa Gimlijem otplovio preko Mora na Zapad."
+  },
+  {
+    "id": "tranduil",
+    "name": "Tranduil",
+    "name_original": "Thranduil",
+    "aliases": [
+      "Vilovnjački Kralj Mrke šume"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": "Kraljevska kuća Mrke šume",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "legolas"
+    ],
+    "description": "Tranduil je bio sindarinski kralj Šumskih Vilovnjaka na severu Mrke šume i otac (Legolasa)[legolas]. Bio je veteran Rata Poslednjeg Saveza gde je video pogibiju svog oca Orofera. Uprkos povučenosti i nepoverenju prema strancima, zatvorio je (Torina Hrastokoža)[torin_hrastostit] i Patuljke kada su prolazili kroz njegovu šumu. Predvodio je vilovnjačku vojsku u Bici Pet Armija pod Samotnom planinom. U Ratu za Prsten uspešno je odbranio svoje kraljevstvo od sila Dol Guldura."
+  },
+  {
+    "id": "gimli",
+    "name": "Gimli",
+    "name_original": "Gimli",
+    "aliases": [
+      "Prijatelj Vilovnjaka",
+      "Gospodar Svetlucavih Pećina"
+    ],
+    "race": "Patuljak",
+    "house": "Narod Durinov",
+    "gender": "muški",
+    "father": "gloin",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Gimli, sin (Gloina)[gloin], bio je patuljak iz Durinovog naroda i član Družine Prstena. Njegova zadivljenost lepotom i mudrošću (Galadrijele)[galadrijela] donela mu je dar od tri njene zlatne vlasi i zauvek promenila njegov stav prema Vilovnjacima. Njegovo bratstvo sa (Legolasom)[legolas] postalo je simbol pomirenja dvaju naroda. Nakon Rata postao je gospodar Svetlucavih Pećina iza Helmovog Ponora, a na kraju života mu je udeljena neviđena milost da kao jedini Patuljak otplovi na Zapad sa Legolasom."
+  },
+  {
+    "id": "gloin",
+    "name": "Gloin",
+    "name_original": "Glóin",
+    "aliases": [],
+    "race": "Patuljak",
+    "house": "Narod Durinov",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "gimli"
+    ],
+    "description": "Gloin je bio jedan od dvanaestorice pratilaca (Torina Hrastokoža)[torin_hrastostit] u ekspediciji na Erebor sa (Bilbom Baginsom)[bilbo]. Otac je slavnog (Gimlija)[gimli]. Učestvovao je u Bici Pet Armija i obnavljanju Kraljevstva pod Planinom. Mnogo godina kasnije došao je sa Gimlijem u Rivendel na Elrondov savet kako bi doneo vesti o Balinovom pohodu na Moriju i Sauronovim emisarima."
+  },
+  {
+    "id": "torin_hrastostit",
+    "name": "Torin Hrastostit",
+    "name_original": "Thorin II Oakenshield",
+    "aliases": [
+      "Torin Hrastokož",
+      "Kralj pod Planinom"
+    ],
+    "race": "Patuljak",
+    "house": "Narod Durinov",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Torin II Hrastostit bio je kralj Durinovog naroda u izgnanstvu. U mladosti je gledao kako zmaj (Smaug)[smaug] osvaja Erebor i proteruje Patuljke. U Bici kod Azanulbizara branio se hrastovom granom kao štitom, stekavši nadimak Hrastostit. Uz pomoć (Gandalfa)[gandalf] i (Bilba Baginsa)[bilbo] poveo je trinaestoricu Patuljaka u slavni pohod da povrate Samotnu planinu. Iako je privremeno podlegao zmajevoj bolesti pohlepe, junački je izveo svoje ratnike u Bici Pet Armija gde je smrtno ranjen, izmirivši se sa Bilbom pre izdaha."
+  },
+  {
+    "id": "drvobrad",
+    "name": "Drvobrad",
+    "name_original": "Treebeard (Fangorn)",
+    "aliases": [
+      "Fangorn",
+      "Najstariji",
+      "Pastir Drveća"
+    ],
+    "race": "Ent",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Drvobrad (Fangorn) bio je najstariji od svih Enta, Pastira Drveća koje je u Prvom dobu izmolila Vala (Javana)[javana] da štite šume od sekira. Živeo je u drevnoj šumi Fangorn na istočnim padinama Maglenih planina. Kada su hobiti Meri i Pipin doneli vesti o Sarumanovom nemilosrdnom uništavanju šuma, Drvobrad je sazvao Ent-veće i poveo razjarene Ente u juriš na Izengard, sravnivši sa zemljom Sarumanovu industriju i potopivši tvrđavu vodama reke Isen."
+  },
+  {
+    "id": "tom_bombadil",
+    "name": "Tom Bombadil",
+    "name_original": "Tom Bombadil",
+    "aliases": [
+      "Iarwain Ben-adar",
+      "Najstariji i Bezoca"
+    ],
+    "race": "Nepoznato / Drevno biće",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": "zlatoboba",
+    "children": [],
+    "description": "Tom Bombadil je zagonetno i radosno biće koje boravi u Staroj šumi blizu Okruga sa svojom suprugom (Zlatobobom)[zlatoboba]. Smatra se najstarijim stvorenjem na svetu koje je postojalo pre nego što su reke potekle i drveće izraslo. Poseduje apsolutnu vlast u sopstvenim granicama gde mu nijedno zlo biće ne može nauditi. Kada je stavio Jedinstveni Prsten na prst, nije postao nevidljiv niti je Prsten imao ikakvog uticaja na njega, što svedoči o njegovoj potpunoj nezavisnosti od moći i pohlepe sveta."
+  },
+  {
+    "id": "zlatoboba",
+    "name": "Zlatoboba",
+    "name_original": "Goldberry",
+    "aliases": [
+      "Kći Reke"
+    ],
+    "race": "Nepoznato / Vodeni duh",
+    "house": null,
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "tom_bombadil",
+    "children": [],
+    "description": "Zlatoboba, Kći Reke Vitivindl, supruga je (Toma Bombadila)[tom_bombadil]. Njena lepota, glas i kretnje podsećaju na bistru rečnu vodu, lokvanje i svežinu proletnjih kiša. Pružila je toplo utočište Frodu i hobitima u svojoj kući na ivici Stare šume pre njihovog odlaska u Bri."
+  },
+  {
+    "id": "vestac_kralj",
+    "name": "Veštac-kralj od Angmara",
+    "name_original": "Witch-king of Angmar",
+    "aliases": [
+      "Gospodar Nazgûla",
+      "Crni Vođa"
+    ],
+    "race": "Pali Čovek (Utvara Prstena / Nazgûl)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Veštac-kralj od Angmara bio je najmoćniji među devetoricom Ljudi koje je (Sauron)[mairon_sauron] iskvario Prstenovima Moći, pretvorivši ih u Nazgûle (Utvare Prstena). U Trećem dobu osnovao je carstvo Angmar na severu i uništio kraljevstvo Arnor. Bio je Sauronov vrhovni vojskovođa u Ratu za Prsten, ranio je (Froda)[frodo] na Vetrobranu i predvodio opsadu Minas Tirita. Slavno Glorfindelovo proročanstvo tvrdilo je da ga ne može ubiti nijedan živi muškarac; ubila ga je (Eovina)[eovina] uz pomoć hobita Merija u Bici na Pelenskim poljima."
+  },
+  {
+    "id": "sejkoba",
+    "name": "Šeloba",
+    "name_original": "Shelob",
+    "aliases": [
+      "Šeloba",
+      "Veliki Pauk"
+    ],
+    "race": "Zver",
+    "house": null,
+    "gender": "ženski",
+    "father": null,
+    "mother": "ungolijant",
+    "spouse": null,
+    "children": [],
+    "description": "Šeloba je bila poslednja kći iskonske nemani (Ungolijante)[ungolijant], ogromni pauk koji se još u Prvom dobu nastanio u klancima Kirit Ungola na granici Mordora. Hranila se svime što bi zalutalo u njene lepljive mreže, a (Sauron)[mairon_sauron] ju je trpeo kao pouzdanog čuvara tajnog prolaza. (Golum)[golum] je namamio (Froda)[frodo] u njenu pećinu gde ga je otrovala ubodom, ali ju je Frodov verni pratilac (Sem Gemdži)[sem] teško ranio vilovnjačkim mačem Žaokom i svetlošću Galadrijelinog kristala, nateravši je u bekstvo."
+  },
+  {
+    "id": "smaug",
+    "name": "Smaug",
+    "name_original": "Smaug the Tremendous",
+    "aliases": [
+      "Smaug Veličanstveni",
+      "Zlatni Smaug"
+    ],
+    "race": "Zmaj",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Smaug Zlatni bio je poslednji veliki vatreni zmaj Srednje zemlje. U Trećem dobu doleteo je sa severa, uništio grad Dejl i proterao Patuljke iz Erebora, prisvojivši neizmerno blago Samotne planine. Proveo je decenije spavajući na gomili zlata i dijamanata koji su mu urasli u trbuh kao oklop. Kada su (Torin Hrastostit)[torin_hrastostit] i (Bilbo Bagins)[bilbo] ušli u planinu, razjareni zmaj je napao grad na jezeru Ezgarot, gde ga je strelac (Bard)[bard] oborio Crnom Strelom pogodivši jedino nezaštićeno mesto na njegovim grudima."
+  },
+  {
+    "id": "bard",
+    "name": "Bard Strelac",
+    "name_original": "Bard the Bowman",
+    "aliases": [
+      "Bard I",
+      "Kralj Dejla"
+    ],
+    "race": "Čovek (Severnjak)",
+    "house": "Loza Giriona od Dejla",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Bard Strelac bio je potomak gospodara Giriona od Dejla i kapetan strelaca u Jezergradu. Kada je zmaj (Smaug)[smaug] zapalio grad, Bard je ostao poslednji na zidinama. Po savetu starog drozda koji je preneo Bilbovo otkriće, odapeo je svoju slavnu Crnu Strelu i ubio zmaja u letu. Predvodio je Ljude sa Jezera u Bici Pet Armija pod Samotnom planinom i obnovio razrušeni grad Dejl, postavši njegov prvi kralj."
   }
 ]
