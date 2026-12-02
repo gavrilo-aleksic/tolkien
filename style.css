@@ -671,7 +671,10 @@ body {
 }
 
 .desc-hint {
+  flex: 1;
   color: var(--text-muted);
+  text-align: center;
+  padding: 0 8px;
 }
 
 .nav-btn {
@@ -682,13 +685,19 @@ body {
   border-radius: var(--radius-sm);
   font-size: 0.8rem;
   cursor: pointer;
-  min-height: 32px;
+  min-height: 44px;
+  white-space: nowrap;
   transition: all var(--transition-fast);
 }
 
-.nav-btn:hover {
+.nav-btn:hover:not(:disabled) {
   background-color: var(--bg-hover);
   border-color: var(--gold);
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 
 /* ================= DESNI PANEL (DRAWER / SLIDE-OVER) ================= */

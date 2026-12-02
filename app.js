@@ -68,13 +68,13 @@
     /**
      * Parsira format (PRIKAZANI_TEKST)[ID_LINKA] u interaktivne HTML dugmiće
      */
-    static linkify(text, currentId) {
+    static linkify(text, currentId, action = 'inspect') {
       if (!text) return '';
       return this.escapeHTML(text).replace(/\(([^)]+)\)\[([^\]]+)\]/g, (match, label, entityId) => {
         if (entityId === currentId) {
           return `<span class="desc-self-ref">${label}</span>`;
         }
-        return `<button type="button" class="desc-entity-link" data-action="inspect" data-entity-id="${entityId}" title="Brzi uvid">${label}</button>`;
+        return `<button type="button" class="desc-entity-link" data-action="${action}" data-entity-id="${entityId}" title="Brzi uvid">${label}</button>`;
       });
     }
 
@@ -111,6 +111,7 @@
     constructor() {
       this.entities = [];
       this.entityMap = new Map();
+      this.indexMap = new Map();
       this.searchIndex = [];
     }
 
@@ -121,7 +122,11 @@
       }
       this.entities = await response.json();
       this.entityMap.clear();
-      this.entities.forEach(entity => this.entityMap.set(entity.id, entity));
+      this.indexMap.clear();
+      this.entities.forEach((entity, index) => {
+        this.entityMap.set(entity.id, entity);
+        this.indexMap.set(entity.id, index);
+      });
       this.searchIndex = this.entities.map(entity => ({
         entity,
         group: EntityRepository.getRaceGroup(entity),
@@ -143,6 +148,15 @@
 
     getById(id) {
       return this.entityMap.get(id) || null;
+    }
+
+    getAdjacent(id) {
+      const index = this.indexMap.get(id);
+      if (index === undefined) return { prev: null, next: null };
+      return {
+        prev: this.entities[index - 1] || null,
+        next: this.entities[index + 1] || null
+      };
     }
 
     getDisplayName(id) {
@@ -196,10 +210,6 @@
   class Router {
     constructor(onRouteChange) {
       this.onRouteChange = onRouteChange;
-      if (!window.history.state || typeof window.history.state.depth !== 'number') {
-        const { charId, inspectId } = this.getRoute();
-        window.history.replaceState({ char: charId, inspect: inspectId, depth: 0 }, '', window.location.href);
-      }
       window.addEventListener('popstate', () => {
         this.onRouteChange(this.getRoute());
       });
@@ -213,11 +223,6 @@
       };
     }
 
-    getDepth() {
-      const state = window.history.state;
-      return state && typeof state.depth === 'number' ? state.depth : 0;
-    }
-
     navigate(charId, inspectId, pushHistory = true) {
       const params = new URLSearchParams();
       if (charId) params.set('char', charId);
@@ -228,10 +233,10 @@
 
       if (pushHistory) {
         if (window.location.search !== search) {
-          window.history.pushState({ char: charId, inspect: inspectId, depth: this.getDepth() + 1 }, '', url);
+          window.history.pushState({ char: charId, inspect: inspectId }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, inspect: inspectId, depth: this.getDepth() }, '', url);
+        window.history.replaceState({ char: charId, inspect: inspectId }, '', url);
       }
 
       this.onRouteChange({ charId, inspectId });
@@ -283,7 +288,8 @@
         famChildrenWrap: document.getElementById('fam-children-wrap'),
 
         charDescription: document.getElementById('char-description'),
-        backNavBtn: document.getElementById('back-nav-btn'),
+        prevCharBtn: document.getElementById('prev-char-btn'),
+        nextCharBtn: document.getElementById('next-char-btn'),
 
         // Desni panel
         sidePanel: document.getElementById('side-panel'),
@@ -308,7 +314,7 @@
       document.title = entity ? `${entity.name} | ${APP_TITLE}` : `${APP_TITLE} | Tolkinov Vodič kroz Likove`;
     }
 
-    renderMainCard(char, repository, canGoBack) {
+    renderMainCard(char, repository) {
       if (!char) {
         this.dom.characterCard.hidden = true;
         this.dom.emptyState.hidden = false;
@@ -347,7 +353,15 @@
 
       // Opis sa linkovanim entitetima
       this.dom.charDescription.innerHTML = TextParser.linkify(char.description, char.id);
-      this.dom.backNavBtn.hidden = !canGoBack;
+      const { prev, next } = repository.getAdjacent(char.id);
+      this.renderAdjacentButton(this.dom.prevCharBtn, prev);
+      this.renderAdjacentButton(this.dom.nextCharBtn, next);
+    }
+
+    renderAdjacentButton(btn, entity) {
+      btn.disabled = !entity;
+      btn.dataset.entityId = entity ? entity.id : '';
+      btn.title = entity ? entity.name : '';
     }
 
     renderSidePanel(entity, repository) {
@@ -363,7 +377,7 @@
       this.dom.panelBadgeRace.className = `badge badge-race ${this.getRaceClass(entity.race)}`;
       this.renderBadge(this.dom.panelBadgeHouse, entity.house);
 
-      this.dom.panelCharDescription.innerHTML = TextParser.linkify(entity.description, entity.id);
+      this.dom.panelCharDescription.innerHTML = TextParser.linkify(entity.description, entity.id, 'select');
 
       // Veze unutar panela
       const relations = [];
@@ -377,7 +391,7 @@
         this.dom.panelFamilySection.hidden = false;
         relations.forEach(rel => {
           this.dom.panelFamilyChips.appendChild(
-            this.createEntityButton('panel-chip', 'inspect', rel.id, `${rel.label}: ${repository.getDisplayName(rel.id)}`)
+            this.createEntityButton('panel-chip', 'select', rel.id, `${rel.label}: ${repository.getDisplayName(rel.id)}`)
           );
         });
       } else {
@@ -647,7 +661,7 @@
 
     onRouteChanged({ charId, inspectId }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
-      this.view.renderMainCard(mainChar, this.repo, this.router.getDepth() > 0);
+      this.view.renderMainCard(mainChar, this.repo);
       this.view.renderDocumentTitle(mainChar);
 
       if (mainChar) {
@@ -737,9 +751,6 @@
       this.view.dom.closeCardBtn.addEventListener('click', () => {
         this.router.navigate(null, null, true);
       });
-
-      // Back dugme
-      this.view.dom.backNavBtn.addEventListener('click', () => window.history.back());
 
       // Brisanje istorije
       this.view.dom.clearHistoryBtn.addEventListener('click', () => {

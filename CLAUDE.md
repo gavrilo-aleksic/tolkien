@@ -63,6 +63,10 @@ Fajl `app.js` mora ostati modularan, sažet i strogo organizovan po odgovornosti
 - **Desni panel (Slide-over drawer)**:
   - Klik na bilo koji entitet u opisu `(tekst)[id]` ili rođaka u traci otvara desni panel sa brzim uvidom.
   - Panel ima dugme `Otvori kao glavni profil →` koje promoviše taj lik u glavni prikaz.
+  - Klik na bilo koji link ili rođaka **unutar** panela zatvara panel i otvara taj lik kao glavni profil (ne otvara novi panel).
+- **Prethodni / Sledeći**:
+  - Na dnu kartice, ispod opisa, dugmad `← Prethodni` i `Sledeći →` vode na prethodni/sledeći unos po redosledu u `characters.json`.
+  - Na prvom unosu `Prethodni` je onemogućen, na poslednjem `Sledeći` (bez kružnog prelaza).
 
 ---
 
