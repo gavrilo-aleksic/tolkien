@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" width="100%" height="100%" style="background-color: #0b1118; font-family: 'Cinzel', Georgia, serif;">
+  <defs>
+    <radialGradient id="parchmentBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#182332" />
+      <stop offset="65%" stop-color="#101824" />
+      <stop offset="100%" stop-color="#080c12" />
+    </radialGradient>
+    <radialGradient id="landGrad" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1c293b" />
+      <stop offset="100%" stop-color="#121b27" />
+    </radialGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d77f"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8c7322"/>
+    </linearGradient>
+
+    <g id="peakLarge">
+      <polygon points="0,-22 -18,14 18,14" fill="#202e40" stroke="#d4af37" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="0,-22 0,14 18,14" fill="#141e2b" opacity="0.6"/>
+      <path d="M0,-22 L3,14 M-6,0 L0,14" stroke="#d4af37" stroke-width="0.8" opacity="0.5"/>
+    </g>
+    <g id="peakMedium">
+      <polygon points="0,-16 -13,10 13,10" fill="#1e2b3c" stroke="#d4af37" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="0,-16 0,10 13,10" fill="#121b26" opacity="0.6"/>
+    </g>
+    <g id="peakVolcano">
+      <polygon points="0,-28 -20,16 20,16" fill="#2a1a1a" stroke="#f87171" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="0,-28 0,16 20,16" fill="#180e0e" opacity="0.7"/>
+      <path d="M0,-28 L0,-38" stroke="#ef4444" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="0" cy="-38" r="2.5" fill="#fca5a5"/>
+    </g>
+    <g id="forestCluster">
+      <ellipse cx="0" cy="-4" rx="9" ry="12" fill="#10261e" stroke="#34d399" stroke-width="0.9"/>
+      <ellipse cx="-6" cy="0" rx="7" ry="9" fill="#0d2019" stroke="#34d399" stroke-width="0.8"/>
+      <ellipse cx="6" cy="0" rx="7" ry="9" fill="#0d2019" stroke="#34d399" stroke-width="0.8"/>
+    </g>
+  </defs>
+
+  <rect width="1400" height="1050" fill="url(#parchmentBg)"/>
+
+  <!-- Koordinatna mreža -->
+  <g stroke="#1a2838" stroke-width="0.6" stroke-dasharray="4,8" opacity="0.5">
+    <line x1="250" y1="40" x2="250" y2="1010"/>
+    <line x1="500" y1="40" x2="500" y2="1010"/>
+    <line x1="750" y1="40" x2="750" y2="1010"/>
+    <line x1="1000" y1="40" x2="1000" y2="1010"/>
+    <line x1="1250" y1="40" x2="1250" y2="1010"/>
+    <line x1="40" y1="250" x2="1360" y2="250"/>
+    <line x1="40" y1="500" x2="1360" y2="500"/>
+    <line x1="40" y1="750" x2="1360" y2="750"/>
+  </g>
+
+  <!-- Obalni pojas (Sea-lining) -->
+  <path d="M 140,40 Q 250,150 200,300 T 160,520 Q 210,690 340,830 T 640,890 Q 890,870 1070,910 L 1360,910" fill="none" stroke="#22364c" stroke-width="7" opacity="0.45"/>
+
+  <!-- Kopno Belerijanda i Severnih Zemalja -->
+  <path d="M 140,40 Q 250,150 200,300 T 160,520 Q 210,690 340,830 T 640,890 Q 890,870 1070,910 L 1360,910 L 1360,40 Z" fill="url(#landGrad)" stroke="#3a5676" stroke-width="2.2"/>
+
+  <!-- ================= REKE ================= -->
+  <!-- Velika Reka Sirion -->
+  <path d="M 500,240 Q 525,330 555,440 T 580,620 Q 560,740 515,865" fill="none" stroke="#38bdf8" stroke-width="3.2" opacity="0.85"/>
+  <!-- Reka Narog -->
+  <path d="M 410,450 Q 450,560 440,740" fill="none" stroke="#38bdf8" stroke-width="2.2" opacity="0.8"/>
+  <!-- Reka Teiglin -->
+  <path d="M 380,410 Q 480,470 570,540" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.75"/>
+  <!-- Reka Gelion i 6 pritoka Osirijanda -->
+  <path d="M 900,310 Q 930,480 910,650 T 860,880" fill="none" stroke="#38bdf8" stroke-width="2.8" opacity="0.85"/>
+  <path d="M 1180,530 L 920,560 M 1185,590 L 915,620 M 1180,650 L 905,680 M 1175,710 L 895,740 M 1170,770 L 880,800" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- ================= ZALIV I OSTRVO BALAR ================= -->
+  <path d="M 340,830 C 420,780 520,790 590,875" fill="#0e1722" stroke="#2b4460" stroke-width="1.5"/>
+  <ellipse cx="505" cy="905" rx="72" ry="20" fill="#1b2837" stroke="#d4af37" stroke-width="1.4"/>
+  <text x="505" y="909" font-size="11" fill="#cbd5e1" font-weight="bold" text-anchor="middle" letter-spacing="1">OSTRVO BALAR</text>
+
+  <!-- ================= SEVER: HELKARAKSE, ANGBAND, TANGARODRIM, UTUMNO ================= -->
+  <!-- Helkarakse (Led koji Škrguće) na krajnjem severozapadu -->
+  <path d="M 50,55 L 220,55 L 190,105 L 40,105 Z" fill="#132538" stroke="#7dd3fc" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="130" y="78" font-size="11.5" fill="#bae6fd" font-weight="bold" text-anchor="middle" letter-spacing="1.5">HELKARAKSE</text>
+  <text x="130" y="94" font-size="9.5" fill="#7dd3fc" text-anchor="middle">(Led koji Škrguće)</text>
+
+  <!-- Gvozdene Planine (Ered Engrin) & Angband -->
+  <rect x="460" y="50" width="440" height="85" rx="8" fill="#1f1215" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="5,3" opacity="0.65"/>
+  <text x="680" y="72" font-size="14" fill="#f87171" font-weight="bold" text-anchor="middle" letter-spacing="4">ERED ENGRIN (GVOZDENE PLANINE)</text>
+
+  <!-- Tangarodrim i Angband -->
+  <g transform="translate(680,120)"><use href="#peakVolcano"/></g>
+  <g transform="translate(640,128)"><use href="#peakVolcano"/></g>
+  <g transform="translate(720,128)"><use href="#peakVolcano"/></g>
+  <circle cx="680" cy="100" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="570" y="142" width="220" height="26" rx="4" fill="#0b1118" fill-opacity="0.9" stroke="#ef4444" stroke-width="1"/>
+  <text x="680" y="159" font-size="12" fill="#fca5a5" font-weight="bold" text-anchor="middle" letter-spacing="1.5">ANGBAND &amp; TANGARODRIM</text>
+
+  <!-- Utumno (Drevna tvrđava na severoistoku) -->
+  <circle cx="1100" cy="85" r="4.5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+  <rect x="1010" y="95" width="180" height="24" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#ef4444" stroke-width="0.8"/>
+  <text x="1100" y="111" font-size="11" fill="#fca5a5" font-weight="bold" text-anchor="middle">UTUMNO (Daleki Sever)</text>
+
+  <!-- Anfauglit (Ard-galen) i Haudh-en-Ndengin -->
+  <text x="680" y="205" font-size="13" fill="#d97706" font-style="italic" font-weight="bold" text-anchor="middle" letter-spacing="2">RAVNICA ANFAUGLIT (ARD-GALEN)</text>
+  <circle cx="585" cy="230" r="3.5" fill="#f59e0b"/>
+  <text x="585" y="248" font-size="10" fill="#fcd34d" text-anchor="middle">Haudh-en-Ndengin (Brdo Pobijenih)</text>
+
+  <!-- ================= HITLUM & DOR-LOMIN ================= -->
+  <g transform="translate(290,190)"><use href="#peakLarge"/></g>
+  <g transform="translate(330,205)"><use href="#peakMedium"/></g>
+  <g transform="translate(370,220)"><use href="#peakLarge"/></g>
+  <g transform="translate(410,235)"><use href="#peakMedium"/></g>
+  <g transform="translate(450,255)"><use href="#peakLarge"/></g>
+  <g transform="translate(485,280)"><use href="#peakMedium"/></g>
+
+  <text x="360" y="255" font-size="16" fill="#d4af37" font-weight="bold" text-anchor="middle" letter-spacing="3">HITLUM</text>
+  <circle cx="310" cy="300" r="4" fill="#fbbf24"/>
+  <rect x="245" y="310" width="130" height="24" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#d4af37" stroke-width="0.8"/>
+  <text x="310" y="326" font-size="11.5" fill="#fde68a" font-weight="bold" text-anchor="middle">Dor-lomin</text>
+
+  <!-- ================= DORDONION & TOL-IN-GAURHOT ================= -->
+  <rect x="610" y="265" width="210" height="80" rx="22" fill="#13261e" stroke="#22543d" stroke-width="1.5"/>
+  <g transform="translate(650,295)"><use href="#forestCluster"/></g>
+  <g transform="translate(715,290)"><use href="#forestCluster"/></g>
+  <g transform="translate(775,300)"><use href="#forestCluster"/></g>
+  <text x="715" y="322" font-size="13" fill="#6ee7b7" font-weight="bold" text-anchor="middle" letter-spacing="2">DORDONION</text>
+  <text x="715" y="337" font-size="10" fill="#a7f3d0" text-anchor="middle">(Taur-nu-Fuin / Ladros)</text>
+
+  <!-- Tol-in-Gaurhot (Ostrvo Vukodlaka u Klancu Siriona) -->
+  <circle cx="515" cy="340" r="4.5" fill="#f87171" stroke="#ffffff" stroke-width="1"/>
+  <rect x="355" y="348" width="160" height="22" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#f87171" stroke-width="0.8"/>
+  <text x="435" y="363" font-size="10.5" fill="#fca5a5" font-weight="bold" text-anchor="middle">Tol-in-Gaurhot</text>
+
+  <!-- ================= GONDOLIN & HIMRING ================= -->
+  <circle cx="620" cy="405" r="56" fill="#16283c" stroke="#d4af37" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <g transform="translate(585,380)"><use href="#peakMedium"/></g>
+  <g transform="translate(620,365)"><use href="#peakLarge"/></g>
+  <g transform="translate(655,380)"><use href="#peakMedium"/></g>
+  <g transform="translate(660,425)"><use href="#peakMedium"/></g>
+  <g transform="translate(620,445)"><use href="#peakLarge"/></g>
+  <g transform="translate(580,425)"><use href="#peakMedium"/></g>
+  <circle cx="620" cy="405" r="5" fill="#ffd700" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="555" y="393" width="130" height="24" rx="4" fill="#0b1118" fill-opacity="0.9" stroke="#ffd700" stroke-width="1"/>
+  <text x="620" y="409" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle" letter-spacing="1.5">GONDOLIN</text>
+
+  <!-- Himring (Tvrđava Maedrosa na severoistoku) -->
+  <g transform="translate(885,310)"><use href="#peakLarge"/></g>
+  <circle cx="885" cy="310" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1"/>
+  <rect x="830" y="325" width="110" height="22" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="885" y="340" font-size="11" fill="#fcd34d" font-weight="bold" text-anchor="middle">HIMRING</text>
+
+  <!-- ================= ŠUMA BREHIL & AMON RUD ================= -->
+  <ellipse cx="495" cy="490" rx="58" ry="26" fill="#122b20" stroke="#34d399" stroke-width="1.2"/>
+  <text x="495" y="494" font-size="11.5" fill="#86efac" font-weight="bold" text-anchor="middle">ŠUMA BREHIL</text>
+
+  <circle cx="520" cy="560" r="4" fill="#f87171" stroke="#ffffff" stroke-width="1"/>
+  <rect x="465" y="570" width="110" height="22" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#f87171" stroke-width="0.8"/>
+  <text x="520" y="585" font-size="10.5" fill="#fca5a5" font-weight="bold" text-anchor="middle">Amon Rud</text>
+
+  <!-- ================= KRALJEVSTVO DORIJAT & MENEGROT & NAN ELMOT ================= -->
+  <path d="M 590,485 Q 760,455 820,560 T 680,700 T 565,590 Z" fill="#123124" stroke="#34d399" stroke-width="2.2" stroke-dasharray="8,5"/>
+  <g transform="translate(640,530)"><use href="#forestCluster"/></g>
+  <g transform="translate(730,520)"><use href="#forestCluster"/></g>
+  <g transform="translate(770,575)"><use href="#forestCluster"/></g>
+  <g transform="translate(640,635)"><use href="#forestCluster"/></g>
+  <text x="700" y="565" font-size="18" fill="#34d399" font-weight="bold" text-anchor="middle" letter-spacing="4">DORIJAT</text>
+  <text x="700" y="584" font-size="10.5" fill="#a7f3d0" text-anchor="middle">(Zaštićeno Kraljevstvo Pojasa)</text>
+
+  <!-- Menegrot -->
+  <circle cx="695" cy="610" r="5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="610" y="620" width="170" height="24" rx="4" fill="#0b1118" fill-opacity="0.9" stroke="#38bdf8" stroke-width="0.9"/>
+  <text x="695" y="636" font-size="11" fill="#e0f2fe" font-weight="bold" text-anchor="middle">MENEGROT (1000 Pećina)</text>
+
+  <!-- Nan Elmot -->
+  <ellipse cx="875" cy="510" rx="52" ry="26" fill="#141e19" stroke="#10b981" stroke-width="1.4"/>
+  <text x="875" y="514" font-size="11" fill="#6ee7b7" font-weight="bold" text-anchor="middle">NAN ELMOT</text>
+
+  <!-- ================= NARGOTROND, FALAS, BELERIJAND, UŠĆE SIRIONA ================= -->
+  <text x="340" y="450" font-size="16" fill="#9cb0c9" font-weight="bold" text-anchor="middle" letter-spacing="4" opacity="0.8">ZAPADNI BELERIJAND</text>
+
+  <circle cx="220" cy="575" r="4" fill="#38bdf8"/>
+  <text x="230" y="565" font-size="12" fill="#7dd3fc" font-weight="bold">FALAS (Luke Kirdana)</text>
+
+  <circle cx="442" cy="645" r="5" fill="#38bdf8" stroke="#d4af37" stroke-width="1.5"/>
+  <rect x="290" y="633" width="140" height="24" rx="4" fill="#0b1118" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1"/>
+  <text x="360" y="649" font-size="11.5" fill="#7dd3fc" font-weight="bold" text-anchor="middle">NARGOTROND</text>
+
+  <text x="555" y="725" font-size="11.5" fill="#38bdf8" font-weight="bold" transform="rotate(-68 555,725)">Reka Sirion</text>
+
+  <circle cx="515" cy="865" r="5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="530" y="852" width="135" height="24" rx="4" fill="#0b1118" fill-opacity="0.9" stroke="#38bdf8" stroke-width="0.9"/>
+  <text x="597" y="868" font-size="11.5" fill="#7dd3fc" font-weight="bold" text-anchor="middle">UŠĆE SIRIONA</text>
+
+  <!-- ================= OSIRIJAND & PLAVE PLANINE (NOGROD, BELEGOST) ================= -->
+  <text x="1035" y="640" font-size="16" fill="#34d399" font-weight="bold" text-anchor="middle" letter-spacing="3">OSIRIJAND (LINDON)</text>
+  <text x="1035" y="660" font-size="11" fill="#a7f3d0" font-style="italic" text-anchor="middle">Zemlja Sedam Reka</text>
+
+  <g transform="translate(1220,180)"><use href="#peakLarge"/></g>
+  <g transform="translate(1225,240)"><use href="#peakLarge"/></g>
+  <g transform="translate(1220,300)"><use href="#peakLarge"/></g>
+  <g transform="translate(1230,360)"><use href="#peakLarge"/></g>
+  <g transform="translate(1225,420)"><use href="#peakLarge"/></g>
+  <g transform="translate(1220,480)"><use href="#peakLarge"/></g>
+  <g transform="translate(1230,540)"><use href="#peakLarge"/></g>
+  <g transform="translate(1225,600)"><use href="#peakLarge"/></g>
+  <g transform="translate(1220,660)"><use href="#peakLarge"/></g>
+  <g transform="translate(1225,720)"><use href="#peakLarge"/></g>
+  <g transform="translate(1230,780)"><use href="#peakLarge"/></g>
+  <text x="1265" y="480" font-size="15" fill="#d4af37" font-weight="bold" transform="rotate(90 1265,480)" letter-spacing="4">ERED LUIN (PLAVE PLANINE)</text>
+
+  <!-- Nogrod i Belegost -->
+  <circle cx="1185" cy="390" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1"/>
+  <rect x="1075" y="378" width="98" height="24" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="1124" y="394" font-size="11" fill="#fcd34d" font-weight="bold" text-anchor="middle">NOGROD</text>
+
+  <circle cx="1185" cy="465" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1"/>
+  <rect x="1065" y="453" width="108" height="24" rx="4" fill="#0b1118" fill-opacity="0.85" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="1119" y="469" font-size="11" fill="#fcd34d" font-weight="bold" text-anchor="middle">BELEGOST</text>
+
+  <!-- ================= ANTIKVARSKI OKVIR I TABLA ================= -->
+  <rect x="20" y="20" width="1360" height="1010" fill="none" stroke="url(#goldBorder)" stroke-width="2.5"/>
+  <rect x="28" y="28" width="1344" height="994" fill="none" stroke="#2c4159" stroke-width="1"/>
+
+  <g transform="translate(65,920)">
+    <rect x="0" y="0" width="350" height="75" rx="8" fill="#0f1722" stroke="url(#goldBorder)" stroke-width="1.8"/>
+    <text x="175" y="32" font-size="18" fill="#f5d77f" font-weight="bold" text-anchor="middle" letter-spacing="3">PRVO DOBA: BELERIJAND</text>
+    <text x="175" y="55" font-size="12" fill="#9cb0c9" text-anchor="middle">Silmarilion, Deca Hurinova i Pad Gondolina</text>
+  </g>
+
+  <!-- KOMPAS -->
+  <g transform="translate(1300,100)">
+    <circle cx="0" cy="0" r="32" fill="#131d2a" stroke="#d4af37" stroke-width="1.4"/>
+    <polygon points="0,-36 6,-8 0,-2 -6,-8" fill="#d4af37"/>
+    <polygon points="0,36 6,8 0,2 -6,8" fill="#2c4159"/>
+    <polygon points="-36,0 -8,-6 -2,0 -8,6" fill="#2c4159"/>
+    <polygon points="36,0 8,-6 2,0 8,6" fill="#2c4159"/>
+    <text x="0" y="-42" font-size="13" fill="#ffd700" font-weight="bold" text-anchor="middle">S</text>
+  </g>
+</svg>

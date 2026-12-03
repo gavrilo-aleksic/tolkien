@@ -15,6 +15,7 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
   - `db/locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
   - `db/family_trees.json` — Zasebna baza porodičnih stabala i rodoslova sa uvezanim `char_id` referencama.
   - `db/items.json` — Zasebna baza za predmete, oružja i relikvije (Silmarili, Prstenovi Moći, Narsil, Nauglamir...).
+  - `db/maps.json` — Katalog istorijskih mapa sa putanjama do slika i metapodacima.
 - **Podela zaduženja (STRIKTNO PRAVILO)**:
   - **Claude model (Programer)**: Održava, refaktoriše i programira isključivo frontend kod (`index.html`, `style.css`, `app.js`). **STROGO ZABRANJENO: Claude model NIKADA ne sme da menja, prepisuje, dopunjuje, briše niti kreira bilo koji `.json` fajl u folderu `db/` (sadašnji i budući).** Ove fajlove Claude sme samo da čita, a frontend ih učitava preko `fetch()`.
   - **Asistent**: Isključivo kreira, proširuje i održava sadržaj u JSON bazama podataka u folderu `db/`. Ne menja frontend kod nakon inicijalnog podešavanja.
@@ -207,7 +208,28 @@ Pojmovi koji se odnose na artefakte, oružja, dragulje i relikvije (npr. Silmari
 
 ---
 
-## 9. Pokretanje i Razvoj
+## 9. Format i Konvencije za Mape (`maps.json`)
+
+Katalog dostupnih istorijskih mapa čuva se u `db/maps.json`:
+
+```json
+{
+  "id": "map_beleriand",
+  "name": "Belerijand i Severne Zemlje",
+  "name_original": "Beleriand and the Lands to the North",
+  "era": "Prvo doba",
+  "image_url": "./assets/maps/beleriand.svg",
+  "description": "Zapadne zemlje Srednje zemlje pre Velikog potapanja..."
+}
+```
+
+Lokacije u `db/locations.json` koriste procentualne koordinate povezane sa mapom (`coordinates: { map_id: "map_beleriand", x: 48.5, y: 38.2 }`).
+
+> **VAŽNA NAPOMENA ZA CLAUDE:** Claude model **NE SME** da menja sadržaj `db/maps.json` niti `db/locations.json`. Tvoj programerski zadatak je isključivo da u `app.js`, `index.html` i `style.css` implementiraš interaktivni pregledač mapa (**Vanilla JS Map Viewer**) sa zumiranjem, prevlačenjem i pinovima prema specifikaciji u `plans/maps.md`.
+
+---
+
+## 10. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:

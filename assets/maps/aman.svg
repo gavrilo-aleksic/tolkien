@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="100%" height="100%" style="background-color: #0c1219; font-family: 'Cinzel', Georgia, serif;">
+  <defs>
+    <radialGradient id="amanOcean" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#152438" />
+      <stop offset="100%" stop-color="#080e16" />
+    </radialGradient>
+    <radialGradient id="valinorGlow" cx="40%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#243447" />
+      <stop offset="100%" stop-color="#141e2b" />
+    </radialGradient>
+    <g id="peloriMountain">
+      <path d="M-15,12 L0,-14 L15,12 Z" fill="#1b2838" stroke="#d4af37" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="800" fill="url(#amanOcean)"/>
+
+  <!-- Kontinent Aman (Zapadna obala Belegaera) -->
+  <path d="M 60,30 L 680,30 Q 720,240 680,440 T 720,770 L 60,770 Z" fill="url(#valinorGlow)" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <!-- Planinski Lanac Pelori duž istočne obale Amana -->
+  <g transform="translate(640,80)"><use href="#peloriMountain"/></g>
+  <g transform="translate(645,130)"><use href="#peloriMountain"/></g>
+  <g transform="translate(640,180)"><use href="#peloriMountain"/></g>
+  <g transform="translate(650,230)"><use href="#peloriMountain"/></g>
+  <g transform="translate(655,280)"><use href="#peloriMountain"/></g>
+  
+  <!-- Tanikvetil (Oiolosse) - Najviši vrh -->
+  <g transform="translate(650,380) scale(1.6)"><use href="#peloriMountain"/></g>
+  <circle cx="650" cy="358" r="4" fill="#ffffff" stroke="#ffd700" stroke-width="1.5"/>
+  <text x="650" y="340" font-size="12" fill="#ffd700" font-weight="bold" text-anchor="middle">TANIKVETIL</text>
+  <text x="650" y="352" font-size="9" fill="#94a3b8" text-anchor="middle">Manveov i Vardin Dvor</text>
+
+  <g transform="translate(655,470)"><use href="#peloriMountain"/></g>
+  <g transform="translate(650,520)"><use href="#peloriMountain"/></g>
+  <g transform="translate(645,570)"><use href="#peloriMountain"/></g>
+  <g transform="translate(650,620)"><use href="#peloriMountain"/></g>
+  <g transform="translate(640,670)"><use href="#peloriMountain"/></g>
+  <text x="690" y="550" font-size="12" fill="#d4af37" font-weight="bold" transform="rotate(90 690,550)" letter-spacing="3">PLANINE PELORI</text>
+
+  <!-- Prolaz Kalakirija (Calacirya) & Tirion na Tuni -->
+  <path d="M 620,380 L 660,380" fill="none" stroke="#ffd700" stroke-width="2" stroke-dasharray="2,2"/>
+  <circle cx="600" cy="380" r="4" fill="#d4af37"/>
+  <text x="590" y="375" font-size="11" fill="#fde68a" font-weight="bold" text-anchor="end">TIRION (Brdo Tuna)</text>
+
+  <!-- Alkvalonde (Labudova Luka) na morskoj obali -->
+  <circle cx="680" cy="380" r="3.5" fill="#38bdf8"/>
+  <text x="695" y="384" font-size="10" fill="#7dd3fc" font-weight="bold">ALKVALONDE</text>
+
+  <!-- Ostrvo Tol Ereseja u Zalivu Eldamar -->
+  <ellipse cx="840" cy="400" rx="40" ry="60" fill="#162536" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="840" y="405" font-size="10" fill="#bae6fd" font-weight="bold" text-anchor="middle">TOL ERESEJA</text>
+
+  <!-- Valimar i Ezellohar (Dva Drveta) unutar Valinora -->
+  <circle cx="420" cy="380" r="15" fill="#1b3d2f" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="414" cy="380" r="3" fill="#cbd5e1" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="426" cy="380" r="3" fill="#fbbf24" stroke="#ffd700" stroke-width="1"/>
+  <text x="420" y="355" font-size="11" fill="#34d399" font-weight="bold" text-anchor="middle">EZELLOHAR</text>
+  <text x="420" y="367" font-size="9" fill="#a7f3d0" text-anchor="middle">(Dva Drveta Valinora)</text>
+  <text x="420" y="415" font-size="11" fill="#ffd700" font-weight="bold" text-anchor="middle">VALIMAR</text>
+
+  <!-- Forminos na severu -->
+  <circle cx="540" cy="120" r="3.5" fill="#f87171"/>
+  <text x="540" y="108" font-size="11" fill="#fca5a5" font-weight="bold" text-anchor="middle">FORMINOS</text>
+  <text x="540" y="135" font-size="9" fill="#fca5a5" text-anchor="middle">Feanorovo Utvrđenje</text>
+
+  <!-- Dvorane Mandosa na zapadu -->
+  <rect x="140" y="340" width="80" height="80" rx="8" fill="#101824" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="180" y="375" font-size="10" fill="#cbd5e1" font-weight="bold" text-anchor="middle">DVORANE</text>
+  <text x="180" y="390" font-size="10" fill="#cbd5e1" font-weight="bold" text-anchor="middle">MANDOSA</text>
+
+  <!-- Vrtovi Lorijena na jugozapadu -->
+  <ellipse cx="260" cy="560" rx="55" ry="35" fill="#162e24" stroke="#34d399" stroke-width="1"/>
+  <text x="260" y="565" font-size="10" fill="#6ee7b7" font-weight="bold" text-anchor="middle">VRTOVI LORIJENA</text>
+
+  <!-- Okvir i Naslov -->
+  <rect x="15" y="15" width="970" height="770" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.6"/>
+  <g transform="translate(60,710)">
+    <rect x="0" y="0" width="220" height="55" rx="6" fill="#0f1722" stroke="#d4af37" stroke-width="1"/>
+    <text x="110" y="24" font-size="14" fill="#d4af37" font-weight="bold" text-anchor="middle" letter-spacing="2">AMAN I VALINOR</text>
+    <text x="110" y="42" font-size="10" fill="#9cb0c9" text-anchor="middle">Besmrtne Zemlje na Zapadu</text>
+  </g>
+</svg>

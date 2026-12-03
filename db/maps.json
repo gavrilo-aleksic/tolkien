@@ -1,0 +1,34 @@
+[
+  {
+    "id": "map_beleriand",
+    "name": "Belerijand i Severne Zemlje",
+    "name_original": "Beleriand and the Lands to the North",
+    "era": "Prvo doba",
+    "image_url": "./assets/maps/beleriand.svg",
+    "description": "Zapadne zemlje Srednje zemlje pre Velikog potapanja na kraju Prvog doba. Poprište ratova Noldora, Edajna i Morgota."
+  },
+  {
+    "id": "map_middle_earth",
+    "name": "Srednja zemlja",
+    "name_original": "West of Middle-earth",
+    "era": "Treće doba",
+    "image_url": "./assets/maps/middle_earth.svg",
+    "description": "Zemlje od Erijadora i Okruga do Rohana, Gondora i Mordora tokom Rata za Prsten i pohoda na Erebor."
+  },
+  {
+    "id": "map_numenor",
+    "name": "Ostrvo Numenor",
+    "name_original": "The Island of Númenor (Andor)",
+    "era": "Drugo doba",
+    "image_url": "./assets/maps/numenor.svg",
+    "description": "Zvezdasto ostrvo Edajna podignuto iz mora, postojbina kraljeva Dúnedaina pre Potapanja."
+  },
+  {
+    "id": "map_aman",
+    "name": "Aman i Neumiruće Zemlje",
+    "name_original": "Aman and the Undying Lands",
+    "era": "Doba Pre Sunca i Zvezda",
+    "image_url": "./assets/maps/aman.svg",
+    "description": "Zapadni kontinent, carstvo Valara i prestonica Eldamara pod svetlošću Dva Drveta."
+  }
+]

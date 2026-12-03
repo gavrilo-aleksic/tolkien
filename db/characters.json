@@ -204,6 +204,10 @@
     "aliases": [
       "Mairon",
       "Gortaur",
+      "Nekromant",
+      "The Necromancer",
+      "Anatar",
+      "Gospodar Darova",
       "Gospodar Prstenova",
       "Mračni Gospodar"
     ],
@@ -214,7 +218,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Prvobitno (Maja)[majari] po imenu Mairon u službi kovača (Aulea)[aule], bio je posvećen poretku, preciznosti i savršenstvu zanata. Zaveo ga je (Melkor)[melkor] obećanjem moći i bržeg preuređenja sveta, postavši njegov najsposobniji i najverniji vojskovođa. U Prvom dobu zapovedao je zloglasnom tvrđavom Tol-in-Gaurhot (Ostrvo Vukodlaka) gde je zarobio (Berena)[beren] i (Finroda Felagunda)[finrod]. Nakon (Morgotovog)[melkor] pada, preuzeo je zvanje novog Mračnog Gospodara u Mordoru. U Drugom dobu prevario je vilovnjačke kovače Eregiona i iskovao Jedinstveni Prsten kako bi zagospodario svetom. Konačno je uništen tek krajem Trećeg doba kada je Prsten bačen u vatru Planine Usuda."
+    "description": "Prvobitno (Maja)[majari] po imenu Mairon u službi kovača (Aulea)[aule], bio je posvećen poretku, preciznosti i savršenstvu zanata. Zaveo ga je (Melkor)[melkor] obećanjem moći, postavši njegov najsposobniji i najverniji vojskovođa. U Prvom dobu zapovedao je tvrđavom (Tol-in-Gaurhot)[tol_in_gaurhot] gde je zarobio (Berena)[beren] i (Finroda Felagunda)[finrod]. Nakon Morgotovog pada preuzeo je zvanje novog Mračnog Gospodara u (Mordoru)[mordor]. U Drugom dobu obmanuo je kovače (Eregiona)[eregion] pod krinkom Anatara i iskovao (Jedinstveni Prsten)[jedinstveni_prsten] u vatri (Planine Usuda)[planina_usuda]. U Trećem dobu se potajno vratio i vekovima delovao pod krinkom Nekromanta iz tvrđave (Dol Guldur)[dol_guldur] u Mrkoj šumi, dok ga Belo Veće nije proteralo natrag u (Barad-dûr)[barad_dur]. Njegova moć je konačno i trajno uništena kada je Prsten uništen u Pukotinama Usuda."
   },
   {
     "id": "melijana",
