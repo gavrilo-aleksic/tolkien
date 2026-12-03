@@ -377,6 +377,7 @@
         famSpouseWrap: document.getElementById('fam-spouse-wrap'),
         famChildrenWrap: document.getElementById('fam-children-wrap'),
         famTreesWrap: document.getElementById('fam-trees-wrap'),
+        charTreesToggle: document.getElementById('char-trees-toggle'),
         charTrees: document.getElementById('char-trees'),
 
         treeView: document.getElementById('tree-view'),
@@ -421,6 +422,8 @@
 
     renderCharacterTrees(trees) {
       this.dom.famTreesWrap.hidden = trees.length === 0;
+      this.dom.famTreesWrap.open = false;
+      this.dom.charTreesToggle.textContent = `🌳 Stabla (${trees.length})`;
       this.dom.charTrees.innerHTML = '';
       trees.forEach(tree => {
         this.dom.charTrees.appendChild(this.createEntityButton('node-link', 'tree', tree.id, tree.name));

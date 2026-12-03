@@ -132,7 +132,7 @@ body {
   border: none;
   outline: none;
   padding: 11px 12px;
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--text-primary);
   font-family: var(--font-sans);
 }
@@ -592,6 +592,49 @@ body {
 
 .node-link:hover {
   color: #7dd3fc;
+}
+
+.trees-menu {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.trees-menu[open] {
+  flex-basis: 100%;
+}
+
+.trees-menu-toggle {
+  color: var(--cyan);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.trees-menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.trees-menu-toggle::after {
+  content: '▾';
+  font-size: 0.75rem;
+  transition: transform var(--transition-fast);
+}
+
+.trees-menu[open] .trees-menu-toggle::after {
+  transform: rotate(180deg);
+}
+
+.trees-menu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 6px;
+  padding-left: 4px;
 }
 
 .node-link-unloaded {
