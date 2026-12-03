@@ -14,6 +14,7 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
   - `db/races.json` — Zasebna baza za rase, narode i redove bića (Sivi Vilovnjaci / Sindari, Noldori, Edajni, Majari, Valari, Enti, Hobiti itd.).
   - `db/locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
   - `db/family_trees.json` — Zasebna baza porodičnih stabala i rodoslova sa uvezanim `char_id` referencama.
+  - `db/items.json` — Zasebna baza za predmete, oružja i relikvije (Silmarili, Prstenovi Moći, Narsil, Nauglamir...).
 - **Podela zaduženja (STRIKTNO PRAVILO)**:
   - **Claude model (Programer)**: Održava, refaktoriše i programira isključivo frontend kod (`index.html`, `style.css`, `app.js`). **STROGO ZABRANJENO: Claude model NIKADA ne sme da menja, prepisuje, dopunjuje, briše niti kreira bilo koji `.json` fajl u folderu `db/` (sadašnji i budući).** Ove fajlove Claude sme samo da čita, a frontend ih učitava preko `fetch()`.
   - **Asistent**: Isključivo kreira, proširuje i održava sadržaj u JSON bazama podataka u folderu `db/`. Ne menja frontend kod nakon inicijalnog podešavanja.
@@ -182,7 +183,31 @@ Struktura:
 
 ---
 
-## 8. Pokretanje i Razvoj
+## 8. Format i Konvencije za Predmete i Relikvije (`items.json`)
+
+Pojmovi koji se odnose na artefakte, oružja, dragulje i relikvije (npr. Silmarili, Jedinstveni Prsten, Tri Vilovnjačka Prstena, Narsil, Angrist, Barahirov prsten, Nauglamir, Zmajevi šlem Dor-lomina, Palantiri...) čuvaju se u `db/items.json`:
+
+```json
+{
+  "id": "jedinstveni_string_id",
+  "name": "Ime predmeta na srpskom (npr. Silmarili)",
+  "name_original": "Izvorno ime (npr. Silmarils)",
+  "aliases": ["Druga imena", "Titule"],
+  "type": "Dragulj | Prsten | Mač | Oružje | Ogrlica | Oklop | Relikvija | Knjiga",
+  "maker": "id_tvorca_ili_null",
+  "notable_owners": ["id_vlasnika_1", "id_vlasnika_2"],
+  "description": "Opis predmeta, poreklo, moć i istorijski događaji sa sintaksom (TEKST)[ID_ENTITETA].",
+  "warnings": [
+    "Opciona napomena o varijacijama ili kanonskim nedoumicama"
+  ]
+}
+```
+
+> **VAŽNA NAPOMENA ZA CLAUDE:** Claude model **NE SME** da menja niti kreira sadržaj ovog fajla (`db/items.json`). Tvoj programerski zadatak je isključivo da u `app.js` dodaš `{ url: './db/items.json', type: 'item' }` u `DATA_SOURCES` i prilagodiš frontend (`app.js`, `index.html`) tako da učitava i prikazuje predmete sa oznakom ⚔️ Predmet.
+
+---
+
+## 9. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:

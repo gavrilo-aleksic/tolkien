@@ -1,0 +1,391 @@
+[
+  {
+    "id": "silmarili",
+    "name": "Silmarili",
+    "name_original": "Silmarils (Silmarilli)",
+    "aliases": [
+      "Tri Silmarila",
+      "Dragulji Feanorovi",
+      "Sveti dragulji",
+      "Silmarilli"
+    ],
+    "type": "Dragulj",
+    "description": "Silmarili su bila tri sveta i neprocenjiva dragulja koja je u Valinoru iskovao princ Noldora (Feanor)[feanor] od neuništive kristalne materije silime. U njihovo srce Feanor je utkao živu, pomešanu svetlost (Dva Drveta Valinora)[dva_drveta] pre nego što su uništena. Dragulje je blagoslovila (Varda)[varda], učinivši da prže svako zlo ili smrtno telo koje ih dotakne nepravedno, a (Mandos)[namo_mandos] je prorekao da je u njima vezana sudbina Arde. Mračni Gospodar (Melkor)[melkor] ih je oteo u Forminosu nakon što je ubio kralja (Finvea)[finve] i ugradio ih u svoju Gvozdenu krunu u Angbandu, što je izazvalo pobunu Noldora i Feanorovu zakletvu. Jedan Silmaril su iz Angbanda povratili (Beren)[beren] i (Lutijena)[lutijena], preko koga je (Earendil)[earendil] na brodu (Vingilotu)[vingilot] stigao do Valinora i postao večna jutarnja zvezda. Preostala dva dragulja su nakon Rata Besnih preuzeli (Maedros)[maedros] i (Maglor)[maglor], ali su im pržili grešne ruke, te je Maedros skočio u plamenu provaliju zemlje, a Maglor bacio svoj kamen u dubine okeana.",
+    "maker": "feanor",
+    "notable_owners": [
+      "feanor",
+      "melkor",
+      "beren",
+      "lutijena",
+      "dior",
+      "elvinga",
+      "earendil",
+      "maedros",
+      "maglor"
+    ]
+  },
+  {
+    "id": "jedinstveni_prsten",
+    "name": "Jedinstveni Prsten",
+    "name_original": "The One Ring (Ruling Ring)",
+    "aliases": [
+      "Vladajući Prsten",
+      "Isildurova Kletva",
+      "Gospodar Prstenova",
+      "Prekrasni"
+    ],
+    "type": "Prsten",
+    "description": "Jedinstveni Prsten bio je vrhovni i najmoćniji Prsten Moći, koji je Mračni Gospodar (Sauron)[mairon_sauron] tajno iskovao u vatri (Planine Usuda)[planina_usuda] u Mordoru oko 1600. godine Drugog doba. Kako bi potčinio i ovladao svim ostalim Prstenovima Moći, u njega je utkao veći deo sopstvene moći i volje za dominacijom nad svim živim bićima. Nosio je skriveni vatreni natpis na Crnom jeziku koji se ukazivao samo pod vrelinom plamena. Prsten je Sauronu odsekao princ (Isildur)[isildur] na padinama Orodruina, ali ga je odbio uništiti, što je dovelo do njegove pogibije u reci (Anduin)[anduin]. Nakon što je ležao na dnu reke dva i po milenijuma, pronašao ga je Deagol, koga je smesta ubio Smagol, poznat kao (Golum)[golum]. Kasnije ga je pronašao (Bilbo Bagins)[bilbo], a u Ratu za Prsten nosio ga je (Frodo Bagins)[frodo] sve do Pukotina Usuda, gde je uništen u lavi, što je dovelo do konačnog pada Saurona.",
+    "maker": "mairon_sauron",
+    "notable_owners": [
+      "mairon_sauron",
+      "isildur",
+      "golum",
+      "bilbo",
+      "frodo",
+      "sem"
+    ]
+  },
+  {
+    "id": "narja",
+    "name": "Narja (Prsten Vatre)",
+    "name_original": "Narya (Ring of Fire)",
+    "aliases": [
+      "Crveni Prsten",
+      "Prsten Vatre",
+      "Narya the Great"
+    ],
+    "type": "Prsten",
+    "description": "Narja, poznat i kao Crveni Prsten ili Prsten Vatre, bio je jedan od Tri Prstena koje je vilovnjački kovač (Kelebrimbor)[kelebrimbor] u Eregionu iskovao u tajnosti, netaknut Sauronovom rukom. Bio je načinjen od čistog zlata i optočen blistavim crvenim rubinom. Imao je moć da raspali vatru hrabrosti, nade i odvažnosti u srcima onih koji posustaju pred očajem i tiranijom, kao i da uspori neumitno starenje sveta. Kelebrimbor ga je na početku rata poverio Uzvišenom Kralju (Gil-galadu)[gil_galad], koji ga je predao gospodaru (Kirdanu)[kirdan] u Sivim Lukama. Kada je čarobnjak (Gandalf)[gandalf] stigao u Srednju zemlju u Trećem dobu, Kirdan je uvideo njegovu mudrost i nesebično mu predao Narju kako bi bodrio narode u borbi protiv Tame. Gandalf ga je nosio tajno sve dok nije otplovio na Zapad.",
+    "maker": "kelebrimbor",
+    "notable_owners": [
+      "kelebrimbor",
+      "gil_galad",
+      "kirdan",
+      "gandalf"
+    ]
+  },
+  {
+    "id": "nenija",
+    "name": "Nenija (Prsten Vode)",
+    "name_original": "Nenya (Ring of Water)",
+    "aliases": [
+      "Beli Prsten",
+      "Prsten od Dijamanta",
+      "Prsten Vode"
+    ],
+    "type": "Prsten",
+    "description": "Nenija, nazvana Beli Prsten ili Prsten od Dijamanta, bila je jedan od Tri Vilovnjačka Prstena Moći koji je iskovao (Kelebrimbor)[kelebrimbor]. Načinjena je od retkog patuljačkog metala mitrila i ukrašena blistavim belim kamenom dijamantom koji je svetleo poput zvezde pod ledom. Njena primarna moć bila je očuvanje, isceljenje i zaštita od kvarenja i zuba vremena. Kelebrimbor je Neniju lično predao gospodi (Galadrijeli)[galadrijela], koja ju je vekovima nosila na ruci u skrivenom carstvu (Lotlorijenu)[lotlorijen]. Zahvaljujući moći Nenije, Zlatna Šuma je ostala netaknuta zlom i sačuvala lepotu Prvog doba, a nijedan neprijatelj nije mogao da stupi u njene granice ukoliko sam Sauron ne dođe lično. Uništenjem Jedinstvenog Prstena moć Nenije je zgasnula, te je Galadrijela sa prstenom na ruci otplovila u Valinor.",
+    "maker": "kelebrimbor",
+    "notable_owners": [
+      "galadrijela"
+    ]
+  },
+  {
+    "id": "vilija",
+    "name": "Vilija (Prsten Vazduha)",
+    "name_original": "Vilya (Ring of Air)",
+    "aliases": [
+      "Plavi Prsten",
+      "Prsten od Safira",
+      "Najmoćniji od Tri"
+    ],
+    "type": "Prsten",
+    "description": "Vilija, zvana Plavi Prsten ili Prsten od Safira, bila je najmoćniji i najuzvišeniji među Tri Vilovnjačka Prstena Moći koje je stvorio (Kelebrimbor)[kelebrimbor]. Iskovana od sjajnog zlata i ukrašena krupnim tamnoplavim safirom, bila je posvećena elementu vazduha i nebesa. Posedovala je vrhunsku moć isceljenja, obnove i očuvanja mudrosti od propadanja. Pred pad Eregiona, Kelebrimbor je Viliju poslao Uzvišenom Kralju Noldora (Gil-galadu)[gil_galad], koji ju je pred polazak u Rat Poslednjeg Saveza predao svom glasniku i mudracu (Elrondu)[elrond]. Elrond je koristio moć Vilije kako bi sačuvao skriveno utočište (Rivendel)[rivendel] kao oazu mira, lepote i sećanja na drevni sjaj Vilovnjaka kroz čitavo Treće doba.",
+    "maker": "kelebrimbor",
+    "notable_owners": [
+      "kelebrimbor",
+      "gil_galad",
+      "elrond"
+    ]
+  },
+  {
+    "id": "barahirov_prsten",
+    "name": "Barahirov prsten",
+    "name_original": "Ring of Barahir",
+    "aliases": [
+      "Prsten Saveza",
+      "Nasleđe Numenora",
+      "Prsten Zmija"
+    ],
+    "type": "Prsten",
+    "description": "Barahirov prsten bio je drevni vilovnjački prsten neprocenjive istorijske vrednosti, iskovan još u Valinoru od strane noldorskih majstora. Prikazivao je dve isprepletene smaragdne zmije sa očima od zelenih dragulja koje su podupirale krunu od zlatnih cvetova. Kralj (Finrod Felagund)[finrod] poklonio ga je ljudskom junaku (Barahiru)[barahir] u znak večnog prijateljstva i saveza kada mu je Barahir spasao život u Bici Iznenadnog Plamena. Njegov sin (Beren)[beren] pokazao je ovaj prsten kralju (Tingolu)[tingol] kao dokaz svog plemenitog roda. Prsten je prešao na Berenove potomke i kraljeve (Numenora)[numenor], a zatim u ruke (Elendila)[elendil] i kraljeva Arnora. Gospodar (Elrond)[elrond] ga je čuvao u Rivendelu dok ga nije predao mladom (Aragornu)[aragorn], koji ga je kasnije dao svojoj nevesti (Arveni)[arvena].",
+    "maker": "finrod",
+    "notable_owners": [
+      "finrod",
+      "barahir",
+      "beren",
+      "dior",
+      "elvinga",
+      "elros",
+      "elendil",
+      "isildur",
+      "aratorn",
+      "aragorn"
+    ]
+  },
+  {
+    "id": "anduril_narsil",
+    "name": "Anduril (Narsil)",
+    "name_original": "Andúril (Flame of the West) / Narsil",
+    "aliases": [
+      "Anduril",
+      "Narsil",
+      "Plamen Zapada",
+      "Mač Koji Je Bio Slomljen"
+    ],
+    "type": "Mač",
+    "description": "Narsil je bio slavni mač koji je u Prvom dobu u gradu Nogrodu iskovao patuljački majstor kovanja (Telhar)[telhar]. Oštrica mu je blistala svetlošću sunca i meseca. U Drugom dobu mač je nosio Uzvišeni Kralj (Elendil)[elendil] tokom Rata Poslednjeg Saveza. Kada je Elendil pao u borbi sa Sauronom na padinama Orodruina, mač se prelomio ispod njegovog tela. Njegov sin (Isildur)[isildur] je krhotinom slomljenog sečiva odsekao Jedinstveni Prsten sa Sauronove ruke. Krhotine Narsila vekovima su čuvane u Rivendelu kao sveto nasleđe Isildurovih naslednika. Pred polazak Družine Prstena vilovnjački kovači su prekovali mač za (Aragorna)[aragorn], koji ga je nazvao Anduril ('Plamen Zapada'). Sečivo je ponovo plamtelo belim i zlatnim sjajem u Bici kod Helmovog ponora i na Pelenskim poljima.",
+    "maker": "telhar",
+    "notable_owners": [
+      "elendil",
+      "isildur",
+      "aratorn",
+      "aragorn"
+    ]
+  },
+  {
+    "id": "glamdring",
+    "name": "Glamdring",
+    "name_original": "Glamdring (Foe-hammer)",
+    "aliases": [
+      "Čekić za neprijatelje",
+      "Beater",
+      "Beli mač"
+    ],
+    "type": "Mač",
+    "description": "Glamdring (Čekić za neprijatelje) bio je drevni vilovnjački dvoručni mač koji su iskovali majstori skrivenog grada (Gondolina)[gondolin] za kralja (Turgona)[turgon] u Prvom dobu. Imao je prepoznatljivu osobinu da svetli hladnim plavičastim sjajem u mraku kada su orci i goblini u blizini. Goblini su ga sa strahopoštovanjem i jezom zvali 'Udarač'. Nakon pada Gondolina mač je bio izgubljen milenijumima, sve dok ga (Gandalf)[gandalf] nije pronašao u trolovskoj pećini u Eriadoru zajedno sa Bilbovom Žaokom i Torinovim Orkristom. Gandalf ga je nosio kroz sve svoje podvige u Trećem dobu, uključujući epski dvoboj sa Balrogom na vrhu Zirakzigila i u Ratu za Prsten.",
+    "maker": null,
+    "notable_owners": [
+      "turgon",
+      "gandalf"
+    ]
+  },
+  {
+    "id": "orkrist",
+    "name": "Orkrist",
+    "name_original": "Orcrist (Goblin-cleaver)",
+    "aliases": [
+      "Cepač orka",
+      "Biter",
+      "Gondolinsko sečivo"
+    ],
+    "type": "Mač",
+    "description": "Orkrist (Cepač orka) bio je slavni vilovnjački mač iskovan u skrivenom gradu (Gondolinu)[gondolin] tokom ratova protiv Morgota u Prvom dobu. Bio je blizanac Gandalfovog Glamdringa, a orci su ga u strahu nazivali 'Grizac'. Poput ostalih gondolinskih sečiva, svetleo je jasnim plavim plamenom kada su neprijateljske nemani prilazile. U Trećem dobu pronašao ga je patuljak (Torin Hrastostit)[torin_hrastostit] u trolovskoj jazbini i nosio ga sa ponosom tokom ekspedicije na Samotnu planinu. Kada su ga Šumski Vilovnjaci zarobili u Mrkoj šumi, mač mu je oduzeo kralj (Tranduil)[tranduil]. Nakon što je Torin junački poginuo u Bici Pet Armija, Tranduil mu je vratio Orkrist i položio ga na njegov grob podno Erebora, gde je mač svetleo u tami kad god bi se neprijatelj približio planini.",
+    "maker": null,
+    "notable_owners": [
+      "torin_hrastostit"
+    ]
+  },
+  {
+    "id": "zaoka",
+    "name": "Žaoka",
+    "name_original": "Sting",
+    "aliases": [
+      "Sting",
+      "Bilbov mač",
+      "Vilovnjački bodež"
+    ],
+    "type": "Mač",
+    "description": "Žaoka je bila drevni vilovnjački bodež koji su načinili kovači u (Gondolinu)[gondolin], a koji je zbog svojih dimenzija služio hobitima kao savršen kratki mač. Pronašao ga je (Bilbo Bagins)[bilbo] u trolovskoj pećini tokom pohoda na Erebor. Sečivo je svetlelo jarkim plavim plamenom u prisustvu orka i paukova, a Bilbo mu je dao ime 'Žaoka' nakon što se njime borio protiv divovskih paukova u Mrkoj šumi. Bilbo je pred polazak Družine u Rivendelu predao Žaoku svom nećaku (Frodu Baginsu)[frodo] zajedno sa mitrilnom verižnjačom. Kada je Šeloba paralizovala Froda u useku Kirit Ungola, verni pratilac (Sem Gemdži)[sem] prihvatio je Žaoku, proburazio oklop džinovskog pauka i naneo mu tešku ranu.",
+    "maker": null,
+    "notable_owners": [
+      "bilbo",
+      "frodo",
+      "sem"
+    ]
+  },
+  {
+    "id": "anglahol",
+    "name": "Anglahol (Gurtang)",
+    "name_original": "Anglachel / Gurthang (Iron of Death)",
+    "aliases": [
+      "Gurtang",
+      "Gvožđe Smrti",
+      "Crni mač",
+      "Meteorsko sečivo"
+    ],
+    "type": "Mač",
+    "description": "Anglahol je bio zlokobni crni mač koji je od palog meteoritskog gvožđa iskovao Mračni Vilovnjak (Eol)[eol] u šumi Nan Elmot. Sečivo je seklo svako gvožđe iskopano iz zemlje i nosilo u sebi tamni deo Eolovog gnevnog duha. Eol ga je nevoljno predao kralju (Tingolu)[tingol] kao danak za boravak u šumi, a Tingol ga je kasnije poklonio svom graničaru (Belegu Kutalionu)[beleg]. Tokom noćnog oslobađanja Turina iz orkovskog ropstva, oštrica je ogrebala Turina, koji se prenuo i u tami zablude njome usmrtio svog najboljeg prijatelja Belega. Prekovan u Nargotrondu, mač je preimenovan u Gurtang ('Gvožđe Smrti') i predat (Turinu Turambaru)[turin], koji je njime rasporio zmaja (Glaurunga)[glaurung]. Nakon saznanja o svojoj tragičnoj sudbini, Turin se bacio na vrh Gurtanga, a mač se slomio pod njim.",
+    "maker": "eol",
+    "notable_owners": [
+      "eol",
+      "tingol",
+      "beleg",
+      "turin"
+    ]
+  },
+  {
+    "id": "ringil",
+    "name": "Ringil",
+    "name_original": "Ringil",
+    "aliases": [
+      "Fingolfinov mač",
+      "Ledena oštrica"
+    ],
+    "type": "Mač",
+    "description": "Ringil je bio slavni mač Uzvišenog Kralja Noldora (Fingolfina)[fingolfin], čije je sečivo svetlelo hladnim, jezivim plavičastim sjajem poput čistog leda. Njime je Fingolfin vitlao u legendarnom dvoboju jedan na jedan protiv samog Mračnog Gospodara (Morgota)[melkor] ispred kapija Angbanda. U tom epskom okršaju Fingolfin je svojom brzinom i neustrašivošću Ringilom zadao Morgotu sedam teških rana i na kraju mu odsekao stopalo, usled čega je Mračni Gospodar ostao trajno hrom do kraja sveta.",
+    "maker": null,
+    "notable_owners": [
+      "fingolfin"
+    ]
+  },
+  {
+    "id": "grond",
+    "name": "Grond",
+    "name_original": "Grond (Hammer of the Underworld)",
+    "aliases": [
+      "Čekić Podzemlja",
+      "Opsadni ovan Grond"
+    ],
+    "type": "Oružje",
+    "description": "Grond, nazvan Čekić Podzemlja, bilo je kolosalno i zastrašujuće oružje kojim je Mračni Gospodar (Morgot)[melkor] vitlao u Prvom dobu. Svaki udarac Gronda stvarao je duboke jame u zemlji iz kojih su sukljali dim i vatra, i njime je Morgot nakon teškog dvoboja savladao kralja (Fingolfina)[fingolfin]. U Trećem dobu, u znak sećanja na ovo drevno oružje tame, Sauronove orkovske kovačnice u Mordoru izradile su divovskog opsadnog ovna od sto stopa dužine, okovanog crnim čelikom u obliku razjapljenog vučjeg ždrela sa urezanim kletvama. Pod vođstvom (Vešca-kralja)[vestac_kralj], ovan Grond je razbio Veliku kapiju Minas Tirita tokom opsade grada.",
+    "maker": "melkor",
+    "notable_owners": [
+      "melkor",
+      "vestac_kralj"
+    ]
+  },
+  {
+    "id": "aeglos",
+    "name": "Aeglos",
+    "name_original": "Aeglos (Aiglos)",
+    "aliases": [
+      "Snežni Šiljak",
+      "Koplje Gil-galada"
+    ],
+    "type": "Oružje",
+    "description": "Aeglos (na sindarinskom 'Snežni Šiljak' ili 'Igličasti Led') bilo je legendarno dugačko koplje poslednjeg Uzvišenog Kralja Noldora u Srednjoj zemlji, Ereiniona (Gil-galada)[gil_galad]. Pred njegovim smrtonosnim i nepogrešivim vrhom nijedan ork niti Sauronov sluga nije mogao da opstane na bojištu. Gil-galad je nosio Aeglos tokom čitavog Rata Poslednjeg Saveza na kraju Drugog doba, probijajući neprijateljske redove u Bici na Dagorladu i tokom opsade Barad-dûra sve do svog konačnog pada.",
+    "maker": null,
+    "notable_owners": [
+      "gil_galad"
+    ]
+  },
+  {
+    "id": "arkamen",
+    "name": "Arkenkamen",
+    "name_original": "Arkenstone (Heart of the Mountain)",
+    "aliases": [
+      "Srce Planine",
+      "Kraljevski Dragulj Erebora"
+    ],
+    "type": "Dragulj",
+    "description": "Arkenkamen, nazvan Srce Planine, bio je čudesni, krupni beli dragulj koji su Patuljci pod kraljem Trainom I pronašli u najdubljim korenima (Erebora)[erebor]. Iako su ga klesali patuljački majstori, dragulj je posedovao sopstveni unutrašnji izvor svetlosti koji je prelamao sjaj zvezda u hiljade blistavih iskri. Bio je simbol zakonitog kraljevskog nasleđa Kuće Durinove. Kada je zmaj (Smaug)[smaug] oteo planinu, Arkenkamen je ležao zakopan u njegovoj zlatnoj gomili. Tokom pohoda pronašao ga je (Bilbo Bagins)[bilbo], koji ga je tajno predao Bardu i Tranduilu kako bi sprečio krvoproliće među saveznicima. Nakon Torinove pogibije položen je na grudi (Torina Hrastokoža)[torin_hrastostit] u dubini planine.",
+    "maker": null,
+    "notable_owners": [
+      "torin_hrastostit",
+      "bilbo",
+      "dain_gvozdenstopa"
+    ]
+  },
+  {
+    "id": "nauglamir",
+    "name": "Nauglamir",
+    "name_original": "Nauglamír (Necklace of the Dwarves)",
+    "aliases": [
+      "Ogrlica Patuljaka",
+      "Karfansko blago"
+    ],
+    "type": "Ogrlica",
+    "description": "Nauglamir (Ogrlica Patuljaka) bilo je jedno od najlepših i najtragičnijih dela patuljačkih majstora iz Nogroda, iskovano od zlata i bezbrojnih dragulja Valinora za kralja (Finroda Felagunda)[finrod]. Nosila je čudesnu osobinu da savršeno i bez težine leži na vratu onoga ko je nosi. Nakon pada Nargotronda, ostareli junak (Hurin)[hurin] doneo je ogrlicu kralju (Tingolu)[tingol] u (Dorijat)[dorijat]. Tingol je unajmio patuljačke kovače da ugrade sveti (Silmaril)[silmarili] u Nauglamir, ali je neizmerna lepota dragulja probudila pohlepu Patuljaka, koji su ubili kralja Tingola i opljačkali Menegrot. Ogrlica je kasnije pripala (Dioru)[dior], a zatim njegovoj kćeri (Elvingi)[elvinga], čime je Silmaril stigao do Earendila.",
+    "maker": null,
+    "notable_owners": [
+      "finrod",
+      "hurin",
+      "tingol",
+      "dior",
+      "elvinga"
+    ]
+  },
+  {
+    "id": "mitrilna_veriznjaca",
+    "name": "Mitrilna verižnjača",
+    "name_original": "Mithril Shirt",
+    "aliases": [
+      "Mala verižnjača",
+      "Patuljački oklop",
+      "Bilbov oklop"
+    ],
+    "type": "Oklop",
+    "description": "Mitrilna verižnjača bila je malo verižno odelo iskovano od čistog i savitljivog patuljačkog metala mitrila za mladog vilovnjačkog princa u davnim vremenima. Iako je bila lagana poput lana i meka na dodir, posedovala je neprobojnu čvrstinu koja je odbijala mačeve, strele i koplja, a njena vrednost premašivala je čitav Okrug sa svim imanjima. (Torin Hrastostit)[torin_hrastostit] poklonio ju je (Bilbu Baginsu)[bilbo] iz zmajeve riznice na Ereboru. Bilbo ju je kasnije u Rivendelu predao (Frodu Baginsu)[frodo], kome je spasla život u rudnicima Morije kada ga je divovski pećinski trol proboo teškim kopljem. U Kuli Kirit Ungol oko ove verižnjače izbio je smrtonosni sukob između orkovskih zapovednika (Šagrata)[sagrat] i (Gorbaga)[gorbag].",
+    "maker": null,
+    "notable_owners": [
+      "torin_hrastostit",
+      "bilbo",
+      "frodo"
+    ]
+  },
+  {
+    "id": "zmajevi_slem",
+    "name": "Zmajevi šlem Dor-lomina",
+    "name_original": "Dragon-helm of Dor-lómin",
+    "aliases": [
+      "Hadorov šlem",
+      "Šlem Zmaja"
+    ],
+    "type": "Oklop",
+    "description": "Zmajevi šlem Dor-lomina bio je čuveni oklopni šlem sa pozlaćenom krestom u obliku glave zmaja (Glaurunga)[glaurung], koji je u Prvom dobu u gradu Nogrodu iskovao majstor (Telhar)[telhar] za patuljačkog kralja (Azagala)[azagal]. Šlem je štitio nosioca od svakog sečiva, strela i vatre, a ulivao je paničan strah u srca neprijatelja. Kralj Azagal ga je poklonio princu Fingonu, koji ga je predao gospodaru (Hadoru Zlatoglavom)[hador]. Postao je najponosnije nasledstvo Kuće Hadorove, prenoseći se sa oca na sina do (Hurina)[hurin], a potom do (Turina Turambara)[turin]. Turin ga je nosio u mnogim bitkama gde je stekao slavno ime 'Gorda Kaciga'.",
+    "maker": "telhar",
+    "notable_owners": [
+      "azagal",
+      "hador",
+      "hurin",
+      "turin"
+    ]
+  },
+  {
+    "id": "palantiri",
+    "name": "Palantiri (Vidokamenovi)",
+    "name_original": "Palantíri (Seeing Stones)",
+    "aliases": [
+      "Vidokamenovi",
+      "Sedam Palantira",
+      "Kamenovi Koji Gledaju"
+    ],
+    "type": "Relikvija",
+    "description": "Palantiri (Kamenovi Koji Gledaju) bili su neuništive kristalne kugle od tamnog stakla koje je u Valinoru stvorio noldorski princ (Feanor)[feanor]. Kroz njih su njihovi čuvari mogli videti događaje na velikim udaljenostima i komunicirati međusobno mislima kroz prostor. Vilovnjaci su poklonili sedam Palantira gospodaru Amandilu od Andunije, a njegov sin (Elendil)[elendil] doneo ih je u Srednju zemlju i postavio u glavna uporišta Arnora i Gondora — uključujući kule u Osgilijatu, Minas Itilu, Minas Tiritu, (Amon Sûlu)[amon_sul] i (Ortanku)[ortank]. Tokom Trećeg doba kamen iz Minas Itila pao je u ruke (Saurona)[mairon_sauron], preko koga je Mračni Gospodar zaveo i potčinio um čarobnjaka (Sarumana)[saruman] i slomio razum Namesnika (Denetora)[denetor]. Nakon rata, kralj (Aragorn)[aragorn] koristio je ortanški kamen radi obnove kraljevstva.",
+    "maker": "feanor",
+    "notable_owners": [
+      "elendil",
+      "isildur",
+      "anarion",
+      "saruman",
+      "denetor",
+      "aragorn"
+    ]
+  },
+  {
+    "id": "galadrijelino_staklo",
+    "name": "Galadrijelino staklo",
+    "name_original": "Phial of Galadriel",
+    "aliases": [
+      "Zvezdano staklo",
+      "Kristalna bočica",
+      "Galadrijelin dar"
+    ],
+    "type": "Relikvija",
+    "description": "Galadrijelino staklo bila je mala bočica od brušenog kristala koju je gospa (Galadrijela)[galadrijela] napunila čistom vodom sa svog ogledala u kojoj je bila uhvaćena i sačuvana svetlost (Earendilove)[earendil] zvezde (odnosno svetlost svetog (Silmarila)[silmarili]). Poklonila ju je (Frodu Baginsu)[frodo] na rastanku u Lotlorijenu kao svetlost na mračnim mestima kada sve druge svetlosti utrnu. U jezivim pećinama useka Kirit Ungol, (Sem Gemdži)[sem] je podigao staklo i izgovorio drevnu vilovnjačku molitvu Elberet Giltonijel, a njegova zaslepljujuća svetlost oterala je džinovsku neman (Šelobu)[seloba] i probila magijske kapije Kule Kirit Ungol.",
+    "maker": "galadrijela",
+    "notable_owners": [
+      "frodo",
+      "sem"
+    ]
+  },
+  {
+    "id": "vingilot",
+    "name": "Vingilot",
+    "name_original": "Vingilótë (Foam-flower)",
+    "aliases": [
+      "Beli brod",
+      "Cvet Pene",
+      "Vingilot Moreplovca"
+    ],
+    "type": "Brod",
+    "description": "Vingilot (na kvenijskom 'Cvet Pene') bio je najslavniji brod u istoriji Arde, koji je na Ušćima Siriona sagradio (Earendil)[earendil] Moreplovac uz pomoć gospodara (Kirdana)[kirdan]. Bio je načinjen od belog drveta šume Nimbretil sa zlatnim veslima i belim jedrima. Na njemu su Earendil i (Elvinga)[elvinga] plovili neistraženim morima tražeći put do Zapada, a svetlost svetog (Silmarila)[silmarili] na njihovom pramcu otvorila im je prolaz kroz Začarana mora do obala Valinora. Nakon što su Valari uslišili Earendilovu molbu, (Manve)[manwe] je posvetio i uzdigao Vingilot na nebesa, gde Earendil sa Silmarilom na čelu zauvek plovi zvezdanim okeanom kao najsjajnija jutarnja i večernja zvezda nade.",
+    "maker": "earendil",
+    "notable_owners": [
+      "earendil",
+      "elvinga"
+    ]
+  }
+]

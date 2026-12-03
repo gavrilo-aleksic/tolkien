@@ -17,19 +17,29 @@
     character: 'Lik',
     place: 'Mesto',
     group: 'Grupa',
-    race: 'Rasa'
+    race: 'Rasa',
+    item: '⚔️ Predmet'
   };
   const TYPE_PLURAL_LABELS = {
     character: 'Likovi',
     place: 'Lokacije',
     group: 'Grupe',
-    race: 'Rase i narodi'
+    race: 'Rase i narodi',
+    item: 'Predmeti'
+  };
+  const SEARCH_TYPE_BADGES = {
+    character: { icon: '👤', label: 'Lik' },
+    place: { icon: '📍', label: 'Mesto' },
+    race: { icon: '🛡️', label: 'Rasa / Narod' },
+    item: { icon: '⚔️', label: 'Predmet' },
+    group: { icon: '👥', label: 'Grupa' }
   };
   const TREES_LABEL = 'Porodična stabla';
   const DATA_SOURCES = [
     { url: './db/characters.json' },
     { url: './db/races.json', type: 'race' },
-    { url: './db/locations.json', type: 'place' }
+    { url: './db/locations.json', type: 'place' },
+    { url: './db/items.json', type: 'item' }
   ];
   const TREES_SOURCE = './db/family_trees.json';
   const TREE_INDEX_ID = 'all';
@@ -176,6 +186,20 @@
 
     static getType(entity) {
       return (entity && entity.type) || DEFAULT_TYPE;
+    }
+
+    static isItem(entity) {
+      return EntityRepository.getType(entity) === 'item';
+    }
+
+    static getItemCreator(entity) {
+      if (!EntityRepository.isItem(entity)) return null;
+      return entity.creator || entity.maker || null;
+    }
+
+    static getItemOwners(entity) {
+      if (!EntityRepository.isItem(entity)) return [];
+      return entity.owners || entity.notable_owners || [];
     }
 
     static getRaceGroup(entity) {
@@ -395,6 +419,12 @@
         famSpouseWrap: document.getElementById('fam-spouse-wrap'),
         famChildrenWrap: document.getElementById('fam-children-wrap'),
         famTreesWrap: document.getElementById('fam-trees-wrap'),
+
+        itemInfoBar: document.getElementById('item-info-bar'),
+        itemCreator: document.getElementById('item-creator'),
+        itemCreatorWrap: document.getElementById('item-creator-wrap'),
+        itemOwners: document.getElementById('item-owners'),
+        itemOwnersWrap: document.getElementById('item-owners-wrap'),
         charTreesToggle: document.getElementById('char-trees-toggle'),
         charTrees: document.getElementById('char-trees'),
 
@@ -566,7 +596,7 @@
       this.dom.badgeRace.textContent = this.getPrimaryBadgeText(char, 'Nepoznato');
       this.dom.badgeRace.className = `badge badge-race ${this.getRaceClass(char.race)}`;
 
-      this.renderBadge(this.dom.badgeHouse, char.house);
+      this.renderBadge(this.dom.badgeHouse, this.getSecondaryBadgeText(char));
       this.renderBadge(this.dom.badgeGender, char.gender);
 
       // Alijasi
@@ -585,6 +615,10 @@
       this.renderFamilyRelation(this.dom.charMother, this.dom.famMotherWrap, char.mother, repository);
       this.renderFamilyRelation(this.dom.charSpouse, this.dom.famSpouseWrap, char.spouse, repository);
       this.renderChildren(this.dom.charChildren, this.dom.famChildrenWrap, char.children, repository);
+
+      this.dom.itemInfoBar.hidden = !EntityRepository.isItem(char);
+      this.renderFamilyRelation(this.dom.itemCreator, this.dom.itemCreatorWrap, EntityRepository.getItemCreator(char), repository);
+      this.renderChildren(this.dom.itemOwners, this.dom.itemOwnersWrap, EntityRepository.getItemOwners(char), repository);
 
       // Opis sa linkovanim entitetima
       this.dom.charDescription.innerHTML = TextParser.linkify(char.description, char.id);
@@ -610,7 +644,7 @@
 
       this.dom.panelBadgeRace.textContent = this.getPrimaryBadgeText(entity, 'Biće Arde');
       this.dom.panelBadgeRace.className = `badge badge-race ${this.getRaceClass(entity.race)}`;
-      this.renderBadge(this.dom.panelBadgeHouse, entity.house);
+      this.renderBadge(this.dom.panelBadgeHouse, this.getSecondaryBadgeText(entity));
 
       this.dom.panelCharDescription.innerHTML = TextParser.linkify(entity.description, entity.id, 'select');
 
@@ -620,6 +654,9 @@
       if (entity.father) relations.push({ id: entity.father, label: 'Otac' });
       if (entity.mother) relations.push({ id: entity.mother, label: 'Majka' });
       if (entity.children) entity.children.forEach(c => relations.push({ id: c, label: 'Dete' }));
+      const creator = EntityRepository.getItemCreator(entity);
+      if (creator) relations.push({ id: creator, label: 'Tvorac' });
+      EntityRepository.getItemOwners(entity).forEach(o => relations.push({ id: o, label: 'Vlasnik' }));
 
       this.dom.panelFamilyChips.innerHTML = '';
       if (relations.length > 0) {
@@ -747,12 +784,17 @@
         item.tabIndex = -1;
         item.dataset.action = 'search-select';
         item.dataset.entityId = char.id;
+        const type = EntityRepository.getType(char);
+        const typeBadge = SEARCH_TYPE_BADGES[type] || SEARCH_TYPE_BADGES[DEFAULT_TYPE];
+        const subText = [char.name_original, char.race || char.kind].filter(Boolean).join(' · ');
         item.innerHTML = `
           <span class="result-main">
-            <span class="result-name">${TextParser.escapeHTML(char.name)}</span>
-            <span class="result-sub">${TextParser.escapeHTML(char.name_original || '')}</span>
+            <span class="result-name">
+              <span class="result-icon" aria-hidden="true">${typeBadge.icon}</span> ${TextParser.escapeHTML(char.name)}
+            </span>
+            <span class="result-sub">${TextParser.escapeHTML(subText)}</span>
           </span>
-          <span class="result-badge">${TextParser.escapeHTML(this.getPrimaryBadgeText(char, ''))}</span>
+          <span class="result-badge result-type-${TextParser.escapeHTML(type)}">${TextParser.escapeHTML(typeBadge.label)}</span>
         `;
         this.dom.searchResults.appendChild(item);
       });
@@ -812,9 +854,15 @@
     }
 
     getPrimaryBadgeText(entity, fallback) {
+      if (EntityRepository.isItem(entity)) return TYPE_LABELS.item;
       if (entity.race) return entity.race;
       if (entity.kind) return entity.kind;
       return TYPE_LABELS[EntityRepository.getType(entity)] || fallback;
+    }
+
+    getSecondaryBadgeText(entity) {
+      if (entity.house) return entity.house;
+      return EntityRepository.isItem(entity) ? entity.kind : null;
     }
 
     renderBadge(badgeEl, value) {
@@ -1168,4 +1216,10 @@
     const app = new TolkienApp();
     app.start();
   });
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(err => console.warn('SW registracija nije uspela:', err));
+    });
+  }
 })();

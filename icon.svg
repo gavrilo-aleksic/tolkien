@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1c2838"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3d77a"/>
+      <stop offset="55%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9c7a1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="170" fill="url(#glow)"/>
+  <polygon points="256.0,106.0 278.2,202.4 362.1,149.9 309.6,233.8 406.0,256.0 309.6,278.2 362.1,362.1 278.2,309.6 256.0,406.0 233.8,309.6 149.9,362.1 202.4,278.2 106.0,256.0 202.4,233.8 149.9,149.9 233.8,202.4" fill="url(#gold)"/>
+  <polygon points="292.7,167.3 284.3,227.7 344.7,219.3 296.0,256.0 344.7,292.7 284.3,284.3 292.7,344.7 256.0,296.0 219.3,344.7 227.7,284.3 167.3,292.7 216.0,256.0 167.3,219.3 227.7,227.7 219.3,167.3 256.0,216.0" fill="#f8e7a8" opacity="0.55"/>
+  <circle cx="256" cy="256" r="30" fill="#fffbe8"/>
+  <circle cx="256" cy="256" r="30" fill="none" stroke="#9c7a1c" stroke-width="3"/>
+</svg>

@@ -4,6 +4,7 @@ import { join } from 'node:path';
 const LINK_PATTERN = /\(([^)]+)\)\[([^\]]+)\]/g;
 const ID_PATTERN = /^[a-z0-9_]+$/;
 const LOCATION_TYPES = ['Kraljevstvo', 'Grad', 'Tvrđava', 'Reka', 'Planina', 'Šuma', 'Ostrvo', 'Regija', 'Znamenitost'];
+const ITEM_TYPES = ['Prsten', 'Oružje', 'Mač', 'Dragulj', 'Artefakt', 'Ogrlica', 'Oklop', 'Brod', 'Relikvija', 'Knjiga', 'Predmet'];
 const CHARACTER_TYPES = ['character', 'place', 'group'];
 const GENDERS = ['muški', 'ženski', 'vanvremenski'];
 const SINGLE_RELATIONS = ['father', 'mother', 'spouse'];
@@ -76,9 +77,10 @@ databases.forEach((entities, filePath) => {
     if (!isString(entity.description)) errors.push(`${id}: nedostaje "description"`);
 
     const isLocationDb = filePath.includes('locations');
+    const isItemDb = filePath.includes('items');
 
     if (entity.type !== undefined) {
-      const allowedTypes = isLocationDb ? LOCATION_TYPES : CHARACTER_TYPES;
+      const allowedTypes = isLocationDb ? LOCATION_TYPES : (isItemDb ? ITEM_TYPES : CHARACTER_TYPES);
       if (!allowedTypes.includes(entity.type)) {
         errors.push(`${id}: nepoznat "type" "${entity.type}"`);
       }
@@ -88,11 +90,11 @@ databases.forEach((entities, filePath) => {
       errors.push(`${id}: nepoznat "gender" "${entity.gender}"`);
     }
 
-    ['name_original', 'race', 'house', ...SINGLE_RELATIONS].forEach(key => {
+    ['name_original', 'race', 'house', 'creator', 'maker', ...SINGLE_RELATIONS].forEach(key => {
       if (!isNullableString(entity[key])) errors.push(`${id}: "${key}" mora biti string ili null`);
     });
 
-    ['aliases', 'children', 'warnings', 'rulers', 'notable_inhabitants'].forEach(key => {
+    ['aliases', 'children', 'warnings', 'rulers', 'notable_inhabitants', 'owners', 'notable_owners'].forEach(key => {
       if (!isStringArray(entity[key])) errors.push(`${id}: "${key}" mora biti niz stringova`);
     });
 

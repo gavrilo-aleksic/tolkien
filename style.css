@@ -57,6 +57,7 @@ body {
   display: flex;
   justify-content: center;
   overflow-x: hidden;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
 }
 
 .app-layout {
@@ -222,6 +223,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   padding: 10px 12px;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -237,6 +239,7 @@ body {
 .result-main {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .result-name {
@@ -258,6 +261,36 @@ body {
   color: var(--text-secondary);
   border: 1px solid var(--border-color);
   white-space: nowrap;
+}
+
+.result-icon {
+  display: inline-block;
+  width: 1.2em;
+  text-align: center;
+}
+
+.result-badge.result-type-character {
+  background-color: var(--gold-soft);
+  color: var(--gold);
+  border-color: rgba(212, 175, 55, 0.35);
+}
+
+.result-badge.result-type-place {
+  background-color: var(--cyan-soft);
+  color: var(--cyan);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.result-badge.result-type-race {
+  background-color: var(--emerald-soft);
+  color: var(--emerald);
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+.result-badge.result-type-item {
+  background-color: rgba(192, 132, 252, 0.12);
+  color: #c084fc;
+  border-color: rgba(192, 132, 252, 0.35);
 }
 
 .search-result-item:focus-visible {
@@ -786,6 +819,8 @@ body {
   z-index: 200;
   display: flex;
   flex-direction: column;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
   transform: translateX(100%);
   transition: transform var(--transition-smooth);
 }
