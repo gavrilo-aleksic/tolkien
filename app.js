@@ -43,6 +43,10 @@
   ];
   const TREES_SOURCE = './db/family_trees.json';
   const TREE_INDEX_ID = 'all';
+  const MAPS_SOURCE = './db/maps.json';
+  const MAP_ZOOM = { min: 1, max: 4, wheelStep: 0.15, buttonStep: 0.5, focus: 2 };
+  const MAP_DRAG_THRESHOLD = 5;
+  const MAP_POPOVER_TEXT_LIMIT = 180;
 
   // =========================================================================
   // 1. STORAGE SERVICE (Upravljanje localStorage istorijom pregleda)
@@ -131,6 +135,18 @@
         .replace(/'/g, '&#39;');
     }
 
+    static toPlainText(text) {
+      if (!text) return '';
+      return text.replace(/\(([^)]+)\)\[[^\]]+\]/g, '$1');
+    }
+
+    static truncate(text, limit) {
+      if (!text || text.length <= limit) return text || '';
+      const cut = text.slice(0, limit);
+      const lastSpace = cut.lastIndexOf(' ');
+      return `${cut.slice(0, lastSpace > 0 ? lastSpace : limit).replace(/[\s,.;:]+$/, '')}…`;
+    }
+
     static formatIdToTitle(id) {
       if (!id) return '';
       return id.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
@@ -200,6 +216,19 @@
     static getItemOwners(entity) {
       if (!EntityRepository.isItem(entity)) return [];
       return entity.owners || entity.notable_owners || [];
+    }
+
+    static getCoordinates(entity) {
+      const coords = entity && entity.coordinates;
+      if (!coords || !coords.map_id || !Number.isFinite(coords.x) || !Number.isFinite(coords.y)) return null;
+      return coords;
+    }
+
+    getByMap(mapId) {
+      return this.entities.filter(entity => {
+        const coords = EntityRepository.getCoordinates(entity);
+        return coords && coords.map_id === mapId;
+      });
     }
 
     static getRaceGroup(entity) {
@@ -325,6 +354,31 @@
     }
   }
 
+  class MapRepository {
+    constructor() {
+      this.maps = [];
+      this.mapIndex = new Map();
+    }
+
+    async fetchMaps(url) {
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error(`Neuspešno učitavanje baze ${url}: ${response.status}`);
+      }
+      this.maps = await response.json();
+      this.mapIndex = new Map(this.maps.map(map => [map.id, map]));
+      return this.maps;
+    }
+
+    getById(id) {
+      return this.mapIndex.get(id) || null;
+    }
+
+    resolve(id) {
+      return this.getById(id) || this.maps[0] || null;
+    }
+  }
+
   // =========================================================================
   // 4. ROUTER (Sinhronizacija URLSearchParams za Back/Forward istoriju)
   // =========================================================================
@@ -342,15 +396,19 @@
         charId: params.get('char') || null,
         treeId: params.get('tree') || null,
         inspectId: params.get('inspect') || null,
-        quiz: params.get('quiz') === '1'
+        quiz: params.get('quiz') === '1',
+        mapId: params.get('map') || null,
+        pinId: params.get('pin') || null
       };
     }
 
-    navigate({ charId = null, treeId = null, inspectId = null, quiz = false } = {}, pushHistory = true) {
+    navigate({ charId = null, treeId = null, inspectId = null, quiz = false, mapId = null, pinId = null } = {}, pushHistory = true) {
       const params = new URLSearchParams();
       if (charId) params.set('char', charId);
       if (treeId) params.set('tree', treeId);
       if (quiz) params.set('quiz', '1');
+      if (mapId) params.set('map', mapId);
+      if (mapId && pinId) params.set('pin', pinId);
       if (inspectId) params.set('inspect', inspectId);
 
       const search = params.toString() ? '?' + params.toString() : '';
@@ -358,13 +416,13 @@
 
       if (pushHistory) {
         if (window.location.search !== search) {
-          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId, quiz }, '', url);
+          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId, quiz }, '', url);
+        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId }, '', url);
       }
 
-      this.onRouteChange({ charId, treeId, inspectId, quiz });
+      this.onRouteChange({ charId, treeId, inspectId, quiz, mapId, pinId });
     }
   }
 
@@ -384,6 +442,8 @@
         loadError: document.getElementById('load-error'),
         statsSection: document.getElementById('stats-section'),
         statsGrid: document.getElementById('stats-grid'),
+        mapsSection: document.getElementById('maps-section'),
+        mapCards: document.getElementById('map-cards'),
 
         // Istorija
         historySection: document.getElementById('history-section'),
@@ -442,6 +502,7 @@
         closeQuizBtn: document.getElementById('close-quiz-btn'),
 
         charDescription: document.getElementById('char-description'),
+        mapsBtn: document.getElementById('maps-btn'),
         prevCharBtn: document.getElementById('prev-char-btn'),
         nextCharBtn: document.getElementById('next-char-btn'),
 
@@ -490,6 +551,11 @@
 
     hideQuizView() {
       this.dom.quizView.hidden = true;
+    }
+
+    showMapView() {
+      this.dom.emptyState.hidden = true;
+      this.dom.characterCard.hidden = true;
     }
 
     renderTreeView(tree, trees, repository) {
@@ -741,6 +807,18 @@
         </div>`).join('');
     }
 
+    renderMapCards(maps) {
+      this.dom.mapsSection.hidden = maps.length === 0;
+      this.dom.mapCards.innerHTML = maps.map(map => `
+        <button type="button" class="map-card" data-action="map" data-entity-id="${TextParser.escapeHTML(map.id)}" title="${TextParser.escapeHTML(map.name_original || map.name)}">
+          <img class="map-card-image" src="${TextParser.escapeHTML(map.image_url)}" alt="" loading="lazy" draggable="false">
+          <span class="map-card-text">
+            <span class="map-card-name">${TextParser.escapeHTML(map.name)}</span>
+            <span class="map-card-era">${TextParser.escapeHTML(map.era || '')}</span>
+          </span>
+        </button>`).join('');
+    }
+
     renderReminders(reminders) {
       this.dom.remindersSection.hidden = reminders.length === 0;
       this.dom.reminderChips.innerHTML = '';
@@ -909,6 +987,408 @@
     }
   }
 
+  class MapViewport {
+    constructor(viewport, { fit = 'contain', wheelZoom = true, onPinSelect = () => {} } = {}) {
+      this.viewport = viewport;
+      this.options = { fit, wheelZoom, onPinSelect };
+      viewport.innerHTML = `
+        <div class="map-canvas">
+          <img class="map-image" src="" alt="" draggable="false">
+          <div class="map-pins-layer"></div>
+        </div>`;
+      this.canvas = viewport.querySelector('.map-canvas');
+      this.image = viewport.querySelector('.map-image');
+      this.pinsLayer = viewport.querySelector('.map-pins-layer');
+      this.zoomButtons = null;
+
+      this.zoom = MAP_ZOOM.min;
+      this.panX = 0;
+      this.panY = 0;
+      this.baseWidth = 0;
+      this.baseHeight = 0;
+      this.aspect = 0;
+      this.lastViewport = { width: 0, height: 0 };
+      this.mapId = null;
+      this.displayKey = null;
+      this.imageReady = false;
+      this.pending = null;
+      this.pointers = new Map();
+      this.gesture = null;
+      this.suppressClick = false;
+      this.animationTimer = null;
+
+      this.bindEvents();
+    }
+
+    get viewportSize() {
+      return { width: this.viewport.clientWidth, height: this.viewport.clientHeight };
+    }
+
+    display(map, locations, focusEntity) {
+      const key = `${map.id}|${focusEntity ? focusEntity.id : ''}`;
+      if (key === this.displayKey) return false;
+      this.displayKey = key;
+      this.pending = { focus: focusEntity };
+
+      if (map.id !== this.mapId) {
+        this.mapId = map.id;
+        this.aspect = 0;
+        this.imageReady = false;
+        this.renderPins(locations);
+        this.image.alt = `Karta: ${map.name}`;
+        this.image.src = map.image_url;
+      }
+
+      this.highlightPin(focusEntity ? focusEntity.id : null);
+      requestAnimationFrame(() => this.tryApplyPendingView());
+      return true;
+    }
+
+    release() {
+      this.displayKey = null;
+    }
+
+    renderPins(locations) {
+      this.pinsLayer.innerHTML = locations.map(location => {
+        const { x, y } = EntityRepository.getCoordinates(location);
+        const id = TextParser.escapeHTML(location.id);
+        const name = TextParser.escapeHTML(location.name);
+        return `
+          <button type="button" class="map-pin" style="left: ${x}%; top: ${y}%;" data-pin-id="${id}" aria-label="${name}">
+            <span class="pin-marker"></span>
+          </button>`;
+      }).join('');
+    }
+
+    highlightPin(id) {
+      this.pinsLayer.querySelectorAll('.pin-highlighted').forEach(pin => pin.classList.remove('pin-highlighted'));
+      if (!id) return;
+      const pin = this.pinsLayer.querySelector(`[data-pin-id="${CSS.escape(id)}"]`);
+      if (pin) pin.classList.add('pin-highlighted');
+    }
+
+    measureAspect() {
+      const { canvas, image } = this;
+      canvas.style.width = `${this.viewport.clientWidth}px`;
+      canvas.style.height = 'auto';
+      image.style.height = 'auto';
+      const measured = image.offsetWidth ? image.offsetHeight / image.offsetWidth : 0;
+      const natural = image.naturalWidth ? image.naturalHeight / image.naturalWidth : 0;
+      image.style.height = '';
+      this.aspect = measured || natural || 0.75;
+    }
+
+    tryApplyPendingView() {
+      const { width, height } = this.viewportSize;
+      if (!this.pending || !this.imageReady || !width || !height) return;
+      if (!this.aspect) this.measureAspect();
+      const { focus } = this.pending;
+      this.pending = null;
+      this.layout();
+      if (focus) this.focusOn(focus);
+      else this.reset(false);
+    }
+
+    layout() {
+      const { width: vw, height: vh } = this.viewportSize;
+      const fitsWidth = this.options.fit === 'cover' ? vw * this.aspect >= vh : vw * this.aspect <= vh;
+      this.baseWidth = fitsWidth ? vw : vh / this.aspect;
+      this.baseHeight = fitsWidth ? vw * this.aspect : vh;
+      this.canvas.style.width = `${this.baseWidth}px`;
+      this.canvas.style.height = `${this.baseHeight}px`;
+    }
+
+    onResize() {
+      const { width: vw, height: vh } = this.viewportSize;
+      if (!vw || !vh) return;
+      if (this.pending) {
+        this.tryApplyPendingView();
+        return;
+      }
+      if (!this.baseWidth || (vw === this.lastViewport.width && vh === this.lastViewport.height)) return;
+      const centerX = (this.lastViewport.width / 2 - this.panX) / (this.baseWidth * this.zoom);
+      const centerY = (this.lastViewport.height / 2 - this.panY) / (this.baseHeight * this.zoom);
+      this.layout();
+      this.panX = vw / 2 - centerX * this.baseWidth * this.zoom;
+      this.panY = vh / 2 - centerY * this.baseHeight * this.zoom;
+      this.applyTransform();
+    }
+
+    clampAxis(pan, viewportSize, contentSize) {
+      if (contentSize <= viewportSize) return (viewportSize - contentSize) / 2;
+      return Math.min(0, Math.max(viewportSize - contentSize, pan));
+    }
+
+    applyTransform(animate = false) {
+      const { width: vw, height: vh } = this.viewportSize;
+      this.lastViewport = { width: vw, height: vh };
+      this.panX = this.clampAxis(this.panX, vw, this.baseWidth * this.zoom);
+      this.panY = this.clampAxis(this.panY, vh, this.baseHeight * this.zoom);
+
+      const { canvas } = this;
+      clearTimeout(this.animationTimer);
+      canvas.classList.toggle('map-animating', animate);
+      if (animate) this.animationTimer = setTimeout(() => canvas.classList.remove('map-animating'), 320);
+
+      canvas.style.transform = `translate(${this.panX}px, ${this.panY}px) scale(${this.zoom})`;
+      canvas.style.setProperty('--pin-scale', String(1 / this.zoom));
+
+      if (this.zoomButtons) {
+        this.zoomButtons.zoomIn.disabled = this.zoom >= MAP_ZOOM.max;
+        this.zoomButtons.zoomOut.disabled = this.zoom <= MAP_ZOOM.min;
+      }
+    }
+
+    zoomAt(nextZoom, originX, originY, animate = false) {
+      const zoom = Math.min(MAP_ZOOM.max, Math.max(MAP_ZOOM.min, nextZoom));
+      const ratio = zoom / this.zoom;
+      this.panX = originX - (originX - this.panX) * ratio;
+      this.panY = originY - (originY - this.panY) * ratio;
+      this.zoom = zoom;
+      this.applyTransform(animate);
+    }
+
+    zoomByStep(step) {
+      const { width, height } = this.viewportSize;
+      this.zoomAt(this.zoom + step, width / 2, height / 2, true);
+    }
+
+    reset(animate = true) {
+      this.zoom = MAP_ZOOM.min;
+      this.panX = 0;
+      this.panY = 0;
+      this.applyTransform(animate);
+    }
+
+    focusOn(entity) {
+      const coords = EntityRepository.getCoordinates(entity);
+      if (!coords) return;
+      const { width: vw, height: vh } = this.viewportSize;
+      this.zoom = MAP_ZOOM.focus;
+      this.panX = vw / 2 - (coords.x / 100) * this.baseWidth * this.zoom;
+      this.panY = vh / 2 - (coords.y / 100) * this.baseHeight * this.zoom;
+      this.applyTransform(true);
+    }
+
+    bindZoomButtons({ zoomIn, zoomOut, reset }) {
+      this.zoomButtons = { zoomIn, zoomOut };
+      zoomIn.addEventListener('click', () => this.zoomByStep(MAP_ZOOM.buttonStep));
+      zoomOut.addEventListener('click', () => this.zoomByStep(-MAP_ZOOM.buttonStep));
+      if (reset) reset.addEventListener('click', () => this.reset());
+    }
+
+    getViewportPoint(clientX, clientY) {
+      const rect = this.viewport.getBoundingClientRect();
+      return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+
+    getPinchState() {
+      const [a, b] = [...this.pointers.values()];
+      return {
+        distance: Math.hypot(a.x - b.x, a.y - b.y),
+        mid: this.getViewportPoint((a.x + b.x) / 2, (a.y + b.y) / 2)
+      };
+    }
+
+    startPan(point, moved) {
+      this.gesture = { type: 'pan', originX: point.x, originY: point.y, startX: point.x - this.panX, startY: point.y - this.panY, moved };
+    }
+
+    startPinch() {
+      const { distance, mid } = this.getPinchState();
+      this.gesture = { type: 'pinch', distance, zoom: this.zoom, mid, moved: true };
+    }
+
+    onPointerDown(e) {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      this.suppressClick = false;
+      this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (this.pointers.size === 1) this.startPan({ x: e.clientX, y: e.clientY }, false);
+      else if (this.pointers.size === 2) this.startPinch();
+    }
+
+    onPointerMove(e) {
+      if (!this.pointers.has(e.pointerId) || !this.gesture) return;
+      this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const gesture = this.gesture;
+
+      if (gesture.type === 'pinch' && this.pointers.size >= 2) {
+        const { distance, mid } = this.getPinchState();
+        this.panX += mid.x - gesture.mid.x;
+        this.panY += mid.y - gesture.mid.y;
+        gesture.mid = mid;
+        this.zoomAt(gesture.zoom * (distance / (gesture.distance || 1)), mid.x, mid.y);
+        return;
+      }
+
+      if (!gesture.moved && Math.hypot(e.clientX - gesture.originX, e.clientY - gesture.originY) < MAP_DRAG_THRESHOLD) return;
+      if (!gesture.moved) {
+        gesture.moved = true;
+        this.viewport.setPointerCapture(e.pointerId);
+        this.viewport.classList.add('dragging');
+      }
+      this.panX = e.clientX - gesture.startX;
+      this.panY = e.clientY - gesture.startY;
+      this.applyTransform();
+    }
+
+    onPointerUp(e) {
+      if (!this.pointers.delete(e.pointerId) || !this.gesture) return;
+      const moved = this.gesture.moved;
+      if (this.pointers.size === 1) {
+        const [remaining] = this.pointers.values();
+        this.startPan(remaining, true);
+        return;
+      }
+      if (this.pointers.size === 0) {
+        this.suppressClick = moved;
+        this.gesture = null;
+        this.viewport.classList.remove('dragging');
+      }
+    }
+
+    onWheel(e) {
+      e.preventDefault();
+      if (!e.deltaY) return;
+      const point = this.getViewportPoint(e.clientX, e.clientY);
+      this.zoomAt(this.zoom + (e.deltaY < 0 ? MAP_ZOOM.wheelStep : -MAP_ZOOM.wheelStep), point.x, point.y);
+    }
+
+    bindEvents() {
+      const { viewport } = this;
+      this.image.addEventListener('load', () => {
+        this.imageReady = true;
+        this.tryApplyPendingView();
+      });
+      viewport.addEventListener('pointerdown', e => this.onPointerDown(e));
+      viewport.addEventListener('pointermove', e => this.onPointerMove(e));
+      viewport.addEventListener('pointerup', e => this.onPointerUp(e));
+      viewport.addEventListener('pointercancel', e => this.onPointerUp(e));
+      if (this.options.wheelZoom) {
+        viewport.addEventListener('wheel', e => this.onWheel(e), { passive: false });
+      }
+      viewport.addEventListener('click', e => {
+        if (!this.suppressClick) return;
+        this.suppressClick = false;
+        e.stopPropagation();
+        e.preventDefault();
+      }, true);
+      this.pinsLayer.addEventListener('click', e => {
+        const pin = e.target.closest('.map-pin');
+        if (pin) this.options.onPinSelect(pin.dataset.pinId);
+      });
+
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(() => this.onResize()).observe(viewport);
+      }
+    }
+  }
+
+  class MapView {
+    constructor() {
+      this.dom = {
+        view: document.getElementById('map-view'),
+        selector: document.getElementById('map-selector'),
+        description: document.getElementById('map-description'),
+        closeBtn: document.getElementById('close-map-btn'),
+        popover: document.getElementById('map-pin-popover'),
+        popoverTitle: document.getElementById('popover-title'),
+        popoverDesc: document.getElementById('popover-desc'),
+        popoverDetailsBtn: document.getElementById('popover-details-btn'),
+        popoverCloseBtn: document.getElementById('popover-close-btn')
+      };
+      this.locations = new Map();
+      this.viewport = new MapViewport(document.getElementById('map-viewport'), {
+        onPinSelect: id => {
+          const location = this.locations.get(id);
+          if (location) this.showPopover(location);
+        }
+      });
+      this.viewport.bindZoomButtons({
+        zoomIn: document.getElementById('zoom-in-btn'),
+        zoomOut: document.getElementById('zoom-out-btn'),
+        reset: document.getElementById('zoom-reset-btn')
+      });
+      this.dom.popoverCloseBtn.addEventListener('click', () => this.hidePopover());
+    }
+
+    get isVisible() {
+      return !this.dom.view.hidden;
+    }
+
+    get isPopoverOpen() {
+      return !this.dom.popover.hidden;
+    }
+
+    renderSelector(maps) {
+      this.dom.selector.innerHTML = maps.map(map => `
+        <option value="${TextParser.escapeHTML(map.id)}">🗺️ ${TextParser.escapeHTML(map.name)} (${TextParser.escapeHTML(map.era || '')})</option>
+      `).join('');
+    }
+
+    show(map, locations, focusEntity) {
+      this.dom.view.hidden = false;
+      this.locations = new Map(locations.map(location => [location.id, location]));
+      if (!this.viewport.display(map, locations, focusEntity)) return;
+
+      this.dom.selector.value = map.id;
+      this.dom.description.textContent = [map.era, map.description].filter(Boolean).join(' · ');
+      if (focusEntity) this.showPopover(focusEntity);
+      else this.hidePopover();
+    }
+
+    hide() {
+      this.dom.view.hidden = true;
+      this.viewport.release();
+      this.hidePopover();
+    }
+
+    showPopover(entity) {
+      this.viewport.highlightPin(entity.id);
+      this.dom.popoverTitle.textContent = entity.name;
+      this.dom.popoverDesc.textContent = TextParser.truncate(TextParser.toPlainText(entity.description), MAP_POPOVER_TEXT_LIMIT);
+      this.dom.popoverDetailsBtn.dataset.entityId = entity.id;
+      this.dom.popover.hidden = false;
+    }
+
+    hidePopover() {
+      this.dom.popover.hidden = true;
+      this.viewport.highlightPin(null);
+    }
+  }
+
+  class LocationMiniMap {
+    constructor(container, onPinSelect) {
+      this.container = container;
+      this.caption = container.querySelector('.minimap-caption');
+      this.focusId = null;
+      this.viewport = new MapViewport(container.querySelector('.minimap-viewport'), {
+        fit: 'cover',
+        wheelZoom: false,
+        onPinSelect: id => {
+          if (id !== this.focusId) onPinSelect(id);
+        }
+      });
+      this.viewport.bindZoomButtons({
+        zoomIn: container.querySelector('[data-zoom="in"]'),
+        zoomOut: container.querySelector('[data-zoom="out"]')
+      });
+    }
+
+    show(map, locations, entity) {
+      this.container.hidden = false;
+      this.focusId = entity.id;
+      this.caption.textContent = `🗺️ ${map.name}${map.era ? ` · ${map.era}` : ''}`;
+      this.viewport.display(map, locations, entity);
+    }
+
+    hide() {
+      this.container.hidden = true;
+      this.focusId = null;
+      this.viewport.release();
+    }
+  }
+
   // =========================================================================
   // 6. CONTROLLER / APP (Povezivanje slojeva i upravljanje događajima)
   // =========================================================================
@@ -918,7 +1398,11 @@
       this.reminders = new StorageService('tolkien_missing_entries', 100);
       this.repo = new EntityRepository();
       this.treeRepo = new FamilyTreeRepository();
+      this.mapRepo = new MapRepository();
       this.view = new View();
+      this.mapView = new MapView();
+      this.cardMiniMap = new LocationMiniMap(document.getElementById('char-minimap'), id => this.openInspector(id));
+      this.panelMiniMap = new LocationMiniMap(document.getElementById('panel-minimap'), id => this.openInspector(id));
       this.router = new Router(this.onRouteChanged.bind(this));
       this.quiz = new window.TolkienQuiz.QuizController(
         { repo: this.repo, treeRepo: this.treeRepo, EntityRepository, FamilyTreeRepository, TextParser },
@@ -927,9 +1411,10 @@
     }
 
     async start() {
-      const [entitiesResult, treesResult] = await Promise.allSettled([
+      const [entitiesResult, treesResult, mapsResult] = await Promise.allSettled([
         this.repo.fetchEntities(DATA_SOURCES),
-        this.treeRepo.fetchTrees(TREES_SOURCE)
+        this.treeRepo.fetchTrees(TREES_SOURCE),
+        this.mapRepo.fetchMaps(MAPS_SOURCE)
       ]);
       if (entitiesResult.status === 'rejected') {
         console.error('Greška pri učitavanju karaktera:', entitiesResult.reason);
@@ -938,6 +1423,12 @@
       if (treesResult.status === 'rejected') {
         console.error('Greška pri učitavanju porodičnih stabala:', treesResult.reason);
       }
+      if (mapsResult.status === 'rejected') {
+        console.error('Greška pri učitavanju mapa:', mapsResult.reason);
+      }
+      this.mapView.renderSelector(this.mapRepo.maps);
+      this.view.dom.mapsBtn.hidden = this.mapRepo.maps.length === 0;
+      this.view.renderMapCards(this.mapRepo.maps);
 
       this.bindEvents();
       this.renderInitialViews();
@@ -970,10 +1461,13 @@
       this.view.renderHistory(validIds, this.repo);
     }
 
-    onRouteChanged({ charId, treeId, inspectId, quiz }) {
+    onRouteChanged({ charId, treeId, inspectId, quiz, mapId, pinId }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
+      const map = !mainChar && !treeId && !quiz && mapId ? this.mapRepo.resolve(mapId) : null;
       this.view.renderMainCard(mainChar, this.repo);
       this.view.renderDocumentTitle(mainChar);
+      this.renderMiniMap(this.cardMiniMap, mainChar);
+      if (!map) this.mapView.hide();
 
       if (mainChar) {
         this.view.hideTreeView();
@@ -991,6 +1485,14 @@
         this.view.showQuizView();
         this.quiz.show();
         this.view.renderDocumentTitle({ name: 'Kviz' });
+      } else if (map) {
+        this.view.hideTreeView();
+        this.view.hideQuizView();
+        this.view.showMapView();
+        const pin = pinId ? this.repo.getById(pinId) : null;
+        const coords = EntityRepository.getCoordinates(pin);
+        this.mapView.show(map, this.repo.getByMap(map.id), coords && coords.map_id === map.id ? pin : null);
+        this.view.renderDocumentTitle({ name: map.name });
       } else {
         this.view.hideTreeView();
         this.view.hideQuizView();
@@ -1006,8 +1508,10 @@
         };
 
         this.view.renderSidePanel(inspectEntity, this.repo);
+        this.renderMiniMap(this.panelMiniMap, inspectEntity);
       } else {
         this.view.closeSidePanel();
+        this.panelMiniMap.hide();
       }
     }
 
@@ -1021,6 +1525,26 @@
 
     openQuiz() {
       this.router.navigate({ quiz: true }, true);
+    }
+
+    getMappable(entity) {
+      const coords = EntityRepository.getCoordinates(entity);
+      return coords && this.mapRepo.getById(coords.map_id) ? entity : null;
+    }
+
+    renderMiniMap(miniMap, entity) {
+      const mappable = this.getMappable(entity);
+      if (!mappable) {
+        miniMap.hide();
+        return;
+      }
+      const map = this.mapRepo.getById(mappable.coordinates.map_id);
+      miniMap.show(map, this.repo.getByMap(map.id), mappable);
+    }
+
+    openMap(mapId) {
+      const map = this.mapRepo.resolve(mapId);
+      if (map) this.router.navigate({ mapId: map.id }, true);
     }
 
     goHome() {
@@ -1062,6 +1586,7 @@
       else if (action === 'search-select') this.selectFromSearch(entityId);
       else if (action === 'tree') this.openTree(entityId);
       else if (action === 'quiz') this.openQuiz();
+      else if (action === 'map') this.openMap(entityId);
     }
 
     bindTreePanning() {
@@ -1128,6 +1653,7 @@
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           if (!this.view.dom.sidePanel.hidden) this.closeInspector();
+          else if (this.mapView.isVisible && this.mapView.isPopoverOpen) this.mapView.hidePopover();
           else this.view.hideSearchResults();
         }
       });
@@ -1144,6 +1670,12 @@
       this.view.dom.closeQuizBtn.addEventListener('click', () => {
         this.router.navigate({}, true);
       });
+
+      this.mapView.dom.closeBtn.addEventListener('click', () => {
+        this.router.navigate({}, true);
+      });
+
+      this.mapView.dom.selector.addEventListener('change', e => this.openMap(e.target.value));
 
       this.bindTreePanning();
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'silmarilion-v1';
+const CACHE_NAME = 'silmarilion-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -14,13 +14,25 @@ const PRECACHE_URLS = [
   './db/locations.json',
   './db/races.json',
   './db/family_trees.json',
-  './db/items.json'
+  './db/items.json',
+  './db/maps.json'
 ];
+const MAPS_URL = './db/maps.json';
+
+async function precacheMapImages(cache) {
+  try {
+    const response = await cache.match(MAPS_URL);
+    const maps = response ? await response.json() : [];
+    await cache.addAll(maps.map(map => map.image_url).filter(Boolean));
+  } catch (err) {
+    console.warn('Keširanje mapa nije uspelo:', err);
+  }
+}
 
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(PRECACHE_URLS))
+      .then(cache => cache.addAll(PRECACHE_URLS).then(() => precacheMapImages(cache)))
       .then(() => self.skipWaiting())
   );
 });
