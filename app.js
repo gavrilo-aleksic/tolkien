@@ -19,6 +19,13 @@
     group: 'Grupa',
     race: 'Rasa'
   };
+  const TYPE_PLURAL_LABELS = {
+    character: 'Likovi',
+    place: 'Lokacije',
+    group: 'Grupe',
+    race: 'Rase i narodi'
+  };
+  const TREES_LABEL = 'Porodična stabla';
   const DATA_SOURCES = [
     { url: './db/characters.json' },
     { url: './db/races.json', type: 'race' },
@@ -156,6 +163,15 @@
           .map(n => TextParser.normalize(n))
       }));
       return this.entities;
+    }
+
+    countByType() {
+      const counts = new Map();
+      this.entities.forEach(entity => {
+        const type = EntityRepository.getType(entity);
+        counts.set(type, (counts.get(type) || 0) + 1);
+      });
+      return counts;
     }
 
     static getType(entity) {
@@ -342,6 +358,8 @@
         searchResults: document.getElementById('search-results'),
         emptyState: document.getElementById('empty-state'),
         loadError: document.getElementById('load-error'),
+        statsSection: document.getElementById('stats-section'),
+        statsGrid: document.getElementById('stats-grid'),
 
         // Istorija
         historySection: document.getElementById('history-section'),
@@ -677,6 +695,15 @@
       btn.textContent = `✓ Podsetnik sačuvan: „${btn.dataset.reminder}”`;
     }
 
+    renderStats(stats) {
+      this.dom.statsSection.hidden = stats.length === 0;
+      this.dom.statsGrid.innerHTML = stats.map(({ label, count }) => `
+        <div class="stat-item">
+          <span class="stat-count">${count}</span>
+          <span class="stat-label">${TextParser.escapeHTML(label)}</span>
+        </div>`).join('');
+    }
+
     renderReminders(reminders) {
       this.dom.remindersSection.hidden = reminders.length === 0;
       this.dom.reminderChips.innerHTML = '';
@@ -872,8 +899,18 @@
     }
 
     renderInitialViews() {
+      this.updateStatsView();
       this.updateHistoryView();
       this.updateRemindersView();
+    }
+
+    updateStatsView() {
+      const stats = [...this.repo.countByType()].map(([type, count]) => ({
+        label: TYPE_PLURAL_LABELS[type] || type,
+        count
+      }));
+      if (this.treeRepo.trees.length) stats.push({ label: TREES_LABEL, count: this.treeRepo.trees.length });
+      this.view.renderStats(stats);
     }
 
     updateRemindersView() {
