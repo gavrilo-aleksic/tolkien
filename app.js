@@ -21,7 +21,8 @@
   };
   const DATA_SOURCES = [
     { url: './db/characters.json' },
-    { url: './db/races.json', type: 'race' }
+    { url: './db/races.json', type: 'race' },
+    { url: './db/locations.json', type: 'place' }
   ];
   const TREES_SOURCE = './db/family_trees.json';
   const TREE_INDEX_ID = 'all';
@@ -54,6 +55,14 @@
           history = history.slice(0, this.maxItems);
         }
         localStorage.setItem(this.key, JSON.stringify(history));
+      } catch (e) {
+        console.warn('Greška pri upisu u localStorage:', e);
+      }
+    }
+
+    remove(item) {
+      try {
+        localStorage.setItem(this.key, JSON.stringify(this.getHistory().filter(i => i !== item)));
       } catch (e) {
         console.warn('Greška pri upisu u localStorage:', e);
       }
@@ -128,7 +137,7 @@
         throw new Error(`Neuspešno učitavanje baze ${url}: ${response.status}`);
       }
       const entities = await response.json();
-      return type ? entities.map(entity => ({ type, ...entity })) : entities;
+      return type ? entities.map(entity => ({ ...entity, kind: entity.type, type })) : entities;
     }
 
     async fetchEntities(sources) {
@@ -351,6 +360,11 @@
         historySection: document.getElementById('history-section'),
         historyChips: document.getElementById('history-chips'),
         clearHistoryBtn: document.getElementById('clear-history-btn'),
+
+        remindersSection: document.getElementById('reminders-section'),
+        reminderChips: document.getElementById('reminder-chips'),
+        copyRemindersBtn: document.getElementById('copy-reminders-btn'),
+        clearRemindersBtn: document.getElementById('clear-reminders-btn'),
 
         // Glavna kartica
         characterCard: document.getElementById('character-card'),
@@ -653,6 +667,25 @@
       this.dom.historySection.hidden = false;
     }
 
+    markReminderAdded(btn) {
+      btn.disabled = true;
+      btn.textContent = `✓ Podsetnik sačuvan: „${btn.dataset.reminder}”`;
+    }
+
+    renderReminders(reminders) {
+      this.dom.remindersSection.hidden = reminders.length === 0;
+      this.dom.reminderChips.innerHTML = '';
+      reminders.forEach(text => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'history-chip reminder-chip';
+        btn.dataset.reminder = text;
+        btn.title = 'Ukloni podsetnik';
+        btn.textContent = `${text} ✕`;
+        this.dom.reminderChips.appendChild(btn);
+      });
+    }
+
     renderQuickChips(ids, repository) {
       this.dom.quickChips.innerHTML = '';
       ids.forEach(id => {
@@ -684,13 +717,21 @@
       });
     }
 
-    renderSearchResults(results) {
+    renderSearchResults(results, query = '') {
       this.dom.searchResults.innerHTML = '';
       this.activeResultIndex = -1;
       this.dom.searchInput.removeAttribute('aria-activedescendant');
 
       if (results.length === 0) {
         this.dom.searchResults.innerHTML = '<div class="no-results-msg" role="status">Nema pronađenih rezultata.</div>';
+        if (query) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'add-reminder-btn';
+          btn.dataset.reminder = query;
+          btn.textContent = `➕ Dodaj podsetnik za unos „${query}”`;
+          this.dom.searchResults.appendChild(btn);
+        }
         this.showSearchResults();
         return;
       }
@@ -771,6 +812,7 @@
 
     getPrimaryBadgeText(entity, fallback) {
       if (entity.race) return entity.race;
+      if (entity.kind) return entity.kind;
       return TYPE_LABELS[EntityRepository.getType(entity)] || fallback;
     }
 
@@ -824,6 +866,7 @@
   class TolkienApp {
     constructor() {
       this.storage = new StorageService();
+      this.reminders = new StorageService('tolkien_missing_entries', 100);
       this.repo = new EntityRepository();
       this.treeRepo = new FamilyTreeRepository();
       this.view = new View();
@@ -856,6 +899,11 @@
       this.view.renderQuickChips(featured, this.repo);
       this.view.renderFilterPills(this.repo.getRaceGroups());
       this.updateHistoryView();
+      this.updateRemindersView();
+    }
+
+    updateRemindersView() {
+      this.view.renderReminders(this.reminders.getHistory());
     }
 
     updateHistoryView() {
@@ -929,7 +977,7 @@
         this.view.hideSearchResults();
         return;
       }
-      this.view.renderSearchResults(this.repo.search(q, this.currentFilter));
+      this.view.renderSearchResults(this.repo.search(q, this.currentFilter), q);
     }
 
     handleEntityAction(action, entityId) {
@@ -1025,6 +1073,38 @@
       this.view.dom.clearHistoryBtn.addEventListener('click', () => {
         this.storage.clear();
         this.updateHistoryView();
+      });
+
+      this.view.dom.searchResults.addEventListener('click', e => {
+        const btn = e.target.closest('.add-reminder-btn');
+        if (!btn) return;
+        this.reminders.add(btn.dataset.reminder);
+        this.view.markReminderAdded(btn);
+        this.updateRemindersView();
+      });
+
+      this.view.dom.reminderChips.addEventListener('click', e => {
+        const chip = e.target.closest('.reminder-chip');
+        if (!chip) return;
+        this.reminders.remove(chip.dataset.reminder);
+        this.updateRemindersView();
+      });
+
+      this.view.dom.copyRemindersBtn.addEventListener('click', async () => {
+        const btn = this.view.dom.copyRemindersBtn;
+        try {
+          await navigator.clipboard.writeText(this.reminders.getHistory().join('\n'));
+          btn.textContent = 'Kopirano ✓';
+        } catch (err) {
+          console.warn('Greška pri kopiranju:', err);
+          btn.textContent = 'Greška';
+        }
+        setTimeout(() => { btn.textContent = 'Kopiraj'; }, 1500);
+      });
+
+      this.view.dom.clearRemindersBtn.addEventListener('click', () => {
+        this.reminders.clear();
+        this.updateRemindersView();
       });
 
       // Pretraga

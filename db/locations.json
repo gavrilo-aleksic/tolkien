@@ -1,0 +1,996 @@
+[
+  {
+    "id": "arda",
+    "name": "Arda",
+    "name_original": "Arda",
+    "aliases": [
+      "Zemaljsko Kraljevstvo",
+      "Svet koji jeste"
+    ],
+    "type": "Regija",
+    "region": "Arda",
+    "rulers": [
+      "manwe"
+    ],
+    "notable_inhabitants": [
+      "eru_iluvatar"
+    ],
+    "description": "Arda je celokupan materijalni svet koji su stvorili (Eru Iluvatar)[eru_iluvatar] i (Ainuri)[ainuri] kroz Veliku Muziku. U njenom središtu nalaze se kontinenti Aman na zapadu i Srednja zemlja na istoku, razdvojeni Velikim Morem Belegaerom. Tokom Prvog doba, pre potapanja Belerijanda i promene oblika sveta, Arda je bila ravna ploča pod zvezdanim svodom. Njen zakoniti namesnik i kralj po Eruovoj volji je Vala (Manve)[manwe], mada je (Melkor)[melkor] vekovima polagao pravo na gospodstvo nad njom, unoseći kvarenje u samu njenu materiju."
+  },
+  {
+    "id": "valinor",
+    "name": "Valinor",
+    "name_original": "Valinor",
+    "aliases": [
+      "Zemlja Valara",
+      "Blagoslovesno Kraljevstvo",
+      "Besmrtne Zemlje"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Aman",
+    "rulers": [
+      "manwe",
+      "varda"
+    ],
+    "notable_inhabitants": [
+      "aule",
+      "javana",
+      "namo_mandos",
+      "niena",
+      "orome",
+      "tulkas",
+      "irmo_lorien",
+      "este",
+      "vaire",
+      "vana",
+      "nesa",
+      "ingve",
+      "finarfin"
+    ],
+    "description": "Valinor je blagoslovena postojbina (Valara)[valari] i (Majara)[majari] na zapadnom kontinentu Amanu, iza moćnih planina Pelori. To je zemlja večnog mira, lepote i svetlosti, gde smrtna bića ne stare niti išta vene. U njemu su cvetala (Dva Drveta Valinora)[dva_drveta] pre nego što ih je uništio (Melkor)[melkor]. Nakon pobune Noldora i Rodoubijanja u (Alkvalondeu)[alkvalonde], Valinor je bio ograđen Začaranim morima sve dok (Earendil)[earendil] nije doneo (Silmaril)[silmarili] i izmolio pomoć. Prilikom Potapanja Numenora, Valinor je zauvek uklonjen iz krugova sveta i dostupan je samo vilovnjačkim belim lađama."
+  },
+  {
+    "id": "tanikvetil",
+    "name": "Tanikvetil",
+    "name_original": "Taniquetil",
+    "aliases": [
+      "Oiolose",
+      "Beli Vrh",
+      "Najviša Planina"
+    ],
+    "type": "Planina",
+    "region": "Aman",
+    "rulers": [
+      "manwe",
+      "varda"
+    ],
+    "notable_inhabitants": [
+      "ingve"
+    ],
+    "description": "Tanikvetil (Večni Sneg) je najviša planina na (Ardi)[arda], smeštena u lancu Pelori na istočnoj obali Amana. Na njenom zavejanom vrhu stoje dvorovi Uzvišenog Kralja (Manvea)[manwe] i kraljice (Varde)[varda], odakle njihov pogled dopire preko čitavog okeana do najudaljenijih krajeva Srednje zemlje. Podno planine živeo je vilovnjački kralj (Ingve)[ingve] sa svojim narodom (Vanjarima)[vanjari]. Orao Torondor i njegove ptice gnezdili su se na njenim liticama."
+  },
+  {
+    "id": "alkvalonde",
+    "name": "Alkvalonde",
+    "name_original": "Alqualondë",
+    "aliases": [
+      "Labudova Luka",
+      "Grad Telerija"
+    ],
+    "type": "Grad",
+    "region": "Aman",
+    "rulers": [
+      "olve"
+    ],
+    "notable_inhabitants": [
+      "earvena"
+    ],
+    "description": "Alkvalonde (Luka Labudova) jeste prestonica i glavna luka (Telerija)[teleri] u Zalivu Eldamar na obalama Amana. Grad je sagrađen od belog mermera i bisera koje su Teleri vadili iz mora, sa lučnim kamenim ulazom u obliku džinovskog labuda. Tamo su Teleri gradili svoje čuvene bele lađe uz pomoć Maje (Osea)[ose]. Alkvalonde je bio poprište Prvog Rodoubijanja, kada su (Feanor)[feanor] i pobunjeni Noldori mačem napali nenaoružane Telere kako bi oteli njihove brodove radi progona (Melkora)[melkor]."
+  },
+  {
+    "id": "tirion",
+    "name": "Tirion",
+    "name_original": "Tirion upon Túna",
+    "aliases": [
+      "Tirion na Tuni",
+      "Beli Grad Eldamara"
+    ],
+    "type": "Grad",
+    "region": "Aman",
+    "rulers": [
+      "finve"
+    ],
+    "notable_inhabitants": [
+      "feanor",
+      "fingolfin",
+      "finarfin"
+    ],
+    "description": "Tirion je drevni prestoni grad Noldora u Amanu, podignut na zelenom brdu Tuni usred klanca Kalakirija (Prolaza Svetlosti). Zidovi i terase Tiriona blistali su od belog kamena, a na njegovom najvišem trgu stajala je Ingveova kula Mindon Eldalijeva sa srebrnom svetiljkom koja je obasjavala more. Na trgu je raslo i Beli Drvo Galation, koje je (Javana)[javana] načinila po uzoru na Telperion. Iz Tiriona je (Feanor)[feanor] poveo Noldore u pobunu i egzodus nakon ubistva kralja (Finvea)[finve]."
+  },
+  {
+    "id": "forminos",
+    "name": "Forminos",
+    "name_original": "Formenos",
+    "aliases": [
+      "Severna Tvrđava"
+    ],
+    "type": "Tvrđava",
+    "region": "Aman",
+    "rulers": [
+      "feanor"
+    ],
+    "notable_inhabitants": [
+      "finve"
+    ],
+    "description": "Forminos (Severna Tvrđava) bio je utvrđeni dvor i riznica koju je (Feanor)[feanor] sagradio na severu Valinora nakon što je proteran iz Tiriona na dvanaest godina zbog potezanja mača na brata (Fingolfina)[fingolfin]. Sa Feanorom se tamo povukao i njegov otac, kralj (Finve)[finve], kao i sedmorica njegovih sinova. U gvozdenim odajama Forminosa Feanor je čuvao tri (Silmarila)[silmarili] i nebrojene dragulje. Tvrđavu je napao (Melkor)[melkor] praćen (Ungolijantom)[ungolijant], ubio kralja Finvea na kapiji i opljačkao Silmarile, što je bio neposredni povod za pobunu Noldora."
+  },
+  {
+    "id": "kuivijenon",
+    "name": "Kuivijenon",
+    "name_original": "Cuiviénen",
+    "aliases": [
+      "Voda Buđenja"
+    ],
+    "type": "Regija",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [
+      "ingve",
+      "finve",
+      "tingol",
+      "olve"
+    ],
+    "description": "Kuivijenon (Voda Buđenja) bio je veliki zaliv unutrašnjeg mora Helkar na dalekom istoku Srednje zemlje. Tamo su se pod svetlošću zvezda koje je stvorila (Varda)[varda] probudili prvi Vilovnjaci, Prvorođena Deca Iluvatara. Na njihovim obalama prvi ih je pronašao Vala (Orome)[orome], koji ih je nazvao (Eldarima)[eldari] i pozvao na Veliko putovanje ka Zapadu. Oni koji su odbili da napuste Kuivijenon postali su poznati kao Avari (Nevoljni)."
+  },
+  {
+    "id": "dva_drveta",
+    "name": "Dva Drveta Valinora",
+    "name_original": "Two Trees of Valinor",
+    "aliases": [
+      "Telperion i Laurelin",
+      "Sveto Drveće",
+      "Ezellohar"
+    ],
+    "type": "Regija",
+    "region": "Aman",
+    "rulers": [
+      "javana"
+    ],
+    "notable_inhabitants": [
+      "niena"
+    ],
+    "description": "Dva Drveta Valinora — srebrni Telperion i zlatni Laurelin — bila su najuzvišenije delo Valijere (Javane)[javana], koja ih je pesmom izmamila iz zelenog brda Ezellohar uz suze (Nijene)[niena]. Njihova pulsirajuća svetlost obasjavala je čitav Valinor pre stvaranja Sunca i Meseca. (Feanor)[feanor] je uhvatio i zauvek sačuvao njihovu pomešanu svetlost u tri sveta dragulja (Silmarila)[silmarili]. Drveće su u savezu otrovali i uništili (Melkor)[melkor] i paukolika (Ungolijant)[ungolijant]. Od poslednjeg cveta Telperiona i ploda Laurelina Valari su načinili Mesec i Sunce."
+  },
+  {
+    "id": "belerijand",
+    "name": "Belerijand",
+    "name_original": "Beleriand",
+    "aliases": [
+      "Zemlja Balar",
+      "Potopljene Zapadne Zemlje"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [
+      "tingol",
+      "fingolfin"
+    ],
+    "notable_inhabitants": [
+      "beren",
+      "turin",
+      "tuor",
+      "lutijena",
+      "finrod",
+      "feanor"
+    ],
+    "description": "Belerijand je bila prostrana i plodna zemlja na severozapadu Srednje zemlje, poprište svih velikih ratova i predanja Prvog doba. Na severu se graničio sa planinama Ered Vetrin i visoravni Dordonion, a na istoku sa Plavim planinama. U Belerijandu su cvetala velika kraljevstva (Dorijat)[dorijat], (Gondolin)[gondolin] i (Nargotrond)[nargotrond], i tamo su živeli heroji Ljudi i Vilovnjaka. Na kraju Prvog doba, tokom kataklizmičnih sudara vojski u Ratu Besnih, veći deo Belerijanda je razoren i potopljen pod talase Velikog Mora."
+  },
+  {
+    "id": "dorijat",
+    "name": "Dorijat",
+    "name_original": "Doriath",
+    "aliases": [
+      "Zemlja Pojasa",
+      "Skriveno Kraljevstvo",
+      "Eglador"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Belerijand",
+    "rulers": [
+      "tingol",
+      "melijana",
+      "dior"
+    ],
+    "notable_inhabitants": [
+      "lutijena",
+      "daeron",
+      "beleg",
+      "mablung",
+      "celeborn",
+      "nimlota",
+      "turin"
+    ],
+    "description": "Dorijat (Zemlja Pojasa) bilo je tajno i zaštićeno šumsko kraljevstvo (Sindara)[sindari] u središtu Belerijanda, kojim su vladali kralj Elu (Tingol)[tingol] i Maja (Melijana)[melijana]. Kraljevstvo su činile prostrane bukove šume Neldoret i Region, zaštićene 'Melijaninim Pojasom' — neprobojnom magijskom mrežom kroz koju nijedno biće nije moglo proći protiv kraljeve volje. Prestonica je bila podzemna palata (Menegrot)[menegrot]. Uništen je u Drugom Rodoubijanju kada su Feanorovi sinovi napali kralja (Diora)[dior] radi Silmarila."
+  },
+  {
+    "id": "menegrot",
+    "name": "Menegrot",
+    "name_original": "Menegroth",
+    "aliases": [
+      "Hiljadu Pećina"
+    ],
+    "type": "Grad",
+    "region": "Belerijand",
+    "rulers": [
+      "tingol",
+      "melijana",
+      "dior"
+    ],
+    "notable_inhabitants": [
+      "lutijena",
+      "mablung",
+      "daeron"
+    ],
+    "description": "Menegrot (Hiljadu Pećina) bila je prestonica i kraljevski dvor (Dorijata)[dorijat], isklesan u stenovitim pećinama na reci Esgalduin. Izgradili su ga (Sindari)[sindari] uz pomoć kovača i zidara (Patuljaka)[patuljci] iz Belegosta i Nogroda. Dvorane su bile ukrašene isklesanim kamenim drvećem, zlatnim svetiljkama i kristalnim fontanama, a zidovi prekriveni tapiserijama koje su prikazivale istoriju sveta. U riznicama Menegrota patuljci su ubili kralja (Tingola)[tingol] zbog ogrlice Nauglamir sa Silmarilom."
+  },
+  {
+    "id": "gondolin",
+    "name": "Gondolin",
+    "name_original": "Gondolin (Ondolindë)",
+    "aliases": [
+      "Skriveni Grad",
+      "Beli Grad na Amon Gvaretu",
+      "Muzika Kamena"
+    ],
+    "type": "Grad",
+    "region": "Belerijand",
+    "rulers": [
+      "turgon"
+    ],
+    "notable_inhabitants": [
+      "idril",
+      "tuor",
+      "meglin",
+      "glorfindel",
+      "aredela",
+      "earendil"
+    ],
+    "description": "Gondolin je bio skriveni vilovnjački grad Noldora koga je podigao kralj (Turgon)[turgon] u tajnoj dolini Tumladen, opasanoj neprobojnim Okružujućim planinama. Grad je građen po uzoru na Tirion u Valinoru, sa sedam utvrđenih kapija i visokim belim kulama. Ulaz u grad čuvali su orlovi (Manvea)[manwe]. Tamo su se venčali (Tuor)[tuor] i (Idril)[idril], i rođen je (Earendil)[earendil]. Grad je pao izdajom (Meglina)[meglin], kada ga je napala Morgotova vojska predvođena Balrozima i zmajevima."
+  },
+  {
+    "id": "nargotrond",
+    "name": "Nargotrond",
+    "name_original": "Nargothrond",
+    "aliases": [
+      "Podzemna Tvrđava na Narogu"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Belerijand",
+    "rulers": [
+      "finrod",
+      "orodret"
+    ],
+    "notable_inhabitants": [
+      "finduilas",
+      "turin"
+    ],
+    "description": "Nargotrond je bilo moćno podzemno kraljevstvo Noldora koje je kralj (Finrod Felagund)[finrod] osnovao u pećinama iznad reke Narog, po ugledu na Menegrot. Grad su klesali patuljci, podarivši Finrodu nadimak Felagund (Klesar Pećina). Nakon Finrodove žrtve za (Berena)[beren], presto je preuzeo (Orodret)[orodret]. Dolaskom (Turina)[turin] sagrađen je veliki kameni most preko Naroga koji je otkrio tajnu lokaciju grada i omogućio zmaju (Glaurungu)[glaurung] i orcima da ga osvoje i razore."
+  },
+  {
+    "id": "angband",
+    "name": "Angband",
+    "name_original": "Angband",
+    "aliases": [
+      "Gvozdene Tamnice",
+      "Pakao Severa"
+    ],
+    "type": "Tvrđava",
+    "region": "Belerijand",
+    "rulers": [
+      "melkor"
+    ],
+    "notable_inhabitants": [
+      "mairon_sauron",
+      "gotmog",
+      "glaurung",
+      "karkarot",
+      "ankalagon",
+      "draugluin",
+      "turingvetil"
+    ],
+    "description": "Angband (Gvozdene Tamnice) bila je zloglasna podzemna tvrđava i arsenal oružja koju je (Melkor)[melkor] podigao na dalekom severu Belerijanda. Iz njenih kovačnica i jama izmileli su prvi (Orci)[orci], (Balrozi)[balrozi] i (Zmajevi)[zmajevi]. Iznad kapija uzdizali su se zastrašujući vulkanski vrhovi (Tangarodrima)[tangarodrim], a kapiju je čuvao vuk (Karkarot)[karkarot]. U njenoj najdubljoj dvorani Morgot je sedeo na gvozdenom prestolu noseći krunu sa tri (Silmarila)[silmarili]. Tvrđava je sravnjena sa zemljom u Ratu Besnih."
+  },
+  {
+    "id": "utumno",
+    "name": "Utumno",
+    "name_original": "Utumno",
+    "aliases": [
+      "Udun",
+      "Prva Tvrđava Tame"
+    ],
+    "type": "Tvrđava",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "melkor"
+    ],
+    "notable_inhabitants": [
+      "mairon_sauron",
+      "gotmog"
+    ],
+    "description": "Utumno je bila prva i najdublja podzemna tvrđava koju je (Melkor)[melkor] sagradio pod Gvozdenim planinama na krajnjem severu sveta tokom Doba Svetiljki. Iz Utumna je Melkor trovao zemlju, rušio Prve Svetiljke i mučio zarobljene Vilovnjake stvarajući prve (Orke)[orci]. Valari su ga razorili u Opsadi Utumna pre dolaska Noldora u Belerijand, okovavši Melkora lancem Angainorom."
+  },
+  {
+    "id": "tangarodrim",
+    "name": "Tangarodrim",
+    "name_original": "Thangorodrim",
+    "aliases": [
+      "Planine Tlačenja",
+      "Tri Vrha Angbanda"
+    ],
+    "type": "Planina",
+    "region": "Belerijand",
+    "rulers": [
+      "melkor"
+    ],
+    "notable_inhabitants": [
+      "hurin",
+      "maedros"
+    ],
+    "description": "Tangarodrim (Planine Tlačenja) bila su tri orijaška pepeljasta vulkanska vrha koje je (Melkor)[melkor] podigao iznad ulaza u (Angband)[angband] od šljake i kamena iz svojih podzemnih kovačnica. Iz njihovih grotla neprestano je kuljao gust crni dim koji je trovao nebo Belerijanda. Na jednoj od njegovih litica Morgot je za desnu ruku okovao (Maedrosa)[maedros], a na vrhu je vezao (Hurina)[hurin] da posmatra kletvu svoje dece. Vrhove je smrskao džinovski zmaj (Ankalagon)[ankalagon] kada ga je (Earendil)[earendil] oborio sa neba."
+  },
+  {
+    "id": "hitlum",
+    "name": "Hitlum",
+    "name_original": "Hithlum",
+    "aliases": [
+      "Zemlja Magle"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [
+      "fingolfin",
+      "fingon"
+    ],
+    "notable_inhabitants": [
+      "hador",
+      "galdor",
+      "hurin",
+      "huor",
+      "morvena",
+      "rijana",
+      "turin"
+    ],
+    "description": "Hitlum (Zemlja Magle) bila je hladna, planinama opasana visoravan na severozapadu Belerijanda, istočno od Ered Luina. Bila je sedište Uzvišenog Kralja (Fingolfina)[fingolfin] i njegovog sina (Fingona)[fingon]. Južni deo Hitluma, (Dor-lomin)[dor_lomin], dodeljen je na upravu (Hadoru)[hador] i njegovom narodu. Nakon Bitke Neizbrojanih Suza, Morgot je u Hitlumu naselio surove Istočnjake koji su porobili preostale Edajne."
+  },
+  {
+    "id": "dor_lomin",
+    "name": "Dor-lomin",
+    "name_original": "Dor-lómin",
+    "aliases": [
+      "Zemlja Odjeka"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [
+      "hador",
+      "galdor",
+      "hurin"
+    ],
+    "notable_inhabitants": [
+      "huor",
+      "morvena",
+      "turin",
+      "nijenora"
+    ],
+    "description": "Dor-lomin je bio jugozapadni deo (Hitluma)[hitlum], feud koji je kralj (Fingolfin)[fingolfin] poklonio (Hadoru Lorindolu)[hador] u znak zahvalnosti za vernost Edajna. Iz ove zemlje potekli su najveći ratnici Ljudi Prvog doba — (Hurin)[hurin], (Huor)[huor] i (Turin)[turin]. Simbol njihove vlasti bio je Zmajevi šlem Dor-lomina. Posle pada severa zemlja je opustošena pod vlašću Istočnjaka."
+  },
+  {
+    "id": "dordonion",
+    "name": "Dordonion",
+    "name_original": "Dorthonion",
+    "aliases": [
+      "Zemlja Borova",
+      "Taur-nu-Fuin",
+      "Šuma Noćne Senke"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [
+      "angrod",
+      "aegnor",
+      "barahir"
+    ],
+    "notable_inhabitants": [
+      "beor",
+      "beren",
+      "andreta"
+    ],
+    "description": "Dordonion (Zemlja Borova) bila je visoka, šumovita visoravan severno od Dorijata kojom su vladali noldorski prinčevi (Angrod)[angrod] i (Aegnor)[aegnor]. Tamo se u oblasti Ladros naselila (Kuća Beorova)[edajni] pod (Barahirom)[barahir]. U Bici Iznenadnog Plamena visoravan je spaljena vatrom iz Angbanda i preimenovana u Taur-nu-Fuin (Šuma Noćne Senke), gde su se Barahir i (Beren)[beren] godinama borili kao odmetnici."
+  },
+  {
+    "id": "brehil",
+    "name": "Brehil",
+    "name_original": "Brethil",
+    "aliases": [
+      "Šuma Brehil"
+    ],
+    "type": "Šuma",
+    "region": "Belerijand",
+    "rulers": [
+      "haleta"
+    ],
+    "notable_inhabitants": [
+      "haldad",
+      "turin",
+      "nijenora"
+    ],
+    "description": "Brehil je bila gusta šuma breza između reka Teiglin i Sirion na zapadnoj granici Dorijata. Kralj (Tingol)[tingol] ju je prepustio narodu Haladina pod vođstvom gospe (Halete)[haleta], pod uslovom da čuvaju prelaze na Teiglinu od orka. U Brehilu je (Turin)[turin] živeo pod imenom Turambar i ubio zmaja (Glaurunga)[glaurung] kod klanca Kabed-en-Aras, gde su on i (Nijenora)[nijenora] tragično okončali živote."
+  },
+  {
+    "id": "sirion",
+    "name": "Reka Sirion",
+    "name_original": "River Sirion",
+    "aliases": [
+      "Velika Reka Belerijanda"
+    ],
+    "type": "Reka",
+    "region": "Belerijand",
+    "rulers": [
+      "ulmo"
+    ],
+    "notable_inhabitants": [],
+    "description": "Sirion je bila najveća i najvažnija reka Belerijanda, pod posebnom zaštitom Gospodara voda (Ulma)[ulmo]. Izvirala je na Eithel Sirionu u Hitlumu, tekla na jug deleći Belerijand na istočni i zapadni deo, i ulivala se u more kod Ušća Siriona. Njene vode su nosile Ulmove poruke i štitile Vilovnjake od Morgotove tame."
+  },
+  {
+    "id": "usce_siriona",
+    "name": "Ušće Siriona",
+    "name_original": "Mouths of Sirion",
+    "aliases": [
+      "Luke Siriona"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [
+      "earendil",
+      "elvinga"
+    ],
+    "notable_inhabitants": [
+      "elrond",
+      "elros",
+      "tuor",
+      "idril"
+    ],
+    "description": "Ušće Siriona bilo je poslednje slobodno utočište i luka za izbeglice nakon pada (Gondolina)[gondolin] i (Dorijata)[dorijat]. Tamo su se pod vođstvom (Earendila)[earendil] i (Elvinge)[elvinga] spojili preživeli ostaci Noldora, Sindara i Edajna. Bilo je poprište tragičnog Trećeg Rodoubijanja, kada su sinovi (Feanora)[feanor] napali naselje kako bi se domogli Silmarila, nateravši Elvingu da skoči u more."
+  },
+  {
+    "id": "osirijand",
+    "name": "Osirijand",
+    "name_original": "Ossiriand",
+    "aliases": [
+      "Zemlja Sedam Reka",
+      "Lindon",
+      "Zeleni Vilovnjaci"
+    ],
+    "type": "Regija",
+    "region": "Belerijand",
+    "rulers": [],
+    "notable_inhabitants": [
+      "beren",
+      "lutijena"
+    ],
+    "description": "Osirijand (Zemlja Sedam Reka) bila je šumovita oblast u istočnom Belerijandu podno Plavih planina, dom Zelenih Vilovnjaka (Laiquendija). Kroz nju je proticalo šest pritoka reke Gelion. Na reci Adurant nalazilo se ostrvo Tol Galen (Zeleno Ostrvo), gde su (Beren)[beren] i (Lutijena)[lutijena] proživeli svoj drugi, smrtni život nakon povratka iz Mandosovih dvora."
+  },
+  {
+    "id": "tol_in_gaurhot",
+    "name": "Tol-in-Gaurhot",
+    "name_original": "Tol-in-Gaurhoth",
+    "aliases": [
+      "Ostrvo Vukodlaka",
+      "Tol Sirion"
+    ],
+    "type": "Tvrđava",
+    "region": "Belerijand",
+    "rulers": [
+      "mairon_sauron"
+    ],
+    "notable_inhabitants": [
+      "draugluin",
+      "turingvetil",
+      "beren",
+      "finrod"
+    ],
+    "description": "Tol-in-Gaurhot (Ostrvo Vukodlaka) bilo je utvrđeno ostrvo u klancu Siriona, koje je prvobitno podigao kralj (Finrod Felagund)[finrod] pod imenom Tol Sirion. Ostrvo je osvojio (Sauron)[mairon_sauron] i pretvorio ga u uporište vukodlaka pod komandom (Draugluina)[draugluin]. Tamo su u tamnicama bili zarobljeni (Beren)[beren] i Finrod, koji je poginuo braneći Berena od vukodlaka. Utvrđenje su srušili (Lutijena)[lutijena] i pas (Huan)[huan]."
+  },
+  {
+    "id": "amon_rud",
+    "name": "Amon Rud",
+    "name_original": "Amon Rûdh",
+    "aliases": [
+      "Golo Brdo"
+    ],
+    "type": "Planina",
+    "region": "Belerijand",
+    "rulers": [
+      "mim"
+    ],
+    "notable_inhabitants": [
+      "turin",
+      "beleg"
+    ],
+    "description": "Amon Rud (Golo Brdo) bilo je usamljeno kameno uzvišenje južno od šume Brehil, prekriveno crvenim cvetovima seregon. U njegovim podzemnim dvoranama Bar-en-Danved živeo je (Mim Sitni Patuljak)[mim] sa sinovima. Tamo se smestio (Turin)[turin] sa svojom odmetničkom družinom i vilenjačkim prijateljem (Belegom)[beleg], pre nego što ih je Mim izdao orcima."
+  },
+  {
+    "id": "himring",
+    "name": "Himring",
+    "name_original": "Himring",
+    "aliases": [
+      "Večno Hladno Brdo"
+    ],
+    "type": "Tvrđava",
+    "region": "Belerijand",
+    "rulers": [
+      "maedros"
+    ],
+    "notable_inhabitants": [
+      "maglor"
+    ],
+    "description": "Himring (Večno Hladno) bilo je visoko, ogoljeno brdo na severoistoku Belerijanda na kome je najstariji Feanorov sin (Maedros)[maedros] sagradio svoju glavnu tvrđavu. To je bilo ključno uporište u odbrani od Morgota koje je odolelo čak i Bici Iznenadnog Plamena. Nakon Potapanja Belerijanda, vrh Himringa ostao je da viri iznad talasa kao usamljeno ostrvo."
+  },
+  {
+    "id": "nan_elmot",
+    "name": "Nan Elmot",
+    "name_original": "Nan Elmoth",
+    "aliases": [
+      "Zvezdana Šuma"
+    ],
+    "type": "Šuma",
+    "region": "Belerijand",
+    "rulers": [
+      "eol"
+    ],
+    "notable_inhabitants": [
+      "tingol",
+      "melijana",
+      "aredela",
+      "meglin"
+    ],
+    "description": "Nan Elmot je bila mračna i gusta šuma istočno od reke Gelion, gde su drveća rasla toliko visoko da sunčeva svetlost nikada nije dopirala do tla. U njoj je Elu (Tingol)[tingol] začaran pesmom Maje (Melijane)[melijana] stajao nepomičan vekovima. Kasnije je u njoj živeo Mračni Vilovnjak (Eol)[eol], koji je tamo zadržao Turgonovu sestru (Aredelu)[aredela] i gde je rođen (Meglin)[meglin]."
+  },
+  {
+    "id": "nogrod",
+    "name": "Nogrod",
+    "name_original": "Nogrod (Tumunzahar)",
+    "aliases": [
+      "Šuplji Grad",
+      "Kovački Grad Patuljaka"
+    ],
+    "type": "Grad",
+    "region": "Belerijand",
+    "rulers": [],
+    "notable_inhabitants": [
+      "telhar"
+    ],
+    "description": "Nogrod (Šuplji Grad) bio je jedan od dva velika grada (Patuljaka)[patuljci] na istočnim padinama Plavih planina u Prvom dobu. Bio je dom najslavnijih kovača oružja, među kojima je bio (Telhar)[telhar]. Patuljci iz Nogroda iskovali su ogrlicu Nauglamir i ubili kralja (Tingola)[tingol] u Dorijatu, što je izazvalo rat i razaranje grada."
+  },
+  {
+    "id": "belegost",
+    "name": "Belegost",
+    "name_original": "Belegost (Gabilgathol)",
+    "aliases": [
+      "Velika Tvrđava",
+      "Grad Oklopa"
+    ],
+    "type": "Grad",
+    "region": "Belerijand",
+    "rulers": [
+      "azagal"
+    ],
+    "notable_inhabitants": [],
+    "description": "Belegost (Velika Tvrđava) bio je patuljački grad severno od Nogroda u Plavim planinama. Njegovi stanovnici bili su čuveni po izradi veriga i oklopa koji su mogli da izdrže vatru zmajeva. Kralj Belegosta (Azagal)[azagal] predvodio je svoje oklopnike u Bici Neizbrojanih Suza i ranio zmaja (Glaurunga)[glaurung]."
+  },
+  {
+    "id": "numenor",
+    "name": "Numenor",
+    "name_original": "Númenor (Elenna)",
+    "aliases": [
+      "Andor",
+      "Elenna",
+      "Zapadna Zemlja",
+      "Atalante"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Numenor",
+    "rulers": [
+      "elros"
+    ],
+    "notable_inhabitants": [
+      "elendil",
+      "isildur",
+      "anarion"
+    ],
+    "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj Ar-Farazon pokušao je da napadne Valinor, zbog čega je Iluvatar potopio Numenor pod more."
+  },
+  {
+    "id": "armelos",
+    "name": "Armenelos",
+    "name_original": "Armenelos",
+    "aliases": [
+      "Grad Kraljeva",
+      "Zlatni Armenelos"
+    ],
+    "type": "Grad",
+    "region": "Numenor",
+    "rulers": [
+      "elros"
+    ],
+    "notable_inhabitants": [
+      "elendil"
+    ],
+    "description": "Armenelos (Grad Kraljeva) bila je prestonica Numenora, smeštena u podnožju planine Meneltarma. U njemu su se nalazili kraljevski dvorac, visoka kula i Beli Drvo Nimlet. Krajem Drugog doba Sauron je ubedio kralja da poseče Nimlet i sagradi hram u kome su prinošene ljudske žrtve Morgotu pre samog potapanja ostrva."
+  },
+  {
+    "id": "meneltarma",
+    "name": "Meneltarma",
+    "name_original": "Meneltarma",
+    "aliases": [
+      "Nebeski Stub",
+      "Sveta Planina"
+    ],
+    "type": "Planina",
+    "region": "Numenor",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Meneltarma (Nebeski Stub) bila je visoka, sveta planina u samom središtu Numenora sa čijeg se zaravnjenog vrha po vedrom danu mogla nazreti svetlost Amana. Na vrhu nije bilo građevina niti je bilo dozvoljeno oružje; tamo je kralj Numenora tri puta godišnje u tišini prinosio molitve (Eruu Iluvataru)[eru_iluvatar]."
+  },
+  {
+    "id": "eregion",
+    "name": "Eregion",
+    "name_original": "Eregion (Hollin)",
+    "aliases": [
+      "Zemlja Božikovine"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "kelebrimbor"
+    ],
+    "notable_inhabitants": [
+      "celeborn",
+      "galadrijela"
+    ],
+    "description": "Eregion (Zemlja Božikovine) bilo je noldorsko kraljevstvo kovača u Drugom dobu, smešteno podno zapadnih kapija Morije. Pod vođstvom (Kelebrimbora)[kelebrimbor], vilovnjački kovači Gvaith-i-Mírdain sarađivali su sa patuljcima Kazad-duma. Tamo je došao (Sauron)[mairon_sauron] prerušen u Anatara i podučio ih kovanju Prstenova Moći. Kada je Sauron iskovao Jedinstveni Prsten, napao je i sravnio Eregion sa zemljom."
+  },
+  {
+    "id": "rivendel",
+    "name": "Rivendel",
+    "name_original": "Rivendell (Imladris)",
+    "aliases": [
+      "Imladris",
+      "Poslednja Domaća Kuća"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "elrond"
+    ],
+    "notable_inhabitants": [
+      "arvena",
+      "kelebrijana",
+      "glorfindel",
+      "aragorn",
+      "bilbo"
+    ],
+    "description": "Rivendel (Imladris) bilo je skriveno utočište i dvor koji je osnovao (Elrond)[elrond] u dubokom klancu reke Bruinen nakon uništenja Eregiona. Poznat kao 'Poslednja domaća kuća istočno od Mora', čuvao je mudrost, pesme i nasledstvo Drevnih Dana. U njemu je odrastao (Aragorn)[aragorn], lečio se (Frodo)[frodo] i održan čuveni Elrondov savet na kome je formirana Družina Prstena."
+  },
+  {
+    "id": "lotlorijen",
+    "name": "Lotlorijen",
+    "name_original": "Lothlórien",
+    "aliases": [
+      "Lorijen",
+      "Zlatna Šuma",
+      "Laurelindorenan"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "celeborn",
+      "galadrijela"
+    ],
+    "notable_inhabitants": [],
+    "description": "Lotlorijen (Zlatna Šuma) bilo je čarobno vilovnjačko kraljevstvo između reka Anduin i Srebrne žile, dom Šumskih Vilovnjaka Galadhrima pod vlašću (Galadrijele)[galadrijela] i (Keleborna)[celeborn]. Šuma je bila čuvena po divovskom drveću malorn sa zlatnim lišćem. Zahvaljujući moći prstena Nenije koji je Galadrijela nosila, vreme je u Lorijenu teklo drugačije i nijedno zlo nije moglo ući bez njene dozvole."
+  },
+  {
+    "id": "morija",
+    "name": "Morija (Kazad-dum)",
+    "name_original": "Khazad-dûm (Moria)",
+    "aliases": [
+      "Kazad-dum",
+      "Crni Ponor",
+      "Rudnici Morije"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "torin_hrastostit"
+    ],
+    "notable_inhabitants": [
+      "gimli"
+    ],
+    "description": "Kazad-dum (Morija) bila je najstarije, najveće i najslavnije kraljevstvo (Patuljaka)[patuljci] pod Maglenim planinama, koje je osnovao Durin Besmrtni. Čuvena po rudnicima neprocenjivog metala mitrila. U Trećem dobu, kopajući previše duboko u potrazi za rudom, Patuljci su probudili drevnog (Balroga)[balrozi] koji je ubio kralja Durina VI i proterao narod. Tamo se u Ratu za Prsten (Gandalf)[gandalf] borio sa Balrogom i srušio most Kazad-duma."
+  },
+  {
+    "id": "mordor",
+    "name": "Mordor",
+    "name_original": "Mordor",
+    "aliases": [
+      "Crna Zemlja",
+      "Zemlja Senke"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "mairon_sauron"
+    ],
+    "notable_inhabitants": [
+      "vestac_kralj",
+      "seloba"
+    ],
+    "description": "Mordor (Crna Zemlja) bilo je Sauronovo mračno carstvo na jugoistoku Srednje zemlje, opasano neprobojnim planinskim lancima Ered Litui i Ephel Duath. U njegovom središtu nalazila se vulkanska ravnica Gorgorot sa (Planinom Usuda)[planina_usuda] i kulom (Barad-dûr)[barad_dur]. Na severozapadu se nalazio uski prolaz Moranon (Crne Dveri). Uništenjem Jedinstvenog Prstena temelji Mordora su se urušili i carstvo je zauvek zbrisano."
+  },
+  {
+    "id": "barad_dur",
+    "name": "Barad-dûr",
+    "name_original": "Barad-dûr",
+    "aliases": [
+      "Mračna Kula",
+      "Lugburz"
+    ],
+    "type": "Tvrđava",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "mairon_sauron"
+    ],
+    "notable_inhabitants": [],
+    "description": "Barad-dûr (Mračna Kula) bila je orijaška i najmoćnija Sauronova tvrđava u Mordoru, podignuta pomoću snage Jedinstvenog Prstena. Njene kule od crnog gvožđa i čelika uzdizale su se visoko iznad ravnice Gorgorot, a sa njenog vrha bdilo je Sauronovo Plameno Oko. Srušila se u paramparčad onog trenutka kada je Prsten istopljen u Planini Usuda."
+  },
+  {
+    "id": "planina_usuda",
+    "name": "Planina Usuda",
+    "name_original": "Mount Doom (Orodruin)",
+    "aliases": [
+      "Orodruin",
+      "Amon Amart",
+      "Plamena Planina"
+    ],
+    "type": "Planina",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "mairon_sauron"
+    ],
+    "notable_inhabitants": [
+      "golum"
+    ],
+    "description": "Planina Usuda (Orodruin ili Amon Amart) bio je aktivni vulkan u srcu Mordora gde je (Sauron)[mairon_sauron] u Prvim Danima Drugog doba iskovao Jedinstveni Prsten u vatri Sammath Naur (Pukotina Usuda). Vatra ovog vulkana bila je jedino mesto na svetu gde je Prsten mogao biti uništen, što su na kraju Trećeg doba postigli (Frodo Bagins)[frodo] i (Sem Gemdži)[sem], uz presudnu ulogu (Goluma)[golum]."
+  },
+  {
+    "id": "minas_tirit",
+    "name": "Minas Tirit",
+    "name_original": "Minas Tirith",
+    "aliases": [
+      "Beli Grad",
+      "Kula Stražara",
+      "Minas Anor"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "anarion",
+      "denetor",
+      "aragorn"
+    ],
+    "notable_inhabitants": [
+      "boromir",
+      "faramir"
+    ],
+    "description": "Minas Tirit (Kula Stražara), prvobitno Minas Anor (Kula Sunca), bio je prestoni i utvrđeni grad Gondora podno planine Mindoluin. Grad je bio sazidan na sedam kamenih nivoa opasanih belim zidinama. Na najvišem nivou nalazili su se Dvor Kraljeva, Beli Toranj Ehtelionov i Beli Drvo Gondora. Bio je poprište opsade i epske Bitke na Pelenskim poljima pre krunisanja kralja (Aragorna)[aragorn] Elesara."
+  },
+  {
+    "id": "minas_itil",
+    "name": "Minas Itil (Minas Morgul)",
+    "name_original": "Minas Ithil (Minas Morgul)",
+    "aliases": [
+      "Kula Meseca",
+      "Kula Čaranja",
+      "Mrtvi Grad"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "isildur",
+      "vestac_kralj"
+    ],
+    "notable_inhabitants": [],
+    "description": "Minas Itil (Kula Meseca) bio je prelepi beli grad koga je osnovao princ (Isildur)[isildur] na obroncima Senovitih planina radi straže nad Mordorom. U Trećem dobu grad su osvojili Nazgûli predvođeni (Vešcem-kraljem)[vestac_kralj] i pretvorili ga u jezivo uporište Minas Morgul (Kulu Čaranja) iz koje je zračila sablasna bleda svetlost."
+  },
+  {
+    "id": "osgilijat",
+    "name": "Osgilijat",
+    "name_original": "Osgiliath",
+    "aliases": [
+      "Tvrđava Zvezda",
+      "Drevna Prestonica Gondora"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "isildur",
+      "anarion"
+    ],
+    "notable_inhabitants": [
+      "faramir",
+      "boromir"
+    ],
+    "description": "Osgilijat (Tvrđava Zvezda) bila je prvobitna velika prestonica Gondora koju su osnovali braća (Isildur)[isildur] i (Anarion)[anarion] na obalama reke Anduin. U Velikoj Kupoli zvezda čuvao se glavni Palantir kraljevstva. Tokom vekova grad je razoren u ratovima i napušten, služeći u Ratu za Prsten kao razrušena granična tvrđava koju je branio kapetan (Faramir)[faramir]."
+  },
+  {
+    "id": "rohan",
+    "name": "Rohan",
+    "name_original": "Rohan (Riddermark)",
+    "aliases": [
+      "Marka",
+      "Zemlja Konjanika",
+      "Kalenardon"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "teoden",
+      "eomer"
+    ],
+    "notable_inhabitants": [
+      "eovina"
+    ],
+    "description": "Rohan (Zemlja Konjanika) bilo je prostrano travnato kraljevstvo Rohirima smešteno severno od Belih planina, sa prestonicom u Meduseldu u Edorasu. Nastalo je kada je namesnik Gondora Kirion poklonio ravnicu Kalenardon Eorlu Mladom u znak večnog saveza. Njihovi ratnici bili su neprevaziđeni konjanici koji su odigrali presudnu ulogu u Bici na Pelenskim poljima."
+  },
+  {
+    "id": "helmov_ponor",
+    "name": "Helmov Ponor",
+    "name_original": "Helm's Deep",
+    "aliases": [
+      "Rogograd"
+    ],
+    "type": "Tvrđava",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "teoden"
+    ],
+    "notable_inhabitants": [
+      "eomer",
+      "aragorn",
+      "legolas",
+      "gimli"
+    ],
+    "description": "Helmov Ponor bila je drevna planinska klisura i neosvojiva kamena tvrđava Rogograd u Belim planinama Rohana. Iza bedema nalazile su se Svetlucave Pećine Aglaronda. U Ratu za Prsten kralj (Teoden)[teoden] i vojska Rohana uz pomoć (Aragorna)[aragorn] i (Gandalfa)[gandalf] tamo su izdržali strašnu noćnu opsadu Sarumanovih Uruk-haia pre nego što su ih porazili u zoru."
+  },
+  {
+    "id": "izengard",
+    "name": "Izengard",
+    "name_original": "Isengard (Angrenost)",
+    "aliases": [
+      "Angrenost",
+      "Gvozdena Tvrđava"
+    ],
+    "type": "Tvrđava",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "saruman"
+    ],
+    "notable_inhabitants": [],
+    "description": "Izengard (Angrenost) bila je drevna gondorska kružna tvrđava u dolini reke Isen podno Maglenih planina, sa neuništivom kulom Ortank od crnog kamena u središtu. Poverena je na upravu čarobnjaku (Sarumanu)[saruman], koji ju je pretvorio u industrijsku fabriku oružja i leglo orka. Tvrđavu su uništili i poplavili razjareni Enti predvođeni (Drvobradom)[drvobrad]."
+  },
+  {
+    "id": "fangorn",
+    "name": "Šuma Fangorn",
+    "name_original": "Fangorn Forest",
+    "aliases": [
+      "Šuma Enta"
+    ],
+    "type": "Šuma",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "drvobrad"
+    ],
+    "notable_inhabitants": [],
+    "description": "Fangorn je bila prastara, gusta šuma na istočnim padinama Maglenih planina, preostali deo nepreglednih prašuma koje su nekada pokrivale čitavu Srednju zemlju. Bila je dom (Enta)[enti], Pastira Drveća pod vođstvom najstarijeg Enta (Drvobrada)[drvobrad]. U njoj su se sklonili hobiti (Meri)[meri] i (Pipin)[pipin], pokrenuvši Buđenje Enta protiv Izengarda."
+  },
+  {
+    "id": "mrka_suma",
+    "name": "Mrka šuma",
+    "name_original": "Mirkwood",
+    "aliases": [
+      "Velika Zelena Šuma",
+      "Taur-nu-Fuin Trećeg Doba"
+    ],
+    "type": "Šuma",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "tranduil"
+    ],
+    "notable_inhabitants": [
+      "legolas"
+    ],
+    "description": "Mrka šuma (nekada Velika Zelena Šuma) bila je najveća šuma u dolini reke Anduin. Na njenom severu nalazilo se podzemno kraljevstvo Šumskih Vilovnjaka pod kraljem (Tranduilom)[tranduil]. Kada je (Sauron)[mairon_sauron] tajno sagradio utvrđenje Dol Guldur na jugu, senka zla i džinovski pauci potomci (Šelobe)[seloba] naselili su njene staze. Oslobođena je nakon Rata za Prsten i preimenovana u Šumu Zelenog Lišća."
+  },
+  {
+    "id": "erebor",
+    "name": "Erebor",
+    "name_original": "Erebor",
+    "aliases": [
+      "Samotna Planina",
+      "Kraljevstvo pod Planinom"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "torin_hrastostit",
+      "smaug"
+    ],
+    "notable_inhabitants": [
+      "gloin"
+    ],
+    "description": "Erebor (Samotna Planina) bilo je bogato patuljačko Kraljevstvo pod Planinom istočno od Mrke šume. U Trećem dobu planinu je napao i osvojio zmaj (Smaug)[smaug], pobivši mnoge Patuljke i zgrabivši njihovo zlato i dragulj Arkenkamen. Kraljevstvo je povratio (Torin Hrastostit)[torin_hrastostit] uz pomoć (Bilba Baginsa)[bilbo] i (Gandalfa)[gandalf], nakon čega je zmaj ubijen u Jezergradu."
+  },
+  {
+    "id": "ezgarot",
+    "name": "Ezgarot",
+    "name_original": "Esgaroth",
+    "aliases": [
+      "Jezergrad",
+      "Grad na Jezeru"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "bard"
+    ],
+    "notable_inhabitants": [],
+    "description": "Ezgarot (Jezergrad) bio je drveni trgovački grad Ljudi sagrađen na stubovima usred Dugog jezera, južno od Erebora. Kada je razjareni zmaj (Smaug)[smaug] izleteo iz planine i zapalio grad, strelac (Bard)[bard] ga je usmrtio Crnom Strelom. Stanovnici su uz pomoć Vilovnjaka i Patuljaka kasnije obnovili drevni kameni grad Dejl podno Samotne planine."
+  },
+  {
+    "id": "okrug",
+    "name": "Okrug",
+    "name_original": "The Shire",
+    "aliases": [
+      "Postojbina Hobita"
+    ],
+    "type": "Regija",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [
+      "bilbo",
+      "frodo",
+      "sem",
+      "golum"
+    ],
+    "description": "Okrug je bila mirna, pitoma i plodna zemlja u Erijadoru gde su živeli (Hobiti)[hobiti]. Osnovan je u Trećem dobu uz dozvolu kralja Arnora. Podeljen na Četvrti, bio je poznat po udobnim rupama u brdima, pivnicama, baštama i duvanu. Iz skromnog sela Bagrem krenuli su (Bilbo)[bilbo] na pohod na Erebor i (Frodo)[frodo] na pohod Uništenja Prstena."
+  },
+  {
+    "id": "sive_luke",
+    "name": "Sive Luke",
+    "name_original": "Grey Havens (Mithlond)",
+    "aliases": [
+      "Mitlond",
+      "Luke na Zalivu Lun"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "kirdan"
+    ],
+    "notable_inhabitants": [
+      "gandalf"
+    ],
+    "description": "Sive Luke (Mitlond) bile su drevna vilovnjačka luka na Zalivu Lun u Lindonu, koju je na početku Drugog doba osnovao (Kirdan Brodograditelj)[kirdan]. Iz ovih luka polazili su beli brodovi kojima su Noldori i Sindari napuštali Srednju zemlju i vraćali se u Neumiruće Zemlje Valinora. Krajem Trećeg doba iz Sivih Luka su zaplovili Nosioci Prstena — Frodo, Bilbo, Gandalf, Galadrijela i Elrond."
+  }
+]

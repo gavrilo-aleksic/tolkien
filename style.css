@@ -137,6 +137,12 @@ body {
   font-family: var(--font-sans);
 }
 
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .search-input::placeholder {
   color: var(--text-muted);
   font-size: 0.9rem;
@@ -277,6 +283,36 @@ body {
   text-align: center;
   color: var(--text-muted);
   font-size: 0.88rem;
+}
+
+.add-reminder-btn {
+  display: block;
+  width: calc(100% - 24px);
+  min-height: 44px;
+  margin: 0 12px 12px;
+  padding: 8px 12px;
+  background-color: var(--bg-secondary);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--cyan);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.add-reminder-btn:hover:not(:disabled) {
+  border-color: var(--cyan);
+  background-color: var(--bg-hover);
+}
+
+.add-reminder-btn:disabled {
+  color: var(--text-muted);
+  cursor: default;
+}
+
+.reminder-chip:hover {
+  border-color: var(--ruby);
+  color: var(--ruby);
 }
 
 /* ================= MAIN CONTENT ================= */
