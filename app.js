@@ -151,7 +151,6 @@
       });
       this.searchIndex = this.entities.map(entity => ({
         entity,
-        group: EntityRepository.getRaceGroup(entity),
         names: [entity.name, entity.name_original, ...(entity.aliases || [])]
           .filter(Boolean)
           .map(n => TextParser.normalize(n))
@@ -192,14 +191,6 @@
       return entity ? entity.name : TextParser.formatIdToTitle(id);
     }
 
-    getRaceGroups() {
-      const groups = [];
-      this.searchIndex.forEach(({ group }) => {
-        if (group && !groups.includes(group)) groups.push(group);
-      });
-      return groups;
-    }
-
     static scoreName(name, query) {
       if (name === query) return 0;
       if (name.startsWith(query)) return 1;
@@ -208,16 +199,12 @@
       return Infinity;
     }
 
-    search(query, raceFilter = 'all', limit = 8) {
+    search(query, limit = 8) {
       const normQ = TextParser.normalize(query);
       const scored = [];
 
-      this.searchIndex.forEach(({ entity, group, names }) => {
-        if (raceFilter !== 'all' && group !== raceFilter) return;
-        if (!normQ) {
-          scored.push({ entity, score: 0 });
-          return;
-        }
+      this.searchIndex.forEach(({ entity, names }) => {
+        if (!normQ) return;
         const best = names.reduce((min, name, i) => {
           const s = EntityRepository.scoreName(name, normQ) * 2 + (i === 0 ? 0 : 1);
           return Math.min(min, s);
@@ -352,11 +339,9 @@
       this.dom = {
         searchInput: document.getElementById('search-input'),
         clearSearchBtn: document.getElementById('clear-search-btn'),
-        filterPills: document.getElementById('filter-pills'),
         searchResults: document.getElementById('search-results'),
         emptyState: document.getElementById('empty-state'),
         loadError: document.getElementById('load-error'),
-        quickChips: document.getElementById('quick-chips'),
 
         // Istorija
         historySection: document.getElementById('history-section'),
@@ -371,6 +356,7 @@
         // Glavna kartica
         characterCard: document.getElementById('character-card'),
         closeCardBtn: document.getElementById('close-card-btn'),
+        homeBtn: document.getElementById('home-btn'),
         randomCharBtn: document.getElementById('random-char-btn'),
         charName: document.getElementById('char-name'),
         charOriginalName: document.getElementById('char-original-name'),
@@ -702,37 +688,6 @@
       });
     }
 
-    renderQuickChips(ids, repository) {
-      this.dom.quickChips.innerHTML = '';
-      ids.forEach(id => {
-        const char = repository.getById(id);
-        if (char) {
-          this.dom.quickChips.appendChild(this.createEntityButton('chip-btn', 'select', char.id, char.name));
-        }
-      });
-    }
-
-    renderFilterPills(groups) {
-      this.dom.filterPills.innerHTML = '';
-      ['all', ...groups].forEach(group => {
-        const pill = document.createElement('button');
-        pill.type = 'button';
-        pill.className = group === 'all' ? 'pill active' : 'pill';
-        pill.dataset.filter = group;
-        pill.setAttribute('aria-pressed', String(group === 'all'));
-        pill.textContent = group === 'all' ? 'Svi' : group;
-        this.dom.filterPills.appendChild(pill);
-      });
-    }
-
-    setActiveFilterPill(pill) {
-      this.dom.filterPills.querySelectorAll('.pill').forEach(p => {
-        const isActive = p === pill;
-        p.classList.toggle('active', isActive);
-        p.setAttribute('aria-pressed', String(isActive));
-      });
-    }
-
     renderSearchResults(results, query = '') {
       this.dom.searchResults.innerHTML = '';
       this.activeResultIndex = -1;
@@ -891,7 +846,6 @@
         { repo: this.repo, treeRepo: this.treeRepo, EntityRepository, FamilyTreeRepository, TextParser },
         this.view.dom.quizBody
       );
-      this.currentFilter = 'all';
     }
 
     async start() {
@@ -915,9 +869,6 @@
     }
 
     renderInitialViews() {
-      const featured = ['manwe', 'ulmo', 'tingol', 'melijana', 'mairon_sauron', 'finve', 'tulkas'];
-      this.view.renderQuickChips(featured, this.repo);
-      this.view.renderFilterPills(this.repo.getRaceGroups());
       this.updateHistoryView();
       this.updateRemindersView();
     }
@@ -984,6 +935,10 @@
       this.router.navigate({ quiz: true }, true);
     }
 
+    goHome() {
+      window.location.assign(window.location.pathname);
+    }
+
     selectRandomCharacter() {
       const random = this.repo.getRandom(this.router.getRoute().charId);
       if (random) this.selectMainCharacter(random.id);
@@ -1005,11 +960,11 @@
     updateSearchResults() {
       const q = this.view.dom.searchInput.value.trim();
       this.view.dom.clearSearchBtn.hidden = q.length === 0;
-      if (!q && this.currentFilter === 'all') {
+      if (!q) {
         this.view.hideSearchResults();
         return;
       }
-      this.view.renderSearchResults(this.repo.search(q, this.currentFilter), q);
+      this.view.renderSearchResults(this.repo.search(q), q);
     }
 
     handleEntityAction(action, entityId) {
@@ -1104,6 +1059,7 @@
 
       this.bindTreePanning();
 
+      this.view.dom.homeBtn.addEventListener('click', () => this.goHome());
       this.view.dom.randomCharBtn.addEventListener('click', () => this.selectRandomCharacter());
 
       // Brisanje istorije
@@ -1163,15 +1119,6 @@
       this.view.dom.clearSearchBtn.addEventListener('click', () => {
         this.view.resetSearch();
         this.view.dom.searchInput.focus();
-      });
-
-      // Filter pills
-      this.view.dom.filterPills.addEventListener('click', e => {
-        const pill = e.target.closest('.pill');
-        if (!pill) return;
-        this.view.setActiveFilterPill(pill);
-        this.currentFilter = pill.dataset.filter;
-        this.updateSearchResults();
       });
     }
   }

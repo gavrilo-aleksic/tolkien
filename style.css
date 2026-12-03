@@ -170,19 +170,6 @@ body {
   background-color: var(--bg-hover);
 }
 
-/* Filter pills */
-.filter-pills {
-  display: flex;
-  gap: 6px;
-  margin-top: 8px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.filter-pills::-webkit-scrollbar {
-  display: none;
-}
-
 .pill {
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-color);
@@ -404,52 +391,6 @@ body {
   padding: 10px 12px;
   font-size: 0.88rem;
   margin-bottom: 16px;
-}
-
-.empty-icon {
-  font-size: 2.5rem;
-  margin-bottom: 8px;
-}
-
-.empty-state h2 {
-  font-family: var(--font-serif);
-  color: var(--gold);
-  font-size: 1.2rem;
-  margin-bottom: 6px;
-}
-
-.empty-state p {
-  color: var(--text-secondary);
-  font-size: 0.88rem;
-  margin-bottom: 16px;
-  max-width: 420px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.quick-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  justify-content: center;
-}
-
-.chip-btn {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  padding: 6px 12px;
-  border-radius: var(--radius-sm);
-  font-size: 0.84rem;
-  cursor: pointer;
-  transition: all var(--transition-fast);
-  min-height: 38px;
-}
-
-.chip-btn:hover {
-  border-color: var(--gold);
-  background-color: var(--bg-hover);
-  transform: translateY(-1px);
 }
 
 /* ================= CHARACTER CARD (KOMPAKTNO BEZ SKROLA) ================= */

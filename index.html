@@ -14,6 +14,7 @@
           <h1 class="app-title">Silmarilion</h1>
           <p class="app-subtitle">Interaktivni indeks i rodoslov likova</p>
           <div class="header-actions">
+            <button id="home-btn" class="nav-btn random-btn" type="button">🏠 Početna</button>
             <button id="random-char-btn" class="nav-btn random-btn" type="button">🎲 Nasumično</button>
             <button id="trees-btn" class="nav-btn random-btn" type="button" data-action="tree" data-entity-id="all">🌳 Porodična Stabla</button>
             <button id="quiz-btn" class="nav-btn random-btn" type="button" data-action="quiz" data-entity-id="menu">🎯 Kviz</button>
@@ -43,9 +44,6 @@
           >
           <button id="clear-search-btn" class="clear-btn" aria-label="Očisti pretragu" hidden>&times;</button>
         </div>
-
-        <!-- Filter po rasi / vrsti -->
-        <div class="filter-pills" id="filter-pills"></div>
 
         <!-- Padajući meni za brze rezultate pretrage -->
         <div id="search-results" class="search-results-dropdown" role="listbox" aria-label="Rezultati pretrage" hidden></div>
@@ -77,13 +75,6 @@
               </span>
             </div>
             <div class="history-chips" id="reminder-chips"></div>
-          </div>
-
-          <div class="empty-prompt">
-            <div class="empty-icon">📖</div>
-            <h2>Pretražite likove Arde</h2>
-            <p>Izaberite nekog od predloženih karaktera ili upotrebite pretragu iznad:</p>
-            <div class="quick-chips" id="quick-chips"></div>
           </div>
         </div>
 
