@@ -1665,14 +1665,14 @@
       "Inkanus",
       "Tarkun"
     ],
-    "race": "Maja (Istari)",
+    "race": "Istar",
     "house": "Narod Manvea i Nijene",
     "gender": "muški",
     "father": null,
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Prvobitno Maja po imenu Olorin, bio je najmudriji među Majarima koji je učio o saosećanju i strpljenju od (Nijene)[niena] u Valinoru. U Trećem dobu poslat je u Srednju zemlju kao jedan od petorice Istara (Čarobnjaka) kako bi podstakao otpor protiv (Saurona)[mairon_sauron]. (Kirdan)[kirdan] mu je na dolasku poverio Narju, Vilovnjački Prsten Vatre. Za razliku od (Sarumana)[saruman], ostao je nepokolebljivo veran svom zadatku, neumorno lutajući i bodreći Vilovnjake, Ljude i Hobite. Poginuo je u dvoboju sa Balrogom u rudnicima Morije, ali ga je sam (Eru Iluvatar)[eru_iluvatar] vratio kao Gandalfa Belog sa uvećanom moći. Bio je glavni arhitekta pobede u Ratu za Prsten."
+    "description": "Prvobitno Maja po imenu Olorin, bio je najmudriji među Majarima koji je učio o saosećanju i strpljenju od (Nijene)[niena] u Valinoru. U Trećem dobu poslat je u Srednju zemlju kao jedan od petorice (Istara)[istari] (Čarobnjaka) kako bi podstakao otpor protiv (Saurona)[mairon_sauron]. (Kirdan)[kirdan] mu je na dolasku poverio Narju, Vilovnjački Prsten Vatre. Za razliku od (Sarumana)[saruman], ostao je nepokolebljivo veran svom zadatku, neumorno lutajući i bodreći Vilovnjake, Ljude i Hobite. Poginuo je u dvoboju sa Balrogom u rudnicima Morije, ali ga je sam (Eru Iluvatar)[eru_iluvatar] vratio kao Gandalfa Belog sa uvećanom moći. Bio je glavni arhitekta pobede u Ratu za Prsten."
   },
   {
     "id": "saruman",
@@ -1685,14 +1685,14 @@
       "Mnogobojni",
       "Šarki"
     ],
-    "race": "Pali Maja (Istari)",
+    "race": "Istar (Pali)",
     "house": "Nekada Auleov narod",
     "gender": "muški",
     "father": null,
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Prvobitno Maja Kurumo iz naroda (Aulea)[aule], Saruman je bio poglavar Reda Istara i vođa Belog Veća. Vrhunski stručnjak za zanate i istoriju Prstenova Moći, nastanio se u kuli Ortank u Izengardu. Međutim, ponos i potajna želja za sopstvenom vlašću naveli su ga da koristi Palantir, preko koga ga je zaveo i potčinio (Sauron)[mairon_sauron]. Izdao je Veće, stvorio vojsku Uruk-haia i napao Rohan, ali su njegovu tvrđavu uništili Enti predvođeni (Drvobradom)[drvobrad]. Nakon gubitka moći i proterivanja iz Izengarda, pobegao je u Okrug gde je sejao teror pod imenom Šarki, dok ga nije ubio sopstveni sluga (Grima Crvjezik)[grima_crvjezik]."
+    "description": "Prvobitno Maja Kurumo iz naroda (Aulea)[aule], Saruman je bio poglavar Reda (Istara)[istari] i vođa Belog Veća. Vrhunski stručnjak za zanate i istoriju Prstenova Moći, nastanio se u kuli Ortank u Izengardu. Međutim, ponos i potajna želja za sopstvenom vlašću naveli su ga da koristi Palantir, preko koga ga je zaveo i potčinio (Sauron)[mairon_sauron]. Izdao je Veće, stvorio vojsku Uruk-haia i napao Rohan, ali su njegovu tvrđavu uništili Enti predvođeni (Drvobradom)[drvobrad]. Nakon gubitka moći i proterivanja iz Izengarda, pobegao je u Okrug gde je sejao teror pod imenom Šarki, dok ga nije ubio sopstveni sluga (Grima Crvjezik)[grima_crvjezik]."
   },
   {
     "id": "radagast",
@@ -1703,7 +1703,7 @@
       "Radagast Smeđi",
       "Prijatelj Zveri"
     ],
-    "race": "Maja (Istari)",
+    "race": "Istar",
     "house": "Javanin narod",
     "gender": "muški",
     "father": null,
@@ -2337,7 +2337,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Peregrin „Pipin” Tuk bio je najmlađi član Družine Prstena, poznat po vedrom duhu, nesalomivoj odanosti i neustrašivosti. Nakon što je sa (Merijem)[meri] preživeo orkovsko zarobljeništvo i podstakao Ente na osvajanje Izengarda, iz radoznalosti je pogledao u Palantir iz Ortanka i privukao pažnju Mračnog Gospodara. (Gandalf)[gandalf] ga je na Senkoskoku odveo u Minas Tirit, gde je Pipin stupio u službu Namesnika (Denetora)[denetor] kao stražar Citadele. U presudnom času, uz požrtvovanu pomoć vojnika (Beregonda)[beregond], spasao je ranjenog (Faramira)[faramir] sa očeve lomače. U Bici pred Crnim dverima Mordora junački se borio i ubio divovskog trola pre nego što su orlovi stigli. Nakon povratka kući učestvovao je u oslobađanju Okruga i kasnije nasledio zvanje Tana Okruga."
+    "description": "Peregrin „Pipin” Tuk bio je najmlađi član Družine Prstena, poznat po vedrom duhu, nesalomivoj odanosti i neustrašivosti. Nakon što je sa (Merijem)[meri] preživeo orkovsko zarobljeništvo i podstakao Ente na osvajanje Izengarda, iz radoznalosti je pogledao u Palantir iz (Ortanka)[ortank] i privukao pažnju Mračnog Gospodara. (Gandalf)[gandalf] ga je na Senkoskoku odveo u Minas Tirit, gde je Pipin stupio u službu Namesnika (Denetora)[denetor] kao stražar Citadele. U presudnom času, uz požrtvovanu pomoć vojnika (Beregonda)[beregond], spasao je ranjenog (Faramira)[faramir] sa očeve lomače. U Bici pred Crnim dverima Mordora junački se borio i ubio divovskog trola pre nego što su orlovi stigli. Nakon povratka kući učestvovao je u oslobađanju Okruga i kasnije nasledio zvanje Tana Okruga."
   },
   {
     "id": "grima_crvjezik",
@@ -2356,7 +2356,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Grima Crvjezik (u prevodima i Crvotočina) bio je sin Galmoda i glavni savetnik kralja (Teodena)[teoden] od Rohana. Potajno je služio palom čarobnjaku (Sarumanu)[saruman], koristeći spletke i otrovne reči kako bi pomutio um ostarelog kralja i oslabio odbranu kraljevstva. Njegove manipulacije i tajnu požudu prema kneginji (Eovini)[eovina] razotkrio je i slomio (Gandalf)[gandalf] Beli po svom dolasku u Meduseld. Nakon što je prognan iz Edorasa, pobegao je u Izengard svome gospodaru Sarumanu, gde su ostali opkoljeni u kuli Ortank nakon juriša (Enta)[enti]. Kasnije je pratio Sarumana u opustošeni Okrug gde su uspostavili tiraniju pod imenom Šarki. Podstaknut godinama ponižavanja i zlostavljanja, u iznenadnom napadu besa prerezao je Sarumanov vrat na pragu Bagrema, nakon čega su ga ubile hobitske strele."
+    "description": "Grima Crvjezik (u prevodima i Crvotočina) bio je sin Galmoda i glavni savetnik kralja (Teodena)[teoden] od Rohana. Potajno je služio palom čarobnjaku (Sarumanu)[saruman], koristeći spletke i otrovne reči kako bi pomutio um ostarelog kralja i oslabio odbranu kraljevstva. Njegove manipulacije i tajnu požudu prema kneginji (Eovini)[eovina] razotkrio je i slomio (Gandalf)[gandalf] Beli po svom dolasku u Meduseld. Nakon što je prognan iz Edorasa, pobegao je u Izengard svome gospodaru Sarumanu, gde su ostali opkoljeni u kuli (Ortank)[ortank] nakon juriša (Enta)[enti]. Kasnije je pratio Sarumana u opustošeni Okrug gde su uspostavili tiraniju pod imenom Šarki. Podstaknut godinama ponižavanja i zlostavljanja, u iznenadnom napadu besa prerezao je Sarumanov vrat na pragu Bagrema, nakon čega su ga ubile hobitske strele."
   },
   {
     "id": "teodred",
@@ -2496,7 +2496,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Ugluk je bio krupni i prekaljeni kapetan Uruk-haia iz Izengarda u službi palog čarobnjaka (Sarumana)[saruman]. Predvodio je mešoviti odred orka koji je napao Družinu Prstena na Amon Henu, gde su usmrtili (Boromira)[boromir] i zarobili hobite (Merija)[meri] i (Pipina)[pipin]. Za razliku od mordorskih orka koje je predvodio (Grišnak)[grisnak], Ugluk je sa gvozdenom disciplinom sprovodio Sarumanovo naređenje da se zarobljenici dovedu živi i nepovređeni u Ortank. Sa neverovatnom izdržljivošću forsirao je marš preko ravnica Rohana pod punim oklopom bez obzira na dnevnu svetlost. Na samom obodu šume Fangorn njegov odred su opkolili Rohanci, a Ugluk je pao u dvoboju licem u lice protiv mladog maršala (Eomera)[eomer], koji mu je odsekao glavu."
+    "description": "Ugluk je bio krupni i prekaljeni kapetan Uruk-haia iz Izengarda u službi palog čarobnjaka (Sarumana)[saruman]. Predvodio je mešoviti odred orka koji je napao Družinu Prstena na Amon Henu, gde su usmrtili (Boromira)[boromir] i zarobili hobite (Merija)[meri] i (Pipina)[pipin]. Za razliku od mordorskih orka koje je predvodio (Grišnak)[grisnak], Ugluk je sa gvozdenom disciplinom sprovodio Sarumanovo naređenje da se zarobljenici dovedu živi i nepovređeni u (Ortank)[ortank]. Sa neverovatnom izdržljivošću forsirao je marš preko ravnica Rohana pod punim oklopom bez obzira na dnevnu svetlost. Na samom obodu šume Fangorn njegov odred su opkolili Rohanci, a Ugluk je pao u dvoboju licem u lice protiv mladog maršala (Eomera)[eomer], koji mu je odsekao glavu."
   },
   {
     "id": "grisnak",

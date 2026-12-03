@@ -29,7 +29,7 @@
       "Niži božanski duhovi",
       "Narod Valara"
     ],
-    "description": "Majari su božanski duhovi istog porekla kao i (Valari)[valari], ali manjeg ranga i moći. U Valinoru služe kao pomoćnici, učenici i glasnici Velikih Sila. Među najistaknutijim Majarima su (Eonve)[eonve] (Manveov štitonoša), (Ose)[ose] i (Uinen)[uinen] (gospodari mora), te (Melijana)[melijana] koja je sišla u Belerijand i venčala se sa kraljem (Tingolom)[tingol]. Pojedine Majare je (Melkor)[melkor] zaveo u tamu, uključujući (Saurona)[mairon_sauron] i Balroge predvođene (Gotmogom)[gotmog]. U Trećem dobu petorica Majara poslata su u Srednju zemlju u telima staraca kao čarobnjaci Istari, među kojima su (Gandalf)[gandalf], (Saruman)[saruman] i (Radagast)[radagast]."
+    "description": "Majari su božanski duhovi istog porekla kao i (Valari)[valari], ali manjeg ranga i moći. U Valinoru služe kao pomoćnici, učenici i glasnici Velikih Sila. Među najistaknutijim Majarima su (Eonve)[eonve] (Manveov štitonoša), (Ose)[ose] i (Uinen)[uinen] (gospodari mora), te (Melijana)[melijana] koja je sišla u Belerijand i venčala se sa kraljem (Tingolom)[tingol]. Pojedine Majare je (Melkor)[melkor] zaveo u tamu, uključujući (Saurona)[mairon_sauron] i Balroge predvođene (Gotmogom)[gotmog]. U Trećem dobu petorica Majara poslata su u Srednju zemlju u telima staraca kao čarobnjaci (Istari)[istari], među kojima su (Gandalf)[gandalf], (Saruman)[saruman] i (Radagast)[radagast]."
   },
   {
     "id": "eldari",
@@ -175,5 +175,18 @@
       "Vatreni zmajevi"
     ],
     "description": "Zmajevi (Uruloki) bili su najstrašnije nemani koje je (Melkor)[melkor] uzgojio u tmini Angbanda tokom opsada Belerijanda. Prvi među njima bio je bezkrili (Glaurung)[glaurung], Otac Zmajeva, koji je sejao oganj i hipnotisao žrtve. U Ratu Besnih Morgot je oslobodio eskadrilu krilatih zmajeva predvođenu divovskim (Ankalagonom)[ankalagon] Crnim. Ovi inteligentni, pohlepni i oholi stvorovi voleli su da otimaju zlato i dragulje, a njihov poslednji veliki predstavnik u Trećem dobu bio je (Smaug)[smaug] koji je opustošio Erebor."
+  },
+  {
+    "id": "istari",
+    "name": "Istari (Čarobnjaci)",
+    "name_original": "Istari (Wizards)",
+    "aliases": [
+      "Istari",
+      "Čarobnjaci",
+      "Red Čarobnjaka",
+      "Heren Istarion",
+      "Wizards"
+    ],
+    "description": "Istari (na kvenijskom 'Mudraci' ili 'Oni koji znaju') bili su sveti red (Majara)[majari] koje su (Valari)[valari] u Trećem dobu poslali u Srednju zemlju u obličju ostarelih Ljudi. Njihov zadatak bio je da savetuju, ujedinjuju i bodre Vilovnjake i Ljude u borbi protiv (Saurona)[mairon_sauron], bez upotrebe tiranije ili otvorenog ispoljavanja božanske moći. Red je zvanično brojao petoricu poslanika koje su odabrale Glavne Sile Valinora. Poglavar reda bio je vešti Kurumo — (Saruman Beli)[saruman], koji je kasnije pao u izdaju zaveden žudnjom za Prstenom. Najmudriji i najistrajniji među njima bio je Olorin — (Gandalf Sivi)[gandalf], koga su krasili milosrđe i nada, te je posle stradanja vraćen kao Gandalf Beli. Zaštitnik šuma i ptica bio je Aivendil — (Radagast Smeđi)[radagast], poslat na zahtev Valijere (Javane)[javana]. Dvojica preostalih bili su Plavi Čarobnjaci (Ithryn Luin) — Alatar i Palando, koji su otputovali na daleki istok Srednje zemlje kako bi ometali Sauronove saveze. Od čitavog reda, jedino je Gandalf u potpunosti ispunio zavet i vratio se preko Mora na Zapad."
   }
 ]
