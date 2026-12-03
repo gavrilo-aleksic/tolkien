@@ -314,14 +314,16 @@
       return {
         charId: params.get('char') || null,
         treeId: params.get('tree') || null,
-        inspectId: params.get('inspect') || null
+        inspectId: params.get('inspect') || null,
+        quiz: params.get('quiz') === '1'
       };
     }
 
-    navigate({ charId = null, treeId = null, inspectId = null } = {}, pushHistory = true) {
+    navigate({ charId = null, treeId = null, inspectId = null, quiz = false } = {}, pushHistory = true) {
       const params = new URLSearchParams();
       if (charId) params.set('char', charId);
       if (treeId) params.set('tree', treeId);
+      if (quiz) params.set('quiz', '1');
       if (inspectId) params.set('inspect', inspectId);
 
       const search = params.toString() ? '?' + params.toString() : '';
@@ -329,13 +331,13 @@
 
       if (pushHistory) {
         if (window.location.search !== search) {
-          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId }, '', url);
+          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId, quiz }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId }, '', url);
+        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId, quiz }, '', url);
       }
 
-      this.onRouteChange({ charId, treeId, inspectId });
+      this.onRouteChange({ charId, treeId, inspectId, quiz });
     }
   }
 
@@ -400,6 +402,10 @@
         treeFooter: document.getElementById('tree-footer'),
         closeTreeBtn: document.getElementById('close-tree-btn'),
 
+        quizView: document.getElementById('quiz-view'),
+        quizBody: document.getElementById('quiz-body'),
+        closeQuizBtn: document.getElementById('close-quiz-btn'),
+
         charDescription: document.getElementById('char-description'),
         prevCharBtn: document.getElementById('prev-char-btn'),
         nextCharBtn: document.getElementById('next-char-btn'),
@@ -437,6 +443,16 @@
 
     hideTreeView() {
       this.dom.treeView.hidden = true;
+    }
+
+    showQuizView() {
+      this.dom.emptyState.hidden = true;
+      this.dom.characterCard.hidden = true;
+      this.dom.quizView.hidden = false;
+    }
+
+    hideQuizView() {
+      this.dom.quizView.hidden = true;
     }
 
     renderTreeView(tree, trees, repository) {
@@ -871,6 +887,10 @@
       this.treeRepo = new FamilyTreeRepository();
       this.view = new View();
       this.router = new Router(this.onRouteChanged.bind(this));
+      this.quiz = new window.TolkienQuiz.QuizController(
+        { repo: this.repo, treeRepo: this.treeRepo, EntityRepository, FamilyTreeRepository, TextParser },
+        this.view.dom.quizBody
+      );
       this.currentFilter = 'all';
     }
 
@@ -911,7 +931,7 @@
       this.view.renderHistory(validIds, this.repo);
     }
 
-    onRouteChanged({ charId, treeId, inspectId }) {
+    onRouteChanged({ charId, treeId, inspectId, quiz }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
       this.view.renderMainCard(mainChar, this.repo);
       this.view.renderDocumentTitle(mainChar);
@@ -921,12 +941,20 @@
         this.view.renderCharacterTrees(this.treeRepo.getTreesForCharacter(mainChar.id));
         this.storage.add(mainChar.id);
         this.updateHistoryView();
+        this.view.hideQuizView();
       } else if (treeId) {
+        this.view.hideQuizView();
         const tree = this.treeRepo.getById(treeId);
         this.view.renderTreeView(tree, this.treeRepo.trees, this.repo);
         this.view.renderDocumentTitle({ name: tree ? tree.name : 'Porodična Stabla' });
+      } else if (quiz) {
+        this.view.hideTreeView();
+        this.view.showQuizView();
+        this.quiz.show();
+        this.view.renderDocumentTitle({ name: 'Kviz' });
       } else {
         this.view.hideTreeView();
+        this.view.hideQuizView();
       }
 
       if (inspectId) {
@@ -950,6 +978,10 @@
 
     openTree(treeId) {
       this.router.navigate({ treeId }, true);
+    }
+
+    openQuiz() {
+      this.router.navigate({ quiz: true }, true);
     }
 
     selectRandomCharacter() {
@@ -986,6 +1018,7 @@
       else if (action === 'select') this.selectMainCharacter(entityId);
       else if (action === 'search-select') this.selectFromSearch(entityId);
       else if (action === 'tree') this.openTree(entityId);
+      else if (action === 'quiz') this.openQuiz();
     }
 
     bindTreePanning() {
@@ -1062,6 +1095,10 @@
       });
 
       this.view.dom.closeTreeBtn.addEventListener('click', () => {
+        this.router.navigate({}, true);
+      });
+
+      this.view.dom.closeQuizBtn.addEventListener('click', () => {
         this.router.navigate({}, true);
       });
 
