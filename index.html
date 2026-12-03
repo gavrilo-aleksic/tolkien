@@ -13,7 +13,10 @@
         <div class="header-content">
           <h1 class="app-title">Silmarilion</h1>
           <p class="app-subtitle">Interaktivni indeks i rodoslov likova</p>
-          <button id="random-char-btn" class="nav-btn random-btn" type="button">🎲 Nasumično</button>
+          <div class="header-actions">
+            <button id="random-char-btn" class="nav-btn random-btn" type="button">🎲 Nasumično</button>
+            <button id="trees-btn" class="nav-btn random-btn" type="button" data-action="tree" data-entity-id="all">🌳 Porodična Stabla</button>
+          </div>
         </div>
       </header>
 
@@ -113,6 +116,10 @@
               <span class="fam-label">Deca:</span>
               <div id="char-children" class="fam-children-list">-</div>
             </div>
+            <div class="family-item family-item-children" id="fam-trees-wrap" hidden>
+              <span class="fam-label">Stablo:</span>
+              <div id="char-trees" class="fam-children-list"></div>
+            </div>
           </div>
 
           <!-- Opis sa interaktivnim linkovima ka entitetima -->
@@ -127,6 +134,24 @@
             <button id="next-char-btn" class="nav-btn" type="button" data-action="select">Sledeći &rarr;</button>
           </footer>
         </article>
+
+        <section id="tree-view" class="tree-view" aria-labelledby="tree-title" hidden>
+          <div class="card-header">
+            <div class="title-group">
+              <span class="panel-eyebrow">Porodična stabla</span>
+              <h2 id="tree-title" class="char-name"></h2>
+              <span id="tree-original-name" class="char-original-name"></span>
+            </div>
+            <button id="close-tree-btn" class="close-btn" title="Povratak na početak" aria-label="Zatvori porodična stabla">&times;</button>
+          </div>
+          <p id="tree-description" class="tree-description"></p>
+          <div id="tree-list" class="tree-list"></div>
+          <div id="tree-body" class="tree-body"></div>
+          <footer class="card-footer" id="tree-footer">
+            <button class="nav-btn" type="button" data-action="tree" data-entity-id="all">&larr; Sva stabla</button>
+            <span class="desc-hint">💡 Klik na ime otvara desni panel</span>
+          </footer>
+        </section>
       </main>
     </div>
 

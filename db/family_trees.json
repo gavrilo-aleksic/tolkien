@@ -1,0 +1,441 @@
+[
+  {
+    "id": "kuca_finveova",
+    "name": "Kuća Finveova (Kraljevska loza Noldora)",
+    "name_original": "House of Finwë",
+    "description": "Rodoslov Uzvišenih kraljeva Noldora od (Finvea)[finve] u Valinoru, preko loza (Feanora)[feanor], (Fingolfina)[fingolfin] i (Finarfina)[finarfin].",
+    "root": {
+      "char_id": "finve",
+      "name": "Finve",
+      "title": "Prvi Uzvišeni Kralj Noldora",
+      "spouses": [
+        {
+          "spouse_id": "mirijela",
+          "name": "Mirijela Serinde",
+          "children": [
+            {
+              "char_id": "feanor",
+              "name": "Feanor",
+              "title": "Tvorac Silmarila",
+              "spouse_id": "nerdanela",
+              "spouse_name": "Nerdanela Mudra",
+              "children": [
+                { "char_id": "maedros", "name": "Maedros Visoki", "title": "Gospodar Himringa" },
+                { "char_id": "maglor", "name": "Maglor Pevač", "title": "Gospodar Maglorovog Klanca" },
+                { "char_id": "kelegorm", "name": "Kelegorm Svetli", "title": "Gospodar Himlada" },
+                { "char_id": "karantir", "name": "Karantir Tamni", "title": "Gospodar Targeliona" },
+                {
+                  "char_id": "kurufin",
+                  "name": "Kurufin Vešti",
+                  "title": "Otac Kelebrimborov",
+                  "children": [
+                    { "char_id": "kelebrimbor", "name": "Kelebrimbor", "title": "Kovač Tri Vilovnjačka Prstena u Eregionu" }
+                  ]
+                },
+                { "char_id": "amrod", "name": "Amrod" },
+                { "char_id": "amras", "name": "Amras" }
+              ]
+            }
+          ]
+        },
+        {
+          "spouse_id": "indis",
+          "name": "Indis od Vanjara",
+          "children": [
+            {
+              "char_id": "fingolfin",
+              "name": "Fingolfin",
+              "title": "Uzvišeni Kralj Noldora u Belerijandu",
+              "children": [
+                {
+                  "char_id": "fingon",
+                  "name": "Fingon Hrabri",
+                  "title": "Uzvišeni Kralj Noldora nakon Fingolfina",
+                  "children": [
+                    { "char_id": "gil_galad", "name": "Ereinion Gil-galad", "title": "Poslednji Uzvišeni Kralj Noldora" }
+                  ]
+                },
+                {
+                  "char_id": "turgon",
+                  "name": "Turgon Mudri",
+                  "title": "Kralj Gondolina",
+                  "children": [
+                    {
+                      "char_id": "idril",
+                      "name": "Idril Kelebrindal",
+                      "spouse_id": "tuor",
+                      "spouse_name": "Tuor Eladar",
+                      "children": [
+                        { "char_id": "earendil", "name": "Earendil Moreplovac", "title": "Polu-vilovnjak" }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "char_id": "aredela",
+                  "name": "Aredela Bela Gospa",
+                  "spouse_id": "eol",
+                  "spouse_name": "Eol Mračni Vilovnjak",
+                  "children": [
+                    { "char_id": "meglin", "name": "Meglin", "title": "Gospodar Krtica u Gondolinu" }
+                  ]
+                }
+              ]
+            },
+            {
+              "char_id": "finarfin",
+              "name": "Finarfin",
+              "title": "Kralj Noldora u Amanu",
+              "spouse_id": "earvena",
+              "spouse_name": "Earvena od Alkvalondea",
+              "children": [
+                { "char_id": "finrod", "name": "Finrod Felagund", "title": "Kralj Nargotronda" },
+                { "char_id": "angrod", "name": "Angrod", "title": "Gospodar Dordoniona" },
+                { "char_id": "aegnor", "name": "Aegnor", "title": "Gospodar Dordoniona" },
+                {
+                  "char_id": "orodret",
+                  "name": "Orodret",
+                  "title": "Kralj Nargotronda nakon Finroda",
+                  "children": [
+                    { "char_id": "finduilas", "name": "Finduilas Faelivrin" }
+                  ]
+                },
+                {
+                  "char_id": "galadrijela",
+                  "name": "Galadrijela",
+                  "title": "Gospa od Lorijena",
+                  "spouse_id": "celeborn",
+                  "spouse_name": "Keleborn",
+                  "children": [
+                    {
+                      "char_id": "kelebrijana",
+                      "name": "Kelebrijana",
+                      "spouse_id": "elrond",
+                      "spouse_name": "Elrond",
+                      "children": [
+                        { "char_id": "arvena", "name": "Arvena Undomijela", "title": "Večernja Zvezda" }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "loza_tingolova",
+    "name": "Loza Tingolova i Dorijata",
+    "name_original": "Line of Thingol and Doriath",
+    "description": "Božansko-vilovnjačka loza započeta brakom kralja (Elu Tingola)[tingol] i Maje (Melijane)[melijana], koja se kroz (Lutijenu)[lutijena] i (Berena)[beren] ulila u rod Ljudi i Polu-vilovnjaka.",
+    "root": {
+      "char_id": "tingol",
+      "name": "Elu Tingol",
+      "title": "Uzvišeni Kralj Sindara u Dorijatu",
+      "spouse_id": "melijana",
+      "spouse_name": "Melijana Maja",
+      "children": [
+        {
+          "char_id": "lutijena",
+          "name": "Lutijena Tinuvijel",
+          "spouse_id": "beren",
+          "spouse_name": "Beren Erhamion",
+          "children": [
+            {
+              "char_id": "dior",
+              "name": "Dior Eluhil",
+              "title": "Tingolov Naslednik, Kralj Dorijata",
+              "spouse_id": "nimlota",
+              "spouse_name": "Nimlota",
+              "children": [
+                {
+                  "char_id": "elvinga",
+                  "name": "Elvinga",
+                  "title": "Bela Gospa Ušća Siriona",
+                  "spouse_id": "earendil",
+                  "spouse_name": "Earendil Moreplovac",
+                  "children": [
+                    { "char_id": "elrond", "name": "Elrond", "title": "Gospodar Rivendela" },
+                    { "char_id": "elros", "name": "Elros Tar-Minjatur", "title": "Prvi Kralj Numenora" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kuca_hadorova",
+    "name": "Kuća Hadorova (Vođe Edajna i junaci Dor-lomina)",
+    "name_original": "House of Hador",
+    "description": "Najslavnija kuća Smrtnih Ljudi Prvog doba, rod (Hurina)[hurin], (Turina)[turin] i (Tuora)[tuor], čiji su potomci izmenili sudbinu čitave Arde.",
+    "root": {
+      "char_id": "hador",
+      "name": "Hador Lorindol",
+      "title": "Gospodar Dor-lomina",
+      "children": [
+        {
+          "char_id": "galdor",
+          "name": "Galdor Visoki",
+          "title": "Gospodar Dor-lomina",
+          "children": [
+            {
+              "char_id": "hurin",
+              "name": "Hurin Talion",
+              "title": "Postojani junak Dor-lomina",
+              "spouse_id": "morvena",
+              "spouse_name": "Morvena Eledvena",
+              "children": [
+                {
+                  "char_id": "turin",
+                  "name": "Turin Turambar",
+                  "title": "Ubica Zmaja Glaurunga",
+                  "spouse_id": "nijenora",
+                  "spouse_name": "Nijenora Ninijela"
+                },
+                {
+                  "char_id": "nijenora",
+                  "name": "Nijenora Ninijela",
+                  "spouse_id": "turin",
+                  "spouse_name": "Turin Turambar"
+                }
+              ]
+            },
+            {
+              "char_id": "huor",
+              "name": "Huor",
+              "title": "Junak Bitke Neizbrojanih Suza",
+              "spouse_id": "rijana",
+              "spouse_name": "Rijana",
+              "children": [
+                {
+                  "char_id": "tuor",
+                  "name": "Tuor Eladar",
+                  "title": "Glasnik Ulmov u Gondolinu",
+                  "spouse_id": "idril",
+                  "spouse_name": "Idril Kelebrindal",
+                  "children": [
+                    {
+                      "char_id": "earendil",
+                      "name": "Earendil Moreplovac",
+                      "spouse_id": "elvinga",
+                      "spouse_name": "Elvinga",
+                      "children": [
+                        { "char_id": "elrond", "name": "Elrond Polu-vilovnjak" },
+                        { "char_id": "elros", "name": "Elros Tar-Minjatur" }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kuca_beorova",
+    "name": "Kuća Beorova (Prva Kuća Edajna)",
+    "name_original": "House of Bëor",
+    "description": "Najstariji i najverniji rod Ljudi u savezu sa Vilovnjacima Noldorima u Belerijandu, loza (Barahira)[barahir] i (Berena)[beren].",
+    "root": {
+      "char_id": "beor",
+      "name": "Beor Stari",
+      "title": "Prvi Vođa Ljudi u Belerijandu",
+      "children": [
+        {
+          "char_id": "barahir",
+          "name": "Barahir od Ladrosa",
+          "title": "Nosilac Barahirovog Prstena",
+          "children": [
+            {
+              "char_id": "beren",
+              "name": "Beren Erhamion",
+              "title": "Osvajač Silmarila",
+              "spouse_id": "lutijena",
+              "spouse_name": "Lutijena Tinuvijel",
+              "children": [
+                {
+                  "char_id": "dior",
+                  "name": "Dior Eluhil",
+                  "title": "Kralj Dorijata",
+                  "children": [
+                    { "char_id": "elvinga", "name": "Elvinga" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kuca_haletina",
+    "name": "Kuća Haletina (Narod Haladina)",
+    "name_original": "House of Haleth",
+    "description": "Ponosni, nezavisni narod šumara Edajna koji je pod vođstvom gospe (Halete)[haleta] naselio šumu Brehil.",
+    "root": {
+      "char_id": "haldad",
+      "name": "Haldad",
+      "title": "Vođa i branilac Haladina",
+      "children": [
+        {
+          "char_id": "haleta",
+          "name": "Gospa Haleta",
+          "title": "Poglavarka koja je dovela narod u Brehil"
+        },
+        {
+          "char_id": "haldan",
+          "name": "Haldan",
+          "title": "Brat blizanac Haletin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loza_kraljeva_dunedaina",
+    "name": "Loza Kraljeva Dúnedaina (Od Elrosa i Elendila do Aragorna)",
+    "name_original": "Line of the Kings of the Dúnedain",
+    "description": "Ujedinjeni rodoslov kraljeva Numenora, Arnora i Gondora koji preko (Elrosa)[elros] i (Elendila)[elendil] vodi do (Aragorna)[aragorn] i (Arvene)[arvena].",
+    "root": {
+      "char_id": "earendil",
+      "name": "Earendil i Elvinga",
+      "title": "Rodonačelnici Polu-vilovnjaka",
+      "spouse_id": "elvinga",
+      "spouse_name": "Elvinga",
+      "children": [
+        {
+          "char_id": "elros",
+          "name": "Elros Tar-Minjatur",
+          "title": "Prvi Kralj Numenora",
+          "children": [
+            {
+              "char_id": "elendil",
+              "name": "Elendil Visoki",
+              "title": "Prvi Uzvišeni Kralj Arnora i Gondora",
+              "children": [
+                {
+                  "char_id": "isildur",
+                  "name": "Isildur",
+                  "title": "Kralj Gondora i Arnora",
+                  "children": [
+                    {
+                      "char_id": "aragorn",
+                      "name": "Aragorn II Elesar",
+                      "title": "Kralj Ujedinjenog Kraljevstva",
+                      "spouse_id": "arvena",
+                      "spouse_name": "Arvena Undomijela"
+                    }
+                  ]
+                },
+                {
+                  "char_id": "anarion",
+                  "name": "Anarion",
+                  "title": "Kralj Gondora i osnivač Minas Anora"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "char_id": "elrond",
+          "name": "Elrond Polu-vilovnjak",
+          "title": "Gospodar Rivendela",
+          "spouse_id": "kelebrijana",
+          "spouse_name": "Kelebrijana",
+          "children": [
+            {
+              "char_id": "arvena",
+              "name": "Arvena Undomijela",
+              "title": "Kraljica Gondora i Arnora",
+              "spouse_id": "aragorn",
+              "spouse_name": "Aragorn II Elesar"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kuca_eorlova",
+    "name": "Kuća Eorlova (Kraljevi Rohana)",
+    "name_original": "House of Eorl",
+    "description": "Vladarska kuća Konjanika Rohana u Trećem dobu, loza kralja (Teodena)[teoden] i novog kralja (Eomera)[eomer].",
+    "root": {
+      "char_id": "teoden",
+      "name": "Teoden",
+      "title": "Sedamnaesti Kralj Rohana",
+      "children": []
+    },
+    "branches": [
+      {
+        "char_id": "eomer",
+        "name": "Eomer Eadig",
+        "title": "Osamnaesti Kralj Rohana (sestrić Teodenov)"
+      },
+      {
+        "char_id": "eovina",
+        "name": "Eovina",
+        "title": "Bela Gospa od Rohana",
+        "spouse_id": "faramir",
+        "spouse_name": "Faramir, Princ Itilijena"
+      }
+    ]
+  },
+  {
+    "id": "namesnici_gondora",
+    "name": "Loza Namesnika Gondora (Kuća Hurinova)",
+    "name_original": "Ruling Stewards of Gondor",
+    "description": "Vladajući Namesnici Gondora koji su čuvali presto Belog Drveta do Povratka Kralja.",
+    "root": {
+      "char_id": "denetor",
+      "name": "Denetor II",
+      "title": "Poslednji Vladajući Namesnik Gondora",
+      "children": [
+        {
+          "char_id": "boromir",
+          "name": "Boromir",
+          "title": "Kapetan Bele Kule i član Družine Prstena"
+        },
+        {
+          "char_id": "faramir",
+          "name": "Faramir",
+          "title": "Princ Itilijena i Namesnik pod kraljem Elesarom",
+          "spouse_id": "eovina",
+          "spouse_name": "Eovina od Rohana"
+        }
+      ]
+    }
+  },
+  {
+    "id": "durinov_narod",
+    "name": "Durinov narod (Kraljevska loza Patuljaka)",
+    "name_original": "Durin's Folk (Longbeards)",
+    "description": "Kraljevska loza Dugobradih patuljaka od Kazad-duma do Erebora i Samotne planine.",
+    "root": {
+      "char_id": "torin_hrastostit",
+      "name": "Torin II Hrastostit",
+      "title": "Kralj pod Planinom u izgnanstvu"
+    },
+    "branches": [
+      {
+        "char_id": "gloin",
+        "name": "Gloin",
+        "title": "Saputnik Torina i Bilba",
+        "children": [
+          {
+            "char_id": "gimli",
+            "name": "Gimli",
+            "title": "Član Družine Prstena i Gospodar Svetlucavih Pećina"
+          }
+        ]
+      }
+    ]
+  }
+]

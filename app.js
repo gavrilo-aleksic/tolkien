@@ -23,6 +23,8 @@
     { url: './db/characters.json' },
     { url: './db/races.json', type: 'race' }
   ];
+  const TREES_SOURCE = './db/family_trees.json';
+  const TREE_INDEX_ID = 'all';
 
   // =========================================================================
   // 1. STORAGE SERVICE (Upravljanje localStorage istorijom pregleda)
@@ -221,6 +223,72 @@
     }
   }
 
+  class FamilyTreeRepository {
+    constructor() {
+      this.trees = [];
+      this.treeMap = new Map();
+      this.memberIndex = new Map();
+    }
+
+    async fetchTrees(url) {
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error(`Neuspešno učitavanje baze ${url}: ${response.status}`);
+      }
+      this.trees = await response.json();
+      this.treeMap.clear();
+      this.memberIndex.clear();
+      this.trees.forEach(tree => {
+        this.treeMap.set(tree.id, tree);
+        FamilyTreeRepository.getRootNodes(tree).forEach(node => this.indexNode(node, tree.id));
+      });
+      return this.trees;
+    }
+
+    static getRootNodes(tree) {
+      return [tree.root, ...(tree.branches || [])].filter(Boolean);
+    }
+
+    static getUnions(node) {
+      const unions = (node.spouses || []).map(union => ({
+        spouseId: union.spouse_id || null,
+        spouseName: union.name || null,
+        children: union.children || []
+      }));
+      if (node.spouse_id || node.spouse_name || (node.children && node.children.length > 0)) {
+        unions.push({
+          spouseId: node.spouse_id || null,
+          spouseName: node.spouse_name || null,
+          children: node.children || []
+        });
+      }
+      return unions;
+    }
+
+    addMember(charId, treeId) {
+      if (!charId) return;
+      if (!this.memberIndex.has(charId)) this.memberIndex.set(charId, new Set());
+      this.memberIndex.get(charId).add(treeId);
+    }
+
+    indexNode(node, treeId) {
+      this.addMember(node.char_id, treeId);
+      FamilyTreeRepository.getUnions(node).forEach(union => {
+        this.addMember(union.spouseId, treeId);
+        union.children.forEach(child => this.indexNode(child, treeId));
+      });
+    }
+
+    getById(id) {
+      return this.treeMap.get(id) || null;
+    }
+
+    getTreesForCharacter(charId) {
+      const ids = this.memberIndex.get(charId);
+      return ids ? [...ids].map(id => this.treeMap.get(id)) : [];
+    }
+  }
+
   // =========================================================================
   // 4. ROUTER (Sinhronizacija URLSearchParams za Back/Forward istoriju)
   // =========================================================================
@@ -236,13 +304,15 @@
       const params = new URLSearchParams(window.location.search);
       return {
         charId: params.get('char') || null,
+        treeId: params.get('tree') || null,
         inspectId: params.get('inspect') || null
       };
     }
 
-    navigate(charId, inspectId, pushHistory = true) {
+    navigate({ charId = null, treeId = null, inspectId = null } = {}, pushHistory = true) {
       const params = new URLSearchParams();
       if (charId) params.set('char', charId);
+      if (treeId) params.set('tree', treeId);
       if (inspectId) params.set('inspect', inspectId);
 
       const search = params.toString() ? '?' + params.toString() : '';
@@ -250,13 +320,13 @@
 
       if (pushHistory) {
         if (window.location.search !== search) {
-          window.history.pushState({ char: charId, inspect: inspectId }, '', url);
+          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, inspect: inspectId }, '', url);
+        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId }, '', url);
       }
 
-      this.onRouteChange({ charId, inspectId });
+      this.onRouteChange({ charId, treeId, inspectId });
     }
   }
 
@@ -304,6 +374,17 @@
         famMotherWrap: document.getElementById('fam-mother-wrap'),
         famSpouseWrap: document.getElementById('fam-spouse-wrap'),
         famChildrenWrap: document.getElementById('fam-children-wrap'),
+        famTreesWrap: document.getElementById('fam-trees-wrap'),
+        charTrees: document.getElementById('char-trees'),
+
+        treeView: document.getElementById('tree-view'),
+        treeTitle: document.getElementById('tree-title'),
+        treeOriginalName: document.getElementById('tree-original-name'),
+        treeDescription: document.getElementById('tree-description'),
+        treeList: document.getElementById('tree-list'),
+        treeBody: document.getElementById('tree-body'),
+        treeFooter: document.getElementById('tree-footer'),
+        closeTreeBtn: document.getElementById('close-tree-btn'),
 
         charDescription: document.getElementById('char-description'),
         prevCharBtn: document.getElementById('prev-char-btn'),
@@ -330,6 +411,105 @@
 
     renderDocumentTitle(entity) {
       document.title = entity ? `${entity.name} | ${APP_TITLE}` : `${APP_TITLE} | Tolkinov Vodič kroz Likove`;
+    }
+
+    renderCharacterTrees(trees) {
+      this.dom.famTreesWrap.hidden = trees.length === 0;
+      this.dom.charTrees.innerHTML = '';
+      trees.forEach(tree => {
+        this.dom.charTrees.appendChild(this.createEntityButton('node-link', 'tree', tree.id, tree.name));
+      });
+    }
+
+    hideTreeView() {
+      this.dom.treeView.hidden = true;
+    }
+
+    renderTreeView(tree, trees, repository) {
+      this.dom.emptyState.hidden = true;
+      this.dom.characterCard.hidden = true;
+      this.dom.treeView.hidden = false;
+
+      const isIndex = !tree;
+      this.dom.treeList.hidden = !isIndex;
+      this.dom.treeBody.hidden = isIndex;
+      this.dom.treeFooter.hidden = isIndex;
+
+      if (isIndex) {
+        this.dom.treeTitle.textContent = 'Poznate loze Arde';
+        this.dom.treeOriginalName.textContent = '';
+        this.dom.treeDescription.textContent = 'Izaberite porodično stablo za prikaz rodoslova.';
+        this.dom.treeBody.innerHTML = '';
+        this.dom.treeList.innerHTML = trees.map(t => `
+          <button type="button" class="tree-list-item" data-action="tree" data-entity-id="${TextParser.escapeHTML(t.id)}">
+            <span class="result-name">${TextParser.escapeHTML(t.name)}</span>
+            <span class="result-sub">${TextParser.escapeHTML(t.name_original || '')}</span>
+          </button>
+        `).join('');
+        return;
+      }
+
+      this.dom.treeTitle.textContent = tree.name;
+      this.dom.treeOriginalName.textContent = tree.name_original || '';
+      this.dom.treeDescription.innerHTML = TextParser.linkify(tree.description, null);
+      this.dom.treeList.innerHTML = '';
+
+      const [root, ...branches] = FamilyTreeRepository.getRootNodes(tree);
+      const rootHtml = root ? `<ul class="tree-root">${this.renderTreeNode(root, repository)}</ul>` : '';
+      const branchesHtml = branches.length > 0
+        ? `<h3 class="tree-branches-title">Ogranci</h3><ul class="tree-root">${branches.map(b => this.renderTreeNode(b, repository)).join('')}</ul>`
+        : '';
+      this.dom.treeBody.innerHTML = rootHtml + branchesHtml;
+      this.centerTree();
+    }
+
+    centerTree() {
+      const body = this.dom.treeBody;
+      requestAnimationFrame(() => {
+        body.scrollLeft = (body.scrollWidth - body.clientWidth) / 2;
+        body.scrollTop = 0;
+      });
+    }
+
+    renderTreePerson(charId, name, repository, className) {
+      const label = TextParser.escapeHTML(name || repository.getDisplayName(charId));
+      if (!charId) return `<span class="${className} tree-person-unlinked">${label}</span>`;
+      return `<button type="button" class="${className}" data-action="inspect" data-entity-id="${TextParser.escapeHTML(charId)}">${label}</button>`;
+    }
+
+    renderTreeSpouse(union, repository) {
+      if (!union.spouseId && !union.spouseName) return '';
+      return `<span class="tree-spouse"><span class="tree-union-mark" aria-label="u braku sa">⚭</span>${this.renderTreePerson(union.spouseId, union.spouseName, repository, 'tree-spouse-link')}</span>`;
+    }
+
+    renderTreeChildren(children, repository) {
+      if (children.length === 0) return '';
+      return `<ul>${children.map(child => this.renderTreeNode(child, repository)).join('')}</ul>`;
+    }
+
+    renderTreeNode(node, repository) {
+      const unions = FamilyTreeRepository.getUnions(node);
+      const single = unions.length === 1 ? unions[0] : null;
+      const title = node.title ? `<span class="tree-title">${TextParser.escapeHTML(node.title)}</span>` : '';
+      const person = `
+        <div class="tree-card">
+          <div class="tree-card-names">
+            ${this.renderTreePerson(node.char_id, node.name, repository, 'tree-person')}
+            ${single ? this.renderTreeSpouse(single, repository) : ''}
+          </div>
+          ${title}
+        </div>`;
+
+      if (single) {
+        return `<li>${person}${this.renderTreeChildren(single.children, repository)}</li>`;
+      }
+
+      const unionsHtml = unions.map(union => `
+        <li class="tree-union">
+          <div class="tree-union-label">${this.renderTreeSpouse(union, repository)}</div>
+          ${this.renderTreeChildren(union.children, repository)}
+        </li>`).join('');
+      return `<li>${person}${unionsHtml ? `<ul>${unionsHtml}</ul>` : ''}</li>`;
     }
 
     renderMainCard(char, repository) {
@@ -645,17 +825,23 @@
     constructor() {
       this.storage = new StorageService();
       this.repo = new EntityRepository();
+      this.treeRepo = new FamilyTreeRepository();
       this.view = new View();
       this.router = new Router(this.onRouteChanged.bind(this));
       this.currentFilter = 'all';
     }
 
     async start() {
-      try {
-        await this.repo.fetchEntities(DATA_SOURCES);
-      } catch (e) {
-        console.error('Greška pri učitavanju karaktera:', e);
+      const [entitiesResult, treesResult] = await Promise.allSettled([
+        this.repo.fetchEntities(DATA_SOURCES),
+        this.treeRepo.fetchTrees(TREES_SOURCE)
+      ]);
+      if (entitiesResult.status === 'rejected') {
+        console.error('Greška pri učitavanju karaktera:', entitiesResult.reason);
         this.view.renderLoadError();
+      }
+      if (treesResult.status === 'rejected') {
+        console.error('Greška pri učitavanju porodičnih stabala:', treesResult.reason);
       }
 
       this.bindEvents();
@@ -677,14 +863,22 @@
       this.view.renderHistory(validIds, this.repo);
     }
 
-    onRouteChanged({ charId, inspectId }) {
+    onRouteChanged({ charId, treeId, inspectId }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
       this.view.renderMainCard(mainChar, this.repo);
       this.view.renderDocumentTitle(mainChar);
 
       if (mainChar) {
+        this.view.hideTreeView();
+        this.view.renderCharacterTrees(this.treeRepo.getTreesForCharacter(mainChar.id));
         this.storage.add(mainChar.id);
         this.updateHistoryView();
+      } else if (treeId) {
+        const tree = this.treeRepo.getById(treeId);
+        this.view.renderTreeView(tree, this.treeRepo.trees, this.repo);
+        this.view.renderDocumentTitle({ name: tree ? tree.name : 'Porodična Stabla' });
+      } else {
+        this.view.hideTreeView();
       }
 
       if (inspectId) {
@@ -703,7 +897,11 @@
     }
 
     selectMainCharacter(charId) {
-      this.router.navigate(charId, null, true);
+      this.router.navigate({ charId }, true);
+    }
+
+    openTree(treeId) {
+      this.router.navigate({ treeId }, true);
     }
 
     selectRandomCharacter() {
@@ -717,13 +915,11 @@
     }
 
     openInspector(entityId) {
-      const { charId } = this.router.getRoute();
-      this.router.navigate(charId, entityId, true);
+      this.router.navigate({ ...this.router.getRoute(), inspectId: entityId }, true);
     }
 
     closeInspector() {
-      const { charId } = this.router.getRoute();
-      this.router.navigate(charId, null, true);
+      this.router.navigate({ ...this.router.getRoute(), inspectId: null }, true);
     }
 
     updateSearchResults() {
@@ -741,6 +937,48 @@
       if (action === 'inspect') this.openInspector(entityId);
       else if (action === 'select') this.selectMainCharacter(entityId);
       else if (action === 'search-select') this.selectFromSearch(entityId);
+      else if (action === 'tree') this.openTree(entityId);
+    }
+
+    bindTreePanning() {
+      const body = this.view.dom.treeBody;
+      let drag = null;
+      let suppressClick = false;
+
+      body.addEventListener('pointerdown', e => {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        drag = { x: e.clientX, y: e.clientY, left: body.scrollLeft, top: body.scrollTop, moved: false };
+      });
+
+      body.addEventListener('pointermove', e => {
+        if (!drag) return;
+        const dx = e.clientX - drag.x;
+        const dy = e.clientY - drag.y;
+        if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+        if (!drag.moved) {
+          drag.moved = true;
+          body.setPointerCapture(e.pointerId);
+          body.classList.add('dragging');
+        }
+        body.scrollLeft = drag.left - dx;
+        body.scrollTop = drag.top - dy;
+      });
+
+      const endDrag = () => {
+        if (!drag) return;
+        suppressClick = drag.moved;
+        drag = null;
+        body.classList.remove('dragging');
+      };
+      body.addEventListener('pointerup', endDrag);
+      body.addEventListener('pointercancel', endDrag);
+
+      body.addEventListener('click', e => {
+        if (!suppressClick) return;
+        suppressClick = false;
+        e.stopPropagation();
+        e.preventDefault();
+      }, true);
     }
 
     bindEvents() {
@@ -772,8 +1010,14 @@
 
       // Zatvaranje glavne kartice
       this.view.dom.closeCardBtn.addEventListener('click', () => {
-        this.router.navigate(null, null, true);
+        this.router.navigate({}, true);
       });
+
+      this.view.dom.closeTreeBtn.addEventListener('click', () => {
+        this.router.navigate({}, true);
+      });
+
+      this.bindTreePanning();
 
       this.view.dom.randomCharBtn.addEventListener('click', () => this.selectRandomCharacter());
 

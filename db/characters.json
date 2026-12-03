@@ -978,6 +978,25 @@
     "description": "Kirdan, čije je pradavno ime bilo Nove, bio je jedan od najstarijih i najmudrijih Vilovnjaka u čitavoj (Ardi)[arda], gospodar obala i luka Belerijanda. Vladar naroda Falatrima, osnovao je morske gradove Britombar i Eglarest, postavši najveći brodograditelj i pomorac u istoriji Srednje zemlje. Bio je pod zaštitom (Ulma)[ulmo] i (Osea)[ose], od kojih je primio tajne gradnje nepotopivih brodova sa belim jedrima. Nakon pada Falasa u Bici Nebrojenih Suza, povukao se sa preživelima na ostrvo Balar i u utočišta na Ušćima Siriona. Pomogao je (Earendilu)[earendil] da sagradi Vingilot, najslavniji brod kojim je Earendil preplovio Zabranjena Mora i stigao do (Valinora)[valinor] po spas za svet. U Drugom dobu osnovao je Sive Luke (Mitlond) i od (Kelebrimbora)[kelebrimbor] primio Narju, Prsten Vatre. Kao vidovit mudrac, prepoznao je pravu prirodu (Gandalfa)[gandalf] po njegovom dolasku u Srednju zemlju u Trećem dobu i nesebično mu predao Narju kako bi bodrio srca slobodnih naroda. Ostao je na obalama Srednje zemlje sve do kraja, ispraćajući poslednje bele lađe za Zapad."
   },
   {
+    "id": "anael",
+    "name": "Anael",
+    "name_original": "Annael",
+    "aliases": [
+      "Annael",
+      "Anail",
+      "Poočim Tuorov",
+      "Gospodar Sivih Vilovnjaka Mithrima"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Anael je bio Sivi Vilovnjak iz roda (Sindara)[sindari] koji je predvodio preostali vilovnjački narod u brdima Mithrima u Hitlumu. Nakon tragične Bitke Nebrojenih Suza, pružio je utočište i zaštitu (Rijani)[rijana], trudnoj udovici palog junaka (Huora)[huor]. Kada je Rijana rodila sina (Tuora)[tuor] i u neizmernoj tuzi otišla da umre na humci Haudh-en-Ndengin, Anael je preuzeo dečaka i odnegovao ga sa očinskom brigom u skrivenim pećinama Androta. Podučio je mladog Tuora mudrosti, lovačkim i ratničkim veštinama, te jeziku i predanjima Prvorođenih. Kada su zulumi i progoni Istočnjaka pod Lorganom postali nepodnošljivi, doneo je odluku da preostali narod povede u bekstvo kroz tajne podzemne Dveri Noldora ka jugu. Tokom povlačenja upali su u zasedu orka i Istočnjaka, usled čega se šesnaestogodišnji Tuor odvojio boreći se sa napadačima i pao u trogodišnje ropstvo. Anael je sa ostatkom družine uspeo da izbegne pogibiju i stigne na jug Belerijanda, gde se pridružio (Kirdanovom)[kirdan] narodu na Ušćima Siriona."
+  },
+  {
     "id": "ungolijant",
     "name": "Ungolijant",
     "name_original": "Ungoliant",
@@ -1123,7 +1142,7 @@
     "children": [
       "tuor"
     ],
-    "description": "Rijana je bila kći Belegunda iz Kuće Beorove i bliska rođaka (Morvene)[morvena]. Udala se za (Huora)[huor] iz Kuće Hadorove, ali je njihova sreća trajala svega dva meseca pre nego što je Huor pozvan u rat. Nakon što je Huor poginuo pokrivajući odstupnicu Turgonovoj vojsci u Bici Neizbrojanih Suza, Rijana je pobegla u divljinu Mithrima. Tamo je u tajnosti rodila sina (Tuora)[tuor], koga je poverila na čuvanje Sivim Vilovnjacima. Slomljena tugom za palim suprugom, otišla je na brdo kostiju Haudh-en-Ndengin u peskovitoj ravnici Anfauglit, gde je legla na humku i umrla od bola."
+    "description": "Rijana je bila kći Belegunda iz Kuće Beorove i bliska rođaka (Morvene)[morvena]. Udala se za (Huora)[huor] iz Kuće Hadorove, ali je njihova sreća trajala svega dva meseca pre nego što je Huor pozvan u rat. Nakon što je Huor poginuo pokrivajući odstupnicu Turgonovoj vojsci u Bici Neizbrojanih Suza, Rijana je pobegla u divljinu Mithrima. Tamo je u tajnosti rodila sina (Tuora)[tuor], koga je poverila na čuvanje (Anaelu)[anael] i Sivim Vilovnjacima. Slomljena tugom za palim suprugom, otišla je na brdo kostiju Haudh-en-Ndengin u peskovitoj ravnici Anfauglit, gde je legla na humku i umrla od bola."
   },
   {
     "id": "andreta",
@@ -1319,7 +1338,7 @@
     "children": [
       "earendil"
     ],
-    "description": "Tuor, sin (Huora)[huor] i (Rijane)[rijana], bio je jedan od najvećih smrtnih junaka Prvog doba. Odrastao je među Sivim Vilovnjacima, a nakon godina sužanjstva i odmetništva, izabrao ga je Vala (Ulmo)[ulmo] za svog ličnog glasnika. Ulmo ga je poslao u skriveni grad (Gondolin)[gondolin] da upozori kralja (Turgona)[turgon] na neizbežnu propast. U Gondolinu je zadobio kraljevo poštovanje i ljubav njegove kćeri (Idrile)[idril] Kelebrindal. Njihov brak bio je drugi savez Ljudi i Vilovnjaka, iz kojeg se rodio (Earendil)[earendil] Moreplovac. Za vreme Pada Gondolina borio se junački i spasao mnoge izbeglice kroz tajni prolaz. Na kraju je sa Idrilom otplovio na Zapad, gde mu je jedinom među Ljudima udeljena sudbina Prvorođenih Vilovnjaka."
+    "description": "Tuor, sin (Huora)[huor] i (Rijane)[rijana], bio je jedan od najvećih smrtnih junaka Prvog doba. Odrastao je među Sivim Vilovnjacima pod starateljstvom (Anaela)[anael], a nakon godina sužanjstva i odmetništva, izabrao ga je Vala (Ulmo)[ulmo] za svog ličnog glasnika. Ulmo ga je poslao u skriveni grad (Gondolin)[gondolin] da upozori kralja (Turgona)[turgon] na neizbežnu propast. U Gondolinu je zadobio kraljevo poštovanje i ljubav njegove kćeri (Idrile)[idril] Kelebrindal. Njihov brak bio je drugi savez Ljudi i Vilovnjaka, iz kojeg se rodio (Earendil)[earendil] Moreplovac. Za vreme Pada Gondolina borio se junački i spasao mnoge izbeglice kroz tajni prolaz. Na kraju je sa Idrilom otplovio na Zapad, gde mu je jedinom među Ljudima udeljena sudbina Prvorođenih Vilovnjaka."
   },
   {
     "id": "earendil",

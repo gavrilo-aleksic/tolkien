@@ -13,8 +13,9 @@ Ovaj dokument služi kao vodič za rad na projektu **Silmarilion Indeks** (inter
   - `db/characters.json` — Glavna baza likova (duplikat `silmarillion_characters.json` je trajno obrisan).
   - `db/races.json` — Zasebna baza za rase, narode i redove bića (Sivi Vilovnjaci / Sindari, Noldori, Edajni, Majari, Valari, Enti, Hobiti itd.).
   - `db/locations.json` — Zasebna baza geografskih pojmova (kako `characters.json` ne bi postao preglomazan).
+  - `db/family_trees.json` — Zasebna baza porodičnih stabala i rodoslova sa uvezanim `char_id` referencama.
 - **Podela zaduženja (STRIKTNO PRAVILO)**:
-  - **Claude model (Programer)**: Održava, refaktoriše i programira isključivo frontend kod (`index.html`, `style.css`, `app.js`). **STROGO ZABRANJENO: Claude model NE SME da menja, prepisuje niti dopunjuje JSON fajlove u folderu `db/` (`characters.json`, `races.json`, `locations.json`)**. Ove fajlove Claude sme samo da učitava i čita preko `fetch()` u frontend kodu.
+  - **Claude model (Programer)**: Održava, refaktoriše i programira isključivo frontend kod (`index.html`, `style.css`, `app.js`). **STROGO ZABRANJENO: Claude model NIKADA ne sme da menja, prepisuje, dopunjuje, briše niti kreira bilo koji `.json` fajl u folderu `db/` (sadašnji i budući).** Ove fajlove Claude sme samo da čita, a frontend ih učitava preko `fetch()`.
   - **Asistent**: Isključivo kreira, proširuje i održava sadržaj u JSON bazama podataka u folderu `db/`. Ne menja frontend kod nakon inicijalnog podešavanja.
 
 ---
@@ -141,11 +142,47 @@ Pojmovi koji se odnose na rase, narode, redove bića i vilovnjačke podele (npr.
 }
 ```
 
-> **VAŽNA NAPOMENA ZA CLAUDE:** Claude model **NE SME** da menja sadržaj ovog fajla (`races.json`). Tvoj programerski zadatak je isključivo da prilagodiš frontend (`app.js`, `index.html`) tako da učitava i prikazuje podatke iz njega (npr. kada korisnik klikne na link rase u biografiji ili u desnom panelu).
+---
+
+## 7. Format i Konvencije za Porodična Stabla (`family_trees.json`)
+
+Stabla rodoslova (Kuća Finveova, Kuća Hadorova, Kuća Beorova, Loza Tingolova, Loza Kraljeva Dúnedaina, Kuća Eorlova, Namesnici Gondora, Durinov narod...) čuvaju se u `db/family_trees.json`. Svaki čvor obavezno sadrži `char_id` (koji tačno odgovara `id`-ju iz `db/characters.json`), što omogućava frontend-u da svako ime renderuje kao interaktivni link koji vodi na profil tog karaktera.
+
+Struktura:
+```json
+{
+  "id": "kuca_finveova",
+  "name": "Kuća Finveova (Kraljevska loza Noldora)",
+  "name_original": "House of Finwë",
+  "description": "Rodoslov Uzvišenih kraljeva Noldora...",
+  "root": {
+    "char_id": "finve",
+    "name": "Finve",
+    "title": "Prvi Uzvišeni Kralj Noldora",
+    "spouses": [
+      {
+        "spouse_id": "mirijela",
+        "name": "Mirijela Serinde",
+        "children": [
+          {
+            "char_id": "feanor",
+            "name": "Feanor",
+            "title": "Tvorac Silmarila",
+            "spouse_id": "nerdanela",
+            "spouse_name": "Nerdanela Mudra",
+            "children": [ ... ]
+          }
+        ]
+      }
+    ]
+  },
+  "branches": [ ... ]
+}
+```
 
 ---
 
-## 7. Pokretanje i Razvoj
+## 8. Pokretanje i Razvoj
 
 ```bash
 # Pokretanje lokalnog servera:

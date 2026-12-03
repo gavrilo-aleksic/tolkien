@@ -1,6 +1,6 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 
-const file = process.argv[2] || 'db/characters.json';
 const LINK_PATTERN = /\(([^)]+)\)\[([^\]]+)\]/g;
 const ID_PATTERN = /^[a-z0-9_]+$/;
 const TYPES = ['character', 'place', 'group'];
@@ -14,101 +14,183 @@ const isString = v => typeof v === 'string' && v.trim().length > 0;
 const isNullableString = v => v === null || v === undefined || isString(v);
 const isStringArray = v => v === undefined || (Array.isArray(v) && v.every(isString));
 
-let entities;
-try {
-  entities = JSON.parse(readFileSync(file, 'utf-8'));
-} catch (e) {
-  console.error(`✖ ${file}: ${e.message}`);
+// Odredi fajlove za validaciju: argumenti komandne linije ili svi .json iz db/
+let filesToValidate = process.argv.slice(2);
+
+if (filesToValidate.length === 0) {
+  const dbDir = 'db';
+  if (existsSync(dbDir)) {
+    filesToValidate = readdirSync(dbDir)
+      .filter(f => f.endsWith('.json'))
+      .map(f => join(dbDir, f));
+  } else if (existsSync('characters.json')) {
+    filesToValidate = ['characters.json'];
+  }
+}
+
+if (filesToValidate.length === 0) {
+  console.error('✖ Nije pronađena baza za validaciju (očekivan folder db/ sa .json fajlovima)');
   process.exit(1);
 }
 
-if (!Array.isArray(entities)) {
-  console.error(`✖ ${file}: koren mora biti niz`);
-  process.exit(1);
-}
+// 1. Učitaj sve baze i izgradi globalni indeks poznatih entiteta
+const databases = new Map();
+const allKnownIds = new Map(); // id -> sourceFile
 
-const byId = new Map();
-entities.forEach((entity, index) => {
-  const where = entity && isString(entity.id) ? entity.id : `#${index}`;
-
-  if (!isString(entity.id)) errors.push(`${where}: nedostaje "id"`);
-  else if (!ID_PATTERN.test(entity.id)) errors.push(`${where}: "id" sme da sadrži samo a-z, 0-9 i _`);
-  else if (byId.has(entity.id)) errors.push(`${where}: duplikat "id"`);
-  else byId.set(entity.id, entity);
-
-  if (!isString(entity.name)) errors.push(`${where}: nedostaje "name"`);
-  if (!isString(entity.description)) errors.push(`${where}: nedostaje "description"`);
-  if (entity.type !== undefined && !TYPES.includes(entity.type)) {
-    errors.push(`${where}: nepoznat "type" "${entity.type}"`);
-  }
-  if (entity.gender != null && !GENDERS.includes(entity.gender)) {
-    errors.push(`${where}: nepoznat "gender" "${entity.gender}"`);
-  }
-  ['name_original', 'race', 'house', ...SINGLE_RELATIONS].forEach(key => {
-    if (!isNullableString(entity[key])) errors.push(`${where}: "${key}" mora biti string ili null`);
-  });
-  ['aliases', 'children'].forEach(key => {
-    if (!isStringArray(entity[key])) errors.push(`${where}: "${key}" mora biti niz stringova`);
-  });
-});
-
-byId.forEach((entity, id) => {
-  const relationIds = [
-    ...SINGLE_RELATIONS.map(key => [key, entity[key]]),
-    ...(entity.children || []).map(childId => ['children', childId])
-  ].filter(([, relId]) => relId);
-
-  relationIds.forEach(([key, relId]) => {
-    if (relId === id) errors.push(`${id}: "${key}" pokazuje na samog sebe`);
-    else if (!byId.has(relId)) warnings.push(`${id}: "${key}" → "${relId}" još ne postoji u bazi`);
-  });
-
-  const spouse = byId.get(entity.spouse);
-  if (spouse && spouse.spouse !== id) {
-    warnings.push(`${id}: supružnik "${entity.spouse}" nema "spouse": "${id}"`);
-  }
-
-  (entity.children || []).forEach(childId => {
-    const child = byId.get(childId);
-    if (child && child.father !== id && child.mother !== id) {
-      errors.push(`${id}: dete "${childId}" nema "${id}" kao "father" ili "mother"`);
+filesToValidate.forEach(filePath => {
+  try {
+    const raw = readFileSync(filePath, 'utf-8');
+    const data = JSON.parse(raw);
+    if (!Array.isArray(data)) {
+      errors.push(`${filePath}: koren mora biti JSON niz`);
+      return;
     }
-  });
+    databases.set(filePath, data);
 
-  ['father', 'mother'].forEach(key => {
-    const parent = byId.get(entity[key]);
-    if (parent && !(parent.children || []).includes(id)) {
-      errors.push(`${id}: roditelj "${entity[key]}" nema "${id}" u "children"`);
-    }
-  });
-
-  const desc = entity.description || '';
-
-  // Validacija sintakse linkova i zagrada
-  if (/\(\(|\)\)|\[\[|\]\]/.test(desc)) {
-    errors.push(`${id}: neispravne dvostruke zagrade u opisu (npr. "((", "))", "[[", "]]")`);
-  }
-
-  if (/\(\s*\)\[/.test(desc)) {
-    errors.push(`${id}: prazan tekst u linku "()[id]"`);
-  }
-
-  if (/\]\s*\[/.test(desc)) {
-    errors.push(`${id}: neispravna sintaksa uzastopnih uglastih zagrada "][ "`);
-  }
-
-  for (const [fullMatch, linkText, linkId] of desc.matchAll(LINK_PATTERN)) {
-    if (!linkId || linkId.trim().length === 0) {
-      errors.push(`${id}: prazan ID u linku "${fullMatch}"`);
-    } else if (!ID_PATTERN.test(linkId)) {
-      errors.push(`${id}: neispravan ID linka "${linkId}" u "${fullMatch}"`);
-    } else if (!byId.has(linkId)) {
-      warnings.push(`${id}: link u opisu → "${linkId}" još ne postoji u bazi`);
-    }
+    data.forEach((entity, index) => {
+      const where = entity && isString(entity.id) ? entity.id : `${filePath}#${index}`;
+      if (!isString(entity.id)) {
+        errors.push(`${where}: nedostaje "id"`);
+      } else if (!ID_PATTERN.test(entity.id)) {
+        errors.push(`${where}: "id" sme da sadrži samo a-z, 0-9 i _`);
+      } else if (allKnownIds.has(entity.id)) {
+        errors.push(`${entity.id}: duplikat "id" (pronađen u "${allKnownIds.get(entity.id)}" i "${filePath}")`);
+      } else {
+        allKnownIds.set(entity.id, filePath);
+      }
+    });
+  } catch (e) {
+    errors.push(`${filePath}: nevalidan JSON (${e.message})`);
   }
 });
 
+// 2. Detaljna validacija svakog entiteta
+databases.forEach((entities, filePath) => {
+  const isCharacterDb = filePath.includes('characters');
+
+  entities.forEach((entity, index) => {
+    const id = entity && isString(entity.id) ? entity.id : `${filePath}#${index}`;
+
+    if (!isString(entity.name)) errors.push(`${id}: nedostaje "name"`);
+    if (!isString(entity.description)) errors.push(`${id}: nedostaje "description"`);
+
+    if (entity.type !== undefined && !TYPES.includes(entity.type)) {
+      errors.push(`${id}: nepoznat "type" "${entity.type}"`);
+    }
+
+    if (entity.gender != null && !GENDERS.includes(entity.gender)) {
+      errors.push(`${id}: nepoznat "gender" "${entity.gender}"`);
+    }
+
+    ['name_original', 'race', 'house', ...SINGLE_RELATIONS].forEach(key => {
+      if (!isNullableString(entity[key])) errors.push(`${id}: "${key}" mora biti string ili null`);
+    });
+
+    ['aliases', 'children', 'warnings'].forEach(key => {
+      if (!isStringArray(entity[key])) errors.push(`${id}: "${key}" mora biti niz stringova`);
+    });
+
+    // Validacija rodbinskih veza (samo za karaktere)
+    if (isCharacterDb) {
+      const relationIds = [
+        ...SINGLE_RELATIONS.map(key => [key, entity[key]]),
+        ...(entity.children || []).map(childId => ['children', childId])
+      ].filter(([, relId]) => relId);
+
+      relationIds.forEach(([key, relId]) => {
+        if (relId === id) {
+          errors.push(`${id}: "${key}" pokazuje na samog sebe`);
+        } else if (!allKnownIds.has(relId)) {
+          warnings.push(`${id}: "${key}" → "${relId}" još ne postoji u bazama`);
+        }
+      });
+
+      // Recipročni supružnik
+      if (entity.spouse) {
+        const spouseObj = entities.find(e => e.id === entity.spouse);
+        if (spouseObj && spouseObj.spouse !== id) {
+          warnings.push(`${id}: supružnik "${entity.spouse}" nema "spouse": "${id}"`);
+        }
+      }
+
+      // Recipročna deca
+      (entity.children || []).forEach(childId => {
+        const child = entities.find(e => e.id === childId);
+        if (child && child.father !== id && child.mother !== id) {
+          errors.push(`${id}: dete "${childId}" nema "${id}" kao "father" ili "mother"`);
+        }
+      });
+
+      // Recipročni roditelji
+      ['father', 'mother'].forEach(key => {
+        if (entity[key]) {
+          const parent = entities.find(e => e.id === entity[key]);
+          if (parent && !(parent.children || []).includes(id)) {
+            errors.push(`${id}: roditelj "${entity[key]}" nema "${id}" u "children"`);
+          }
+        }
+      });
+    }
+
+    // Validacija stabla (samo za family_trees)
+    if (filePath.includes('family_trees')) {
+      const validateTreeNode = (node, context) => {
+        if (!node) return;
+        if (node.char_id && !allKnownIds.has(node.char_id)) {
+          warnings.push(`${id} (${context}): char_id "${node.char_id}" još ne postoji u bazi likova`);
+        }
+        if (node.spouse_id && !allKnownIds.has(node.spouse_id)) {
+          warnings.push(`${id} (${context}): spouse_id "${node.spouse_id}" još ne postoji u bazi likova`);
+        }
+        (node.spouses || []).forEach((sp, idx) => {
+          if (sp.spouse_id && !allKnownIds.has(sp.spouse_id)) {
+            warnings.push(`${id} (${context}): spouse_id "${sp.spouse_id}" još ne postoji u bazi likova`);
+          }
+          (sp.children || []).forEach(child => validateTreeNode(child, `dete od ${sp.name || 'supružnika'}`));
+        });
+        (node.children || []).forEach(child => validateTreeNode(child, `dete od ${node.name || id}`));
+      };
+
+      if (entity.root) validateTreeNode(entity.root, 'koren');
+      (entity.branches || []).forEach((branch, idx) => validateTreeNode(branch, `grana #${idx + 1}`));
+    }
+
+    // Validacija teksta opisa i linkova (važi za sve baze)
+    const desc = entity.description || '';
+
+    if (/\(\(|\)\)|\[\[|\]\]/.test(desc)) {
+      errors.push(`${id}: neispravne dvostruke zagrade u opisu (npr. "((", "))", "[[", "]]")`);
+    }
+
+    if (/\(\s*\)\[/.test(desc)) {
+      errors.push(`${id}: prazan tekst u linku "()[id]"`);
+    }
+
+    if (/\]\s*\[/.test(desc)) {
+      errors.push(`${id}: neispravna sintaksa uzastopnih uglastih zagrada "][ "`);
+    }
+
+    for (const [fullMatch, linkText, linkId] of desc.matchAll(LINK_PATTERN)) {
+      if (!linkId || linkId.trim().length === 0) {
+        errors.push(`${id}: prazan ID u linku "${fullMatch}"`);
+      } else if (!ID_PATTERN.test(linkId)) {
+        errors.push(`${id}: neispravan ID linka "${linkId}" u "${fullMatch}"`);
+      } else if (!allKnownIds.has(linkId)) {
+        warnings.push(`${id}: link u opisu → "${linkId}" još ne postoji u bazama`);
+      }
+    }
+  });
+});
+
+// Ispis rezultata
 warnings.forEach(w => console.warn(`⚠ ${w}`));
 errors.forEach(e => console.error(`✖ ${e}`));
-console.log(`\n${byId.size} entiteta · ${errors.length} grešaka · ${warnings.length} upozorenja`);
+
+const summary = Array.from(databases.entries())
+  .map(([path, list]) => `${path} (${list.length})`)
+  .join(', ');
+
+console.log(`\nProvereno: ${summary}`);
+console.log(`Ukupno: ${allKnownIds.size} entiteta · ${errors.length} grešaka · ${warnings.length} upozorenja`);
+
 process.exit(errors.length > 0 ? 1 : 0);
