@@ -239,3 +239,21 @@ python3 -m http.server 8000
 ```
 
 Otvoriti u pregledaču: `http://localhost:8080` (ili odgovarajući port).
+
+---
+
+## 11. Commit-ovi i Dnevnici Izmena (CHANGELOG)
+
+- **Razdvojeni commit-ovi**: Izmene baze (`db/**`) i izmene koda **nikada** ne idu u isti commit. Ako postoje obe, prvo se commit-uje baza, pa kod.
+- **`CHANGELOG.md`**: Dnevnik izmena koda aplikacije. Svaki commit koji menja `*.html`, `*.css`, `*.js`, `manifest.json` ili `assets/` dodaje novu verziju.
+- **`CHANGELOG_DB.md`**: Dnevnik izmena rečnika. Svaki commit koji menja `db/**` dodaje novu verziju sa linkovima `(Ime)[id]` ka novim i izmenjenim unosima.
+- **Format** (strogo, aplikacija ga parsira i prikazuje na dugmetu „📜 Izmene”):
+  ```markdown
+  ## [1.3.0] - 2026-12-04
+  - Kratka rečenica o izmeni.
+  ```
+  Najnovija verzija je na vrhu. Samo `- ` stavke, bez podnaslova i ugnježdenih lista.
+- **Verzionisanje koda**: MAJOR = velika prerada, MINOR = nova funkcija, PATCH = ispravka.
+- **Verzionisanje rečnika**: MAJOR = nova baza ili promena šeme, MINOR = novi unosi, PATCH = samo ispravke postojećih.
+- **Provera**: Git hook `.githooks/pre-commit` odbija commit koji meša grupe ili nema novi unos u odgovarajućem CHANGELOG-u. Aktivacija (jednom po klonu): `git config core.hooksPath .githooks`.
+- **Claude**: Za commit i push koristi skill `commit-push`.

@@ -27,6 +27,7 @@
             <button id="trees-btn" class="nav-btn random-btn" type="button" data-action="tree" data-entity-id="all">🌳 Porodična Stabla</button>
             <button id="quiz-btn" class="nav-btn random-btn" type="button" data-action="quiz" data-entity-id="menu">🎯 Kviz</button>
             <button id="maps-btn" class="nav-btn random-btn" type="button" data-action="map" data-entity-id="default">🗺️ Mape</button>
+            <button id="log-btn" class="nav-btn random-btn" type="button" data-action="log" data-entity-id="app">📜 Izmene</button>
           </div>
         </div>
       </header>
@@ -208,6 +209,18 @@
             <button id="close-quiz-btn" class="close-btn" title="Povratak na početak" aria-label="Zatvori kviz">&times;</button>
           </div>
           <div id="quiz-body" class="quiz-body"></div>
+        </section>
+
+        <section id="changelog-view" class="changelog-view" aria-labelledby="changelog-title" hidden>
+          <div class="card-header">
+            <div class="title-group">
+              <span class="panel-eyebrow">Dnevnik izmena</span>
+              <h2 id="changelog-title" class="char-name">Izmene po verzijama</h2>
+            </div>
+            <button id="close-changelog-btn" class="close-btn" type="button" title="Povratak na početak" aria-label="Zatvori dnevnik izmena">&times;</button>
+          </div>
+          <div id="changelog-tabs" class="changelog-tabs" role="tablist" aria-label="Vrsta izmena"></div>
+          <div id="changelog-body" class="changelog-body"></div>
         </section>
 
         <section id="map-view" class="map-view" aria-labelledby="map-title" hidden>

@@ -1,0 +1,38 @@
+#!/bin/sh
+
+APP_CHANGELOG="CHANGELOG.md"
+DB_CHANGELOG="CHANGELOG_DB.md"
+
+staged=$(git diff --cached --name-only --diff-filter=ACMRD)
+[ -z "$staged" ] && exit 0
+
+db_files=$(printf '%s\n' "$staged" | grep -E '^db/')
+code_files=$(printf '%s\n' "$staged" | grep -vE "^db/|^${DB_CHANGELOG}\$")
+app_files=$(printf '%s\n' "$staged" | grep -E '\.(html|css|js)$|^manifest\.json$|^assets/' | grep -vE '^(db|tools|\.githooks|\.claude|\.github)/')
+
+fail() {
+  printf '\n\033[31m✖ pre-commit:\033[0m %s\n\n' "$1" >&2
+  printf 'Zaobilaženje (samo ako je neophodno): git commit --no-verify\n\n' >&2
+  exit 1
+}
+
+has_new_entry() {
+  printf '%s\n' "$staged" | grep -qx "$1" || return 1
+  git diff --cached -U0 -- "$1" | grep -qE '^\+(## \[|[[:space:]]*- )'
+}
+
+if [ -n "$db_files" ] && [ -n "$code_files" ]; then
+  fail "Izmene baze (db/) i koda su u istom commit-u. Podeli ih u dva commit-a.
+  Baza:  $(printf '%s ' $db_files)
+  Kod:   $(printf '%s ' $code_files)"
+fi
+
+if [ -n "$db_files" ] && ! has_new_entry "$DB_CHANGELOG"; then
+  fail "Izmenjena je baza (db/), ali $DB_CHANGELOG nema novi unos."
+fi
+
+if [ -n "$app_files" ] && ! has_new_entry "$APP_CHANGELOG"; then
+  fail "Izmenjen je kod aplikacije, ali $APP_CHANGELOG nema novi unos."
+fi
+
+exit 0

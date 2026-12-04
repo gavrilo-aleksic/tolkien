@@ -10,6 +10,8 @@ const PRECACHE_URLS = [
   './icon-192.png',
   './icon-512.png',
   './apple-touch-icon.png',
+  './CHANGELOG.md',
+  './CHANGELOG_DB.md',
   './db/characters.json',
   './db/locations.json',
   './db/races.json',

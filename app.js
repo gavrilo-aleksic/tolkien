@@ -44,6 +44,11 @@
   const TREES_SOURCE = './db/family_trees.json';
   const TREE_INDEX_ID = 'all';
   const MAPS_SOURCE = './db/maps.json';
+  const CHANGELOG_SOURCES = {
+    app: { url: './CHANGELOG.md', label: '💻 Aplikacija' },
+    db: { url: './CHANGELOG_DB.md', label: '📚 Rečnik' }
+  };
+  const DEFAULT_CHANGELOG_ID = 'app';
   const MAP_ZOOM = { min: 1, max: 4, wheelStep: 0.15, buttonStep: 0.5, focus: 2 };
   const MAP_DRAG_THRESHOLD = 5;
   const MAP_POPOVER_TEXT_LIMIT = 180;
@@ -379,6 +384,47 @@
     }
   }
 
+  class ChangelogRepository {
+    constructor() {
+      this.logs = new Map();
+    }
+
+    async fetchLogs(sources) {
+      const results = await Promise.allSettled(Object.entries(sources).map(async ([id, { url }]) => {
+        const response = await fetch(url);
+        if (!response.ok) {
+          throw new Error(`Neuspešno učitavanje dnevnika izmena ${url}: ${response.status}`);
+        }
+        this.logs.set(id, ChangelogRepository.parse(await response.text()));
+      }));
+      const failure = results.find(result => result.status === 'rejected');
+      if (failure) throw failure.reason;
+    }
+
+    getById(id) {
+      return this.logs.get(id) || [];
+    }
+
+    getLatestVersion(id) {
+      const [latest] = this.getById(id);
+      return latest ? latest.version : null;
+    }
+
+    static parse(markdown) {
+      const entries = [];
+      markdown.split(/\r?\n/).forEach(line => {
+        const heading = line.match(/^##\s+\[([^\]]+)\](?:\s+-\s+(.+))?/);
+        if (heading) {
+          entries.push({ version: heading[1].trim(), date: (heading[2] || '').trim(), items: [] });
+          return;
+        }
+        const item = line.match(/^\s*[-*]\s+(.+)/);
+        if (item && entries.length) entries[entries.length - 1].items.push(item[1].trim());
+      });
+      return entries;
+    }
+  }
+
   // =========================================================================
   // 4. ROUTER (Sinhronizacija URLSearchParams za Back/Forward istoriju)
   // =========================================================================
@@ -398,17 +444,19 @@
         inspectId: params.get('inspect') || null,
         quiz: params.get('quiz') === '1',
         mapId: params.get('map') || null,
-        pinId: params.get('pin') || null
+        pinId: params.get('pin') || null,
+        logId: params.get('log') || null
       };
     }
 
-    navigate({ charId = null, treeId = null, inspectId = null, quiz = false, mapId = null, pinId = null } = {}, pushHistory = true) {
+    navigate({ charId = null, treeId = null, inspectId = null, quiz = false, mapId = null, pinId = null, logId = null } = {}, pushHistory = true) {
       const params = new URLSearchParams();
       if (charId) params.set('char', charId);
       if (treeId) params.set('tree', treeId);
       if (quiz) params.set('quiz', '1');
       if (mapId) params.set('map', mapId);
       if (mapId && pinId) params.set('pin', pinId);
+      if (logId) params.set('log', logId);
       if (inspectId) params.set('inspect', inspectId);
 
       const search = params.toString() ? '?' + params.toString() : '';
@@ -416,13 +464,13 @@
 
       if (pushHistory) {
         if (window.location.search !== search) {
-          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId }, '', url);
+          window.history.pushState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId, log: logId }, '', url);
         }
       } else {
-        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId }, '', url);
+        window.history.replaceState({ char: charId, tree: treeId, inspect: inspectId, quiz, map: mapId, pin: pinId, log: logId }, '', url);
       }
 
-      this.onRouteChange({ charId, treeId, inspectId, quiz, mapId, pinId });
+      this.onRouteChange({ charId, treeId, inspectId, quiz, mapId, pinId, logId });
     }
   }
 
@@ -501,6 +549,11 @@
         quizBody: document.getElementById('quiz-body'),
         closeQuizBtn: document.getElementById('close-quiz-btn'),
 
+        changelogView: document.getElementById('changelog-view'),
+        changelogTabs: document.getElementById('changelog-tabs'),
+        changelogBody: document.getElementById('changelog-body'),
+        closeChangelogBtn: document.getElementById('close-changelog-btn'),
+
         charDescription: document.getElementById('char-description'),
         mapsBtn: document.getElementById('maps-btn'),
         prevCharBtn: document.getElementById('prev-char-btn'),
@@ -551,6 +604,45 @@
 
     hideQuizView() {
       this.dom.quizView.hidden = true;
+    }
+
+    renderChangelogTabs(sources, changelogRepo) {
+      this.dom.changelogTabs.innerHTML = Object.entries(sources).map(([id, { label }]) => {
+        const version = changelogRepo.getLatestVersion(id);
+        return `
+          <button type="button" class="changelog-tab" role="tab" data-action="log" data-entity-id="${TextParser.escapeHTML(id)}">
+            ${TextParser.escapeHTML(label)}${version ? ` <span class="changelog-tab-version">v${TextParser.escapeHTML(version)}</span>` : ''}
+          </button>`;
+      }).join('');
+    }
+
+    showChangelogView(logId, entries) {
+      this.dom.emptyState.hidden = true;
+      this.dom.characterCard.hidden = true;
+      this.dom.changelogView.hidden = false;
+      this.dom.changelogTabs.querySelectorAll('.changelog-tab').forEach(tab => {
+        const isActive = tab.dataset.entityId === logId;
+        tab.classList.toggle('active', isActive);
+        tab.setAttribute('aria-selected', String(isActive));
+      });
+      if (!entries.length) {
+        this.dom.changelogBody.innerHTML = '<p class="tree-description">Dnevnik izmena još uvek nema unosa.</p>';
+        return;
+      }
+      this.dom.changelogBody.innerHTML = entries.map(entry => `
+        <article class="changelog-entry">
+          <header class="changelog-entry-header">
+            <span class="changelog-version">v${TextParser.escapeHTML(entry.version)}</span>
+            ${entry.date ? `<time class="changelog-date" datetime="${TextParser.escapeHTML(entry.date)}">${TextParser.escapeHTML(entry.date)}</time>` : ''}
+          </header>
+          <ul class="changelog-items">
+            ${entry.items.map(item => `<li>${TextParser.linkify(item, null)}</li>`).join('')}
+          </ul>
+        </article>`).join('');
+    }
+
+    hideChangelogView() {
+      this.dom.changelogView.hidden = true;
     }
 
     showMapView() {
@@ -1399,6 +1491,7 @@
       this.repo = new EntityRepository();
       this.treeRepo = new FamilyTreeRepository();
       this.mapRepo = new MapRepository();
+      this.changelogRepo = new ChangelogRepository();
       this.view = new View();
       this.mapView = new MapView();
       this.cardMiniMap = new LocationMiniMap(document.getElementById('char-minimap'), id => this.openInspector(id));
@@ -1411,10 +1504,11 @@
     }
 
     async start() {
-      const [entitiesResult, treesResult, mapsResult] = await Promise.allSettled([
+      const [entitiesResult, treesResult, mapsResult, changelogResult] = await Promise.allSettled([
         this.repo.fetchEntities(DATA_SOURCES),
         this.treeRepo.fetchTrees(TREES_SOURCE),
-        this.mapRepo.fetchMaps(MAPS_SOURCE)
+        this.mapRepo.fetchMaps(MAPS_SOURCE),
+        this.changelogRepo.fetchLogs(CHANGELOG_SOURCES)
       ]);
       if (entitiesResult.status === 'rejected') {
         console.error('Greška pri učitavanju karaktera:', entitiesResult.reason);
@@ -1426,6 +1520,10 @@
       if (mapsResult.status === 'rejected') {
         console.error('Greška pri učitavanju mapa:', mapsResult.reason);
       }
+      if (changelogResult.status === 'rejected') {
+        console.error('Greška pri učitavanju dnevnika izmena:', changelogResult.reason);
+      }
+      this.view.renderChangelogTabs(CHANGELOG_SOURCES, this.changelogRepo);
       this.mapView.renderSelector(this.mapRepo.maps);
       this.view.dom.mapsBtn.hidden = this.mapRepo.maps.length === 0;
       this.view.renderMapCards(this.mapRepo.maps);
@@ -1461,13 +1559,15 @@
       this.view.renderHistory(validIds, this.repo);
     }
 
-    onRouteChanged({ charId, treeId, inspectId, quiz, mapId, pinId }) {
+    onRouteChanged({ charId, treeId, inspectId, quiz, mapId, pinId, logId }) {
       const mainChar = charId ? this.repo.getById(charId) : null;
-      const map = !mainChar && !treeId && !quiz && mapId ? this.mapRepo.resolve(mapId) : null;
+      const changelogId = !mainChar && !treeId && !quiz && logId ? this.resolveChangelogId(logId) : null;
+      const map = !mainChar && !treeId && !quiz && !changelogId && mapId ? this.mapRepo.resolve(mapId) : null;
       this.view.renderMainCard(mainChar, this.repo);
       this.view.renderDocumentTitle(mainChar);
       this.renderMiniMap(this.cardMiniMap, mainChar);
       if (!map) this.mapView.hide();
+      if (!changelogId) this.view.hideChangelogView();
 
       if (mainChar) {
         this.view.hideTreeView();
@@ -1485,6 +1585,11 @@
         this.view.showQuizView();
         this.quiz.show();
         this.view.renderDocumentTitle({ name: 'Kviz' });
+      } else if (changelogId) {
+        this.view.hideTreeView();
+        this.view.hideQuizView();
+        this.view.showChangelogView(changelogId, this.changelogRepo.getById(changelogId));
+        this.view.renderDocumentTitle({ name: 'Dnevnik izmena' });
       } else if (map) {
         this.view.hideTreeView();
         this.view.hideQuizView();
@@ -1525,6 +1630,14 @@
 
     openQuiz() {
       this.router.navigate({ quiz: true }, true);
+    }
+
+    resolveChangelogId(logId) {
+      return CHANGELOG_SOURCES[logId] ? logId : DEFAULT_CHANGELOG_ID;
+    }
+
+    openChangelog(logId) {
+      this.router.navigate({ logId: this.resolveChangelogId(logId) }, true);
     }
 
     getMappable(entity) {
@@ -1587,6 +1700,7 @@
       else if (action === 'tree') this.openTree(entityId);
       else if (action === 'quiz') this.openQuiz();
       else if (action === 'map') this.openMap(entityId);
+      else if (action === 'log') this.openChangelog(entityId);
     }
 
     bindTreePanning() {
@@ -1668,6 +1782,10 @@
       });
 
       this.view.dom.closeQuizBtn.addEventListener('click', () => {
+        this.router.navigate({}, true);
+      });
+
+      this.view.dom.closeChangelogBtn.addEventListener('click', () => {
         this.router.navigate({}, true);
       });
 

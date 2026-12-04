@@ -1214,6 +1214,98 @@ body {
   gap: 10px;
 }
 
+/* ================= DNEVNIK IZMENA ================= */
+.changelog-view {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 16px 16px 14px 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  animation: fadeIn 0.2s ease-out;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.changelog-view .title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.changelog-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.changelog-tab {
+  flex: 1;
+  min-height: 44px;
+  padding: 8px 12px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.changelog-tab:hover,
+.changelog-tab:focus-visible {
+  border-color: var(--gold);
+  background-color: var(--bg-hover);
+}
+
+.changelog-tab.active {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.changelog-tab-version {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.changelog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.changelog-entry {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+}
+
+.changelog-entry-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.changelog-version {
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.changelog-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.changelog-items {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
 .quiz-menu {
   display: flex;
   flex-direction: column;
