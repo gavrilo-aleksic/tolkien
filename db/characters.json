@@ -1342,7 +1342,7 @@
     "children": [
       "earendil"
     ],
-    "description": "Tuor, sin (Huora)[huor] i (Rijane)[rijana], bio je jedan od najvećih smrtnih junaka Prvog doba. Odrastao je među Sivim Vilovnjacima pod starateljstvom (Anaela)[anael], a nakon godina sužanjstva i odmetništva, izabrao ga je Vala (Ulmo)[ulmo] za svog ličnog glasnika. Ulmo ga je poslao u skriveni grad (Gondolin)[gondolin] da upozori kralja (Turgona)[turgon] na neizbežnu propast. U Gondolinu je zadobio kraljevo poštovanje i ljubav njegove kćeri (Idrile)[idril] Kelebrindal. Njihov brak bio je drugi savez Ljudi i Vilovnjaka, iz kojeg se rodio (Earendil)[earendil] Moreplovac. Za vreme Pada Gondolina borio se junački i spasao mnoge izbeglice kroz tajni prolaz. Na kraju je sa Idrilom otplovio na Zapad, gde mu je jedinom među Ljudima udeljena sudbina Prvorođenih Vilovnjaka."
+    "description": "Tuor, sin (Huora)[huor] i (Rijane)[rijana], bio je jedan od najvećih smrtnih junaka Prvog doba. Odrastao je među Sivim Vilovnjacima pod starateljstvom (Anaela)[anael], a nakon godina sužanjstva i odmetništva, izabrao ga je Vala (Ulmo)[ulmo] za svog ličnog glasnika. Uz pomoć vernog vilovnjačkog moreplovca (Voronvea)[voronve] kao vodiča, stigao je u skriveni grad (Gondolin)[gondolin] da upozori kralja (Turgona)[turgon] na neizbežnu propast. U Gondolinu je zadobio kraljevo poštovanje i ljubav njegove kćeri (Idrile)[idril] Kelebrindal. Njihov brak bio je drugi savez Ljudi i Vilovnjaka, iz kojeg se rodio (Earendil)[earendil] Moreplovac. Za vreme Pada Gondolina borio se junački i spasao mnoge izbeglice kroz tajni prolaz. Na kraju je sa Idrilom otplovio na Zapad, gde mu je jedinom među Ljudima udeljena sudbina Prvorođenih Vilovnjaka."
   },
   {
     "id": "earendil",
@@ -1814,6 +1814,47 @@
     "description": "Glorfindel je bio plemić Gondolina i vođa Kuće Zlatnog Cveta, slavan po junaštvu i zlatnoj kosi. Prilikom Pada Gondolina, pokrivao je odstupnicu izbeglicama koje su predvodili (Tuor)[tuor] i (Idril)[idril] kroz klanac Kirith Toronath. Tamo se sukobio sa Balrogom u legendarnom dvoboju na litici i pobedio neman, ali je zajedno sa njom pao u ponor. Zbog njegove nesebične žrtve, Valari su mu povratili telo u Amanu i poslali ga nazad u Srednju zemlju u Drugom dobu. U Trećem dobu služio je (Elrondu)[elrond] u Rivendelu i spasao (Froda)[frodo] od Crnih Jahača na gazu Bruinena.",
     "warnings": [
       "Tolkin je u kasnijim esejima potvrdio da je Glorfindel iz Gondolina i Glorfindel iz Rivendela jedna te ista ličnost koja je reinkarnirana u Valinoru i poslata nazad u Srednju zemlju."
+    ]
+  },
+  {
+    "id": "aranve",
+    "name": "Aranve",
+    "name_original": "Aranwë",
+    "aliases": [
+      "Aranwë",
+      "Aranve od Gondolina"
+    ],
+    "race": "Vilovnjak (Noldor)",
+    "house": "Kuća Fingolfinova / Gondolin",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "voronve"
+    ],
+    "description": "Aranve je bio plemić Noldora iz Kuće Kraljeve u skrivenom gradu (Gondolinu)[gondolin] i odani podanik kralja (Turgona)[turgon]. Oženio se vilovnjakinjom iz naroda Falatrima sa obala Falasa pod (Kirdanom)[kirdan], povezujući lozu noldorskih prognanika sa sivim Vilovnjacima Telerijima. Iz tog braka rođen je njegov sin (Voronve)[voronve], koji je postao slavni moreplovac i odani vodič smrtnika (Tuora)[tuor]. Živeo je u Gondolinu sve do njegovog pada."
+  },
+  {
+    "id": "voronve",
+    "name": "Voronve",
+    "name_original": "Voronwë Aranwion",
+    "aliases": [
+      "Voronwë",
+      "Voronve Nepokolebljivi",
+      "Vodič Tuorov",
+      "Moreplovac iz Gondolina"
+    ],
+    "race": "Vilovnjak (Noldor)",
+    "house": "Kuća Fingolfinova / Gondolin",
+    "gender": "muški",
+    "father": "aranve",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Voronve, sin (Aranvea)[aranve], bio je plemeniti Vilovnjak iz (Gondolina)[gondolin] i vešt pomorac. Nakon katastrofalne Bitke Nebrojenih Suza, kralj (Turgon)[turgon] ga je poslao na jednom od sedam brodova ka Zapadu u nadi da će dopreti do (Valinora)[valinor] i izmoliti pomoć Valara. Njegov brod je nakon sedam godina uzaludnog lutanja potonuo u oluji na obalama Nevrasta, a Voronve je bio jedini preživeli mornar koga su talasi Gospodara voda (Ulma)[ulmo] izbacili na žal kraj Vinjamara. Tamo je susreo smrtnog junaka (Tuora)[tuor], kome se lično obznanio Ulmo i poverio mu sudbonosnu poruku za kralja Gondolina. Pokazavši nepokolebljivu odanost, po čemu je i nosio ime, Voronve je pristao da bude Tuorov verni vodič kroz opasne zimske pustare i neprijateljske zasede, uspešno ga dovevši kroz Sedam Dveri u skriveni grad. Za vreme Pada Gondolina borio se uz Tuora, a potom pomogao izbeglicama u bekstvu ka (Ušću Siriona)[usce_siriona]. Prema nekim predanjima, kasnije je na brodu Earembar otplovio na Zapad zajedno sa Tuorom i (Idrilom)[idril].",
+    "warnings": [
+      "U Nedovršenim pričama detaljno je opisano Voronveovo i Tuorovo putovanje kroz Belerijand. Prema jednoj verziji, Voronve je bio jedini Vilovnjak koji je otplovio sa Tuorom i Idrilom na Zapad, dok po drugim izvorima njegova konačna sudbina ostaje neutvrđena."
     ]
   },
   {

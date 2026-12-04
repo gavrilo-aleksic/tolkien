@@ -18,8 +18,8 @@
     "description": "Arda je celokupan materijalni svet koji su stvorili (Eru Iluvatar)[eru_iluvatar] i (Ainuri)[ainuri] kroz Veliku Muziku. U njenom središtu nalaze se kontinenti Aman na zapadu i Srednja zemlja na istoku, razdvojeni Velikim Morem Belegaerom. Tokom Prvog doba, pre potapanja Belerijanda i promene oblika sveta, Arda je bila ravna ploča pod zvezdanim svodom. Njen zakoniti namesnik i kralj po Eruovoj volji je Vala (Manve)[manwe], mada je (Melkor)[melkor] vekovima polagao pravo na gospodstvo nad njom, unoseći kvarenje u samu njenu materiju.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 50.0,
-      "y": 50.0
+      "x": 50,
+      "y": 50
     }
   },
   {
@@ -55,7 +55,7 @@
     "description": "Valinor je blagoslovena postojbina (Valara)[valari] i (Majara)[majari] na zapadnom kontinentu Amanu, iza moćnih planina Pelori. To je zemlja večnog mira, lepote i svetlosti, gde smrtna bića ne stare niti išta vene. U njemu su cvetala (Dva Drveta Valinora)[dva_drveta] pre nego što ih je uništio (Melkor)[melkor]. Nakon pobune Noldora i Rodoubijanja u (Alkvalondeu)[alkvalonde], Valinor je bio ograđen Začaranim morima sve dok (Earendil)[earendil] nije doneo (Silmaril)[silmarili] i izmolio pomoć. Prilikom Potapanja Numenora, Valinor je zauvek uklonjen iz krugova sveta i dostupan je samo vilovnjačkim belim lađama.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 42.0,
+      "x": 42,
       "y": 51.9
     }
   },
@@ -80,7 +80,7 @@
     "description": "Tanikvetil (Večni Sneg) je najviša planina na (Ardi)[arda], smeštena u lancu Pelori na istočnoj obali Amana. Na njenom zavejanom vrhu stoje dvorovi Uzvišenog Kralja (Manvea)[manwe] i kraljice (Varde)[varda], odakle njihov pogled dopire preko čitavog okeana do najudaljenijih krajeva Srednje zemlje. Podno planine živeo je vilovnjački kralj (Ingve)[ingve] sa svojim narodom (Vanjarima)[vanjari]. Orao Torondor i njegove ptice gnezdili su se na njenim liticama.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 65.0,
+      "x": 65,
       "y": 44.8
     }
   },
@@ -103,7 +103,7 @@
     "description": "Alkvalonde (Luka Labudova) jeste prestonica i glavna luka (Telerija)[teleri] u Zalivu Eldamar na obalama Amana. Grad je sagrađen od belog mermera i bisera koje su Teleri vadili iz mora, sa lučnim kamenim ulazom u obliku džinovskog labuda. Tamo su Teleri gradili svoje čuvene bele lađe uz pomoć Maje (Osea)[ose]. Alkvalonde je bio poprište Prvog Rodoubijanja, kada su (Feanor)[feanor] i pobunjeni Noldori mačem napali nenaoružane Telere kako bi oteli njihove brodove radi progona (Melkora)[melkor].",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 68.0,
+      "x": 68,
       "y": 47.5
     }
   },
@@ -128,7 +128,7 @@
     "description": "Tirion je drevni prestoni grad Noldora u Amanu, podignut na zelenom brdu Tuni usred klanca Kalakirija (Prolaza Svetlosti). Zidovi i terase Tiriona blistali su od belog kamena, a na njegovom najvišem trgu stajala je Ingveova kula Mindon Eldalijeva sa srebrnom svetiljkom koja je obasjavala more. Na trgu je raslo i Beli Drvo Galation, koje je (Javana)[javana] načinila po uzoru na Telperion. Iz Tiriona je (Feanor)[feanor] poveo Noldore u pobunu i egzodus nakon ubistva kralja (Finvea)[finve].",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 60.0,
+      "x": 60,
       "y": 47.5
     }
   },
@@ -150,8 +150,8 @@
     "description": "Forminos (Severna Tvrđava) bio je utvrđeni dvor i riznica koju je (Feanor)[feanor] sagradio na severu Valinora nakon što je proteran iz Tiriona na dvanaest godina zbog potezanja mača na brata (Fingolfina)[fingolfin]. Sa Feanorom se tamo povukao i njegov otac, kralj (Finve)[finve], kao i sedmorica njegovih sinova. U gvozdenim odajama Forminosa Feanor je čuvao tri (Silmarila)[silmarili] i nebrojene dragulje. Tvrđavu je napao (Melkor)[melkor] praćen (Ungolijantom)[ungolijant], ubio kralja Finvea na kapiji i opljačkao Silmarile, što je bio neposredni povod za pobunu Noldora.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 54.0,
-      "y": 15.0
+      "x": 54,
+      "y": 15
     }
   },
   {
@@ -197,7 +197,7 @@
     "description": "Dva Drveta Valinora — srebrni Telperion i zlatni Laurelin — bila su najuzvišenije delo Valijere (Javane)[javana], koja ih je pesmom izmamila iz zelenog brda Ezellohar uz suze (Nijene)[niena]. Njihova pulsirajuća svetlost obasjavala je čitav Valinor pre stvaranja Sunca i Meseca. (Feanor)[feanor] je uhvatio i zauvek sačuvao njihovu pomešanu svetlost u tri sveta dragulja (Silmarila)[silmarili]. Drveće su u savezu otrovali i uništili (Melkor)[melkor] i paukolika (Ungolijant)[ungolijant]. Od poslednjeg cveta Telperiona i ploda Laurelina Valari su načinili Mesec i Sunce.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 42.0,
+      "x": 42,
       "y": 47.5
     }
   },
@@ -258,7 +258,7 @@
     "description": "Dorijat (Zemlja Pojasa) bilo je tajno i zaštićeno šumsko kraljevstvo (Sindara)[sindari] u središtu Belerijanda, kojim su vladali kralj Elu (Tingol)[tingol] i Maja (Melijana)[melijana]. Kraljevstvo su činile prostrane bukove šume Neldoret i Region, zaštićene 'Melijaninim Pojasom' — neprobojnom magijskom mrežom kroz koju nijedno biće nije moglo proći protiv kraljeve volje. Prestonica je bila podzemna palata (Menegrot)[menegrot]. Uništen je u Drugom Rodoubijanju kada su Feanorovi sinovi napali kralja (Diora)[dior] radi Silmarila.",
     "coordinates": {
       "map_id": "map_beleriand",
-      "x": 50.0,
+      "x": 50,
       "y": 53.8
     }
   },
@@ -308,7 +308,8 @@
       "meglin",
       "glorfindel",
       "aredela",
-      "earendil"
+      "earendil",
+      "voronve"
     ],
     "description": "Gondolin je bio skriveni vilovnjački grad Noldora koga je podigao kralj (Turgon)[turgon] u tajnoj dolini Tumladen, opasanoj neprobojnim Okružujućim planinama. Grad je građen po uzoru na Tirion u Valinoru, sa sedam utvrđenih kapija i visokim belim kulama. Ulaz u grad čuvali su orlovi (Manvea)[manwe]. Tamo su se venčali (Tuor)[tuor] i (Idril)[idril], i rođen je (Earendil)[earendil]. Grad je pao izdajom (Meglina)[meglin], kada ga je napala Morgotova vojska predvođena Balrozima i zmajevima.",
     "coordinates": {
@@ -543,7 +544,7 @@
     "coordinates": {
       "map_id": "map_beleriand",
       "x": 39.6,
-      "y": 69.0
+      "y": 69
     }
   },
   {
@@ -592,7 +593,7 @@
     "coordinates": {
       "map_id": "map_beleriand",
       "x": 73.9,
-      "y": 61.0
+      "y": 61
     }
   },
   {
@@ -756,7 +757,7 @@
     "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj Ar-Farazon pokušao je da napadne Valinor, zbog čega je Iluvatar potopio Numenor pod more.",
     "coordinates": {
       "map_id": "map_numenor",
-      "x": 50.0,
+      "x": 50,
       "y": 48.1
     }
   },
@@ -779,7 +780,7 @@
     "description": "Armenelos (Grad Kraljeva) bila je prestonica Numenora, smeštena u podnožju planine Meneltarma. U njemu su se nalazili kraljevski dvorac, visoka kula i Beli Drvo Nimlet. Krajem Drugog doba Sauron je ubedio kralja da poseče Nimlet i sagradi hram u kome su prinošene ljudske žrtve Morgotu pre samog potapanja ostrva.",
     "coordinates": {
       "map_id": "map_numenor",
-      "x": 58.0,
+      "x": 58,
       "y": 56.2
     }
   },
@@ -798,7 +799,7 @@
     "description": "Meneltarma (Nebeski Stub) bila je visoka, sveta planina u samom središtu Numenora sa čijeg se zaravnjenog vrha po vedrom danu mogla nazreti svetlost Amana. Na vrhu nije bilo građevina niti je bilo dozvoljeno oružje; tamo je kralj Numenora tri puta godišnje u tišini prinosio molitve (Eruu Iluvataru)[eru_iluvatar].",
     "coordinates": {
       "map_id": "map_numenor",
-      "x": 50.0,
+      "x": 50,
       "y": 51.2
     }
   },
@@ -822,7 +823,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 37.9,
-      "y": 39.0
+      "y": 39
     }
   },
   {
@@ -896,7 +897,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 45.4,
-      "y": 41.0
+      "y": 41
     }
   },
   {
@@ -964,7 +965,7 @@
     "description": "Planina Usuda (Orodruin ili Amon Amart) bio je aktivni vulkan u srcu Mordora gde je (Sauron)[mairon_sauron] u Prvim Danima Drugog doba iskovao Jedinstveni Prsten u vatri Sammath Naur (Pukotina Usuda). Vatra ovog vulkana bila je jedino mesto na svetu gde je Prsten mogao biti uništen, što su na kraju Trećeg doba postigli (Frodo Bagins)[frodo] i (Sem Gemdži)[sem], uz presudnu ulogu (Goluma)[golum].",
     "coordinates": {
       "map_id": "map_middle_earth",
-      "x": 75.0,
+      "x": 75,
       "y": 65.7
     }
   },
@@ -992,7 +993,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 59.6,
-      "y": 70.0
+      "y": 70
     }
   },
   {
@@ -1015,7 +1016,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 67.9,
-      "y": 70.0
+      "y": 70
     }
   },
   {
@@ -1040,7 +1041,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 63.2,
-      "y": 70.0
+      "y": 70
     }
   },
   {
@@ -1130,7 +1131,7 @@
     "description": "Fangorn je bila prastara, gusta šuma na istočnim padinama Maglenih planina, preostali deo nepreglednih prašuma koje su nekada pokrivale čitavu Srednju zemlju. Bila je dom (Enta)[enti], Pastira Drveća pod vođstvom najstarijeg Enta (Drvobrada)[drvobrad]. U njoj su se sklonili hobiti (Meri)[meri] i (Pipin)[pipin], pokrenuvši Buđenje Enta protiv Izengarda.",
     "coordinates": {
       "map_id": "map_middle_earth",
-      "x": 50.0,
+      "x": 50,
       "y": 51.9
     }
   },
@@ -1390,7 +1391,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 68.2,
-      "y": 61.0
+      "y": 61
     }
   },
   {
@@ -1486,7 +1487,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 27.9,
-      "y": 20.0
+      "y": 20
     }
   },
   {
@@ -1550,7 +1551,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 60.4,
-      "y": 71.0
+      "y": 71
     }
   },
   {
@@ -1617,7 +1618,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 26.1,
-      "y": 30.0
+      "y": 30
     }
   },
   {
@@ -1659,7 +1660,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 78.6,
-      "y": 19.0
+      "y": 19
     }
   },
   {
@@ -1678,7 +1679,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 57.5,
-      "y": 59.0
+      "y": 59
     }
   },
   {
@@ -1736,7 +1737,7 @@
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 56.1,
-      "y": 51.0
+      "y": 51
     }
   },
   {
@@ -1754,7 +1755,7 @@
     "description": "Maglene planine (na sindarinskom Hithaeglir) bile su ogroman, neprohodan planinski venac koji se pružao u dužini od preko devet stotina milja od hladnog severa do Gazova Izena na jugu. Podigao ih je još u Prvom dobu (Melkor)[melkor] kako bi omeo jahanje lovca (Oromea)[orome] i sprečio marš Eldara ka Zapadu. U njihovim dubinama nalazilo se najveće patuljačko carstvo (Morija)[morija], skriveno utočište (Rivendel)[rivendel] na zapadnim liticama, kao i brojne pećine orka i goblina. Kroz planinske prevoje družina (Froda)[frodo] i Gandalfa pokušala je prelazak preko surovog Crvenog roga pre nego što su se spustili u podzemlje Kazad-duma.",
     "coordinates": {
       "map_id": "map_middle_earth",
-      "x": 45.0,
+      "x": 45,
       "y": 32.4
     }
   },
@@ -1854,7 +1855,7 @@
     "description": "Ezellohar, poznat i kao Corollairë, bio je blagi, obli zeleni breg smešten izvan zapadnih kapija zlatnog grada Valimara u (Valinoru)[valinor]. Na tom posvećenom tlu sela je Valijera (Javana)[javana] i pevala drevne pesme moći, dok je (Nijena)[niena] zalivala tlo svojim suzama, izmamivši iz zemlje svetlost (Dva Drveta Valinora)[dva_drveta] — srebrni Telperion i zlatni Laurelin. Breg je bio središte svekolike svetlosti i blagoslova Amana tokom Doba Drveća. Na Ezellohar su se pod velom crne magle prikrali (Melkor)[melkor] i paukolika neman (Ungolijant)[ungolijant], koja je probila koru Drveća, isisala njihove sokove i zauvek ih usmrtila svojim otrovom.",
     "coordinates": {
       "map_id": "map_aman",
-      "x": 42.0,
+      "x": 42,
       "y": 47.5
     }
   }
