@@ -1858,5 +1858,48 @@
       "x": 42,
       "y": 47.5
     }
+  },
+  {
+    "id": "ivrin",
+    "name": "Izvori Ivrina",
+    "name_original": "Eithel Ivrin (Pools of Ivrin)",
+    "aliases": [
+      "Eithel Ivrin",
+      "Bazeni Ivrina",
+      "Jezero Ivrin",
+      "Vrela Ivrina",
+      "Pools of Ivrin"
+    ],
+    "type": "Znamenitost",
+    "region": "Belerijand",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Izvori Ivrina (Eithel Ivrin), poznati i kao Bazeni ili Jezero Ivrin, bila su sveta vrela i kristalna jezerca podno južnih padina planina Ered Vetrin, iz kojih je nastajala reka Narog. Ova vrela bila su pod trajnim blagoslovom Gospodara voda (Ulma)[ulmo], a njihove penušave vode imale su moć isceljenja telesnih i duševnih rana. Tamo je vilovnjak Gvindor doveo rastrojenog (Turina)[turin] nakon pogibije (Belega)[beleg], gde se Turin napio lekovite vode i povratio razum. Kasnije je zmaj (Glaurung)[glaurung] na pohodu ka (Nargotrondu)[nargotrond] zatrovao izvore svojim smrtonosnim dahom i pretvorio cvetne obale u beživotnu, smrznutu pustoš. Kada su tuda prolazili (Tuor)[tuor] i njegov vodič (Voronve)[voronve] na putu ka (Gondolinu)[gondolin], zatekli su opustošene bazene, kraj kojih su u snežnoj tmini spazili mračnog jahača sa crnim mačem ne sluteći da je to sam Turin.",
+    "coordinates": {
+      "map_id": "map_beleriand",
+      "x": 26.5,
+      "y": 42
+    }
+  },
+  {
+    "id": "nuat",
+    "name": "Šuma Nuat",
+    "name_original": "Woods of Nûath",
+    "aliases": [
+      "Nuat",
+      "Šuma Nûath",
+      "Woods of Nûath",
+      "Forest of Nûath"
+    ],
+    "type": "Šuma",
+    "region": "Belerijand",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Šuma Nuat (Woods of Nûath) bila je drevna i prostrana šuma u zapadnom Belerijandu, koja se pružala zapadno od gornjeg toka reke Narog i (Izvora Ivrina)[ivrin], prema izvorima reke Nening i obalama (Falasa)[falas]. Ležala je podno južnih ogranaka planina Ered Vetrin. Kroz njene zavejane i opustele proplanke prošli su (Tuor)[tuor] i (Voronve)[voronve] tokom svog teškog zimskog pohoda iz Nevrasta ka skrivenom gradu (Gondolinu)[gondolin]. U kasnijim godinama Prvog doba bila je poprište orkovskih kretanja nakon probijanja noldorskih severnih granica.",
+    "coordinates": {
+      "map_id": "map_beleriand",
+      "x": 22,
+      "y": 45
+    }
   }
 ]

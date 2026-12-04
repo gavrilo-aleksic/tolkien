@@ -2,6 +2,11 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.2.0] - 2026-12-04
+- Nove lokacije: (Izvori Ivrina)[ivrin], (Šuma Nuat)[nuat].
+- Dopunjeni opisi: (Turin)[turin], (Tuor)[tuor], (Voronve)[voronve].
+- Ispravljena terminologija: (Karantir)[karantir].
+
 ## [1.1.0] - 2026-12-04
 - Novi likovi: (Aranve)[aranve], (Voronve)[voronve].
 - Dopunjen opis: (Tuor)[tuor].
