@@ -1,0 +1,122 @@
+---
+name: novi-unos
+description: Dodavanje novog ili izmena postojećeg entiteta (lik, rasa, lokacija, predmet) u baze projekta Tolkin Indeks (db/*.json). Koristi pre svakog upisa u bazu, čak i za male ispravke.
+---
+
+# Novi unos ili izmena unosa
+
+Bazu NIKADA ne menjaš ručno i ne čitaš ceo JSON fajl. Čitaš preko `tools/query.mjs`, a upisuješ preko `tools/add.mjs`. Skript sam pravi recipročne veze, proverava duplikate, pokreće validator i poništava izmene ako validacija padne.
+
+Sve komande pokreći iz korena projekta: `/Users/gavriloaleksic/Documents/dev/tolkien/`.
+
+## Koraci
+
+### 1. Proveri da li entitet već postoji
+
+```bash
+node tools/query.mjs search "Turin"
+node tools/query.mjs search "Túrin Turambar"
+```
+
+Pretraži i po srpskom i po izvornom imenu. Isti entitet može postojati pod drugom transkripcijom ili kao alijas.
+
+- **Postoji?** Idi na korak 2 i koristi `--update`.
+- **Ne postoji?** Pravi novi unos.
+
+### 2. Pročitaj sve što ćeš menjati
+
+```bash
+node tools/query.mjs get turin hurin morvena
+```
+
+Pročitaj entitet i sve likove sa kojima ga povezuješ. Proveri da li roditelj ili supružnik već ima drugog supružnika ili drugu decu.
+
+### 3. Pronađi ID-jeve za linkove
+
+Za svaki entitet koji pominješ u opisu ili u poljima veza pokreni `search` i uzmi tačan `id`. Nikada ne pogađaj ID.
+
+- **ID ne postoji?** Link je dozvoljen samo ako taj entitet treba kasnije napraviti. Navedi ga u odgovoru kao predlog.
+
+### 4. Napiši unos i predaj ga skriptu
+
+```bash
+node tools/add.mjs characters <<'EOF'
+{
+  "id": "bergil",
+  "name": "Bergil",
+  "name_original": "Bergil",
+  "aliases": [],
+  "race": "Čovek (Gondorac)",
+  "house": null,
+  "gender": "muški",
+  "father": "beregond",
+  "mother": null,
+  "spouse": null,
+  "children": [],
+  "description": "Sin (Beregonda)[beregond], stražara Citadele u (Minas Tiritu)[minas_tirit]..."
+}
+EOF
+```
+
+- Prvi argument je baza: `characters`, `races`, `locations` ili `items`.
+- Uvek koristi `<<'EOF'` sa navodnicima, da ljuska ne bi menjala tekst.
+- Ovde skript sam dodaje `bergil` u `children` kod `beregond`.
+- Više unosa odjednom šalji kao JSON niz `[ {...}, {...} ]`.
+- Za proveru bez upisa dodaj `--dry-run`.
+
+**Izmena postojećeg unosa:** dodaj `--update` i pošalji `id` i samo polja koja menjaš. Poslato polje ZAMENJUJE staro, pa nizove (`aliases`, `children`, `rulers`...) šalji kompletne: stare vrednosti plus nove.
+
+```bash
+node tools/add.mjs locations --update <<'EOF'
+{ "id": "gondolin", "rulers": ["turgon", "novi_vladar"] }
+EOF
+```
+
+**Skript prijavi poklapanje imena?** Ako je to isti entitet, koristi `--update`. Ako je samo isto ime (različiti likovi), ponovi sa `--force`.
+
+### 5. Pročitaj izlaz skripta
+
+| Oznaka | Značenje | Šta radiš |
+| --- | --- | --- |
+| `+` / `~` | Dodato / izmenjeno | Ništa. |
+| `↔` | Skript je sam ažurirao recipročnu vezu | Navedi u odgovoru. |
+| `⚠ konflikt` | Veza nije postavljena jer već postoji druga vrednost | Proveri u kanonu; po potrebi dodaj napomenu u `warnings` i javi korisniku. |
+| `⚠` (upozorenje) | ID još ne postoji u bazama | Navedi u odgovoru kao predlog za novi unos. |
+| `✖` | Greška, NIŠTA nije upisano | Ispravi unos i pokreni ponovo. Ne odgovaraj korisniku dok greška postoji. |
+
+### 6. Za preimenovanje ili brisanje ID-ja
+
+```bash
+node tools/query.mjs refs stari_id
+```
+
+Ažuriraj svako navedeno mesto preko `add.mjs --update`. `family_trees.json` menjaj samo uz izričitu dozvolu korisnika.
+
+## Šeme
+
+Polja koja ne pošalješ skript sam popuni (`null` ili `[]`) i složi u ispravan redosled.
+
+**Likovi (`characters`):** id, name, name_original, aliases, race, house, gender, father, mother, spouse, children, description, warnings.
+- `race`: tačna rasa, npr. `"Čovek (Gondorac)"`, `"Vilovnjak (Noldor)"`, `"Vala"`, `"Maja"`. Za Melkora i Saurona `"Pali Vala"` i `"Pali Maja"`. Nikada `"Ainur"`.
+- `gender`: `"muški"`, `"ženski"` ili `"vanvremenski"`. Skript po njemu odlučuje da li je lik `father` ili `mother` svojoj deci.
+- `description`: 7-10 rečenica sa ključnim događajima.
+
+**Lokacije (`locations`):** id, name, name_original, aliases, type, region, rulers, notable_inhabitants, description, warnings, coordinates.
+- `type`: Kraljevstvo, Grad, Tvrđava, Reka, Planina, Šuma, Ostrvo, Regija ili Znamenitost.
+- `coordinates`: `{ "map_id": "<id iz maps.json>", "x": 0-100, "y": 0-100 }`, ili izostavi ako lokacija nije na mapi. Spisak mapa: `node tools/query.mjs ids maps`.
+- `rulers` i `notable_inhabitants` moraju odgovarati opisu: svaki vladar ili stanovnik pomenut u opisu je i u nizu, i obrnuto. Ove nizove skript ne usklađuje sam.
+- Opis za Kraljevstvo: 8-10 rečenica (oko 1000-1200 znakova), redom: osnivanje → vladari → ključni događaji → pad ili sudbina. Ostali tipovi: 3-5 rečenica. Pri izmeni kraljevstva ne skraćuj postojeći tekst.
+- Mapa prikazuje samo prvih 180 znakova opisa, zato prva rečenica sama kaže šta je lokacija i po čemu je poznata.
+
+**Predmeti (`items`):** id, name, name_original, aliases, type, description, maker, notable_owners, warnings.
+- `type`: Prsten, Oružje, Mač, Dragulj, Artefakt, Ogrlica, Oklop, Brod, Relikvija, Knjiga ili Predmet.
+
+**Rase (`races`):** id, name, name_original, aliases, description, warnings. Opis je tečan i sažet, sa linkovima ka pripadnicima i srodnim rasama.
+
+## Pravila za tekst
+
+- `id`: samo `a-z`, `0-9` i `_`, jedinstven u svim bazama.
+- Link u opisu: `(PRIKAZANI_TEKST)[id]`. Tekst može biti u bilo kom padežu.
+- Ne linkuj entitet na samog sebe. Bez `((`, `))`, `[[`, `]]`, praznog `()[id]` i uzastopnih `][`.
+- Uvek „Vilovnjak” / „Vilovnjaci” / „vilovnjački”, nikada „Vilenjak”.
+- `warnings` koristi samo za kanonska neslaganja među Tolkinovim tekstovima.
