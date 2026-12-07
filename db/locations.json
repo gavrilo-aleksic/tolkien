@@ -1506,7 +1506,7 @@
       "halbarad",
       "gilraena"
     ],
-    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u (Anuminasu)[anuminas] na jezeru Evendim. Nakon Elendilove pogibije u Poslednjem savezu, krunu je nasledio (Isildur)[isildur], ali ga je Prsten zaveo i on je poginuo na reci (Anduin)[anduin]. Nasledili su ga njegovi potomci, a jedan od (Palantira)[palantiri] čuvao se u kuli na (Amon Sûlu)[amon_sul]. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: Artedain, Kardolan i Rudaur. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj (Arvedui)[arvedui] stradao je u ledenom zalivu (Forohel)[forohel], gde su mu sklonište pružili (Losoti)[lossoth], ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa. Poglavar (Aratorn II)[aratorn] i (Gilraena)[gilraena] dobili su sina (Aragorna)[aragorn], kog je odgajao (Elrond)[elrond] u (Rivendelu)[rivendel]. Rendžer (Halbarad)[halbarad] bio je njegov najodaniji zamenik. Aragorn je kasnije obnovio kraljevstvo u celini.",
+    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u (Anuminasu)[anuminas] na jezeru Evendim. Nakon Elendilove pogibije u Poslednjem savezu, krunu je nasledio (Isildur)[isildur], ali ga je Prsten zaveo i on je poginuo na reci (Anduin)[anduin]. Nasledili su ga njegovi potomci, a jedan od (Palantira)[palantiri] čuvao se u kuli na (Amon Sûlu)[amon_sul]. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: (Artedain)[artedain], (Kardolan)[kardolan] i (Rudaur)[rudaur]. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj (Arvedui)[arvedui] stradao je u ledenom zalivu (Forohel)[forohel], gde su mu sklonište pružili (Losoti)[lossoth], ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa. Poglavar (Aratorn II)[aratorn] i (Gilraena)[gilraena] dobili su sina (Aragorna)[aragorn], kog je odgajao (Elrond)[elrond] u (Rivendelu)[rivendel]. Rendžer (Halbarad)[halbarad] bio je njegov najodaniji zamenik. Aragorn je kasnije obnovio kraljevstvo u celini.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 27.9,
@@ -1527,7 +1527,7 @@
       "vestac_kralj"
     ],
     "notable_inhabitants": [],
-    "description": "Angmar (Gvozdeni Dom) bilo je surovo i zlokobno kraljevstvo na krajnjem severu (Maglenih planina)[maglene_planine], koje je oko 1300. godine Trećeg doba osnovao gospodar Nazgûla, od tada poznat kao (Veštac-kralj od Angmara)[vestac_kralj]. Sa prestonim utvrđenjem u Karn Dûmu, okupio je orke, planinske trolove i zle Ljude brđane sa jedinim ciljem da uništi podeljeno severno kraljevstvo (Arnor)[arnor]. Kroz više od šest vekova krvavih ratova Angmar je spalio kulu (Amon Sûl)[amon_sul], uništio Kardolan i sravnio prestonicu Fornost. Njegova vladavina oslanjala se na strah i mračne čini, a saveznici su mu bili Ljudi iz Rudaura koji su služili njegovim namerama. Godine 1974. Trećeg doba pao je Fornost, a poslednji kralj Arnora (Arvedui)[arvedui] pobegao je na sever. Ipak, nedugo nakon pada kraljevstva, združena vojska Vilovnjaka pod (Glorfindelom)[glorfindel] i gondorskih trupa pod generalom (Earnurom)[earnur] do nogu je potukla snage Angmara u Bici kod Fornosta, zbrisavši to mračno carstvo sa lica zemlje. Glorfindel je tada prorekao da Veštac-kralj neće pasti od ruke nijednog čoveka, a on je pobegao u Mordor.",
+    "description": "Angmar (Gvozdeni Dom) bilo je surovo i zlokobno kraljevstvo na krajnjem severu (Maglenih planina)[maglene_planine], koje je oko 1300. godine Trećeg doba osnovao gospodar Nazgûla, od tada poznat kao (Veštac-kralj od Angmara)[vestac_kralj]. Sa prestonim utvrđenjem u Karn Dûmu, okupio je orke, planinske trolove i zle Ljude brđane sa jedinim ciljem da uništi podeljeno severno kraljevstvo (Arnor)[arnor]. Kroz više od šest vekova krvavih ratova Angmar je spalio kulu (Amon Sûl)[amon_sul], uništio Kardolan i sravnio prestonicu (Fornost)[fornost]. Njegova vladavina oslanjala se na strah i mračne čini, a saveznici su mu bili Ljudi iz Rudaura koji su služili njegovim namerama. Godine 1974. Trećeg doba pao je Fornost, a poslednji kralj Arnora (Arvedui)[arvedui] pobegao je na sever. Ipak, nedugo nakon pada kraljevstva, združena vojska Vilovnjaka pod (Glorfindelom)[glorfindel] i gondorskih trupa pod generalom (Earnurom)[earnur] do nogu je potukla snage Angmara u Bici kod Fornosta, zbrisavši to mračno carstvo sa lica zemlje. Glorfindel je tada prorekao da Veštac-kralj neće pasti od ruke nijednog čoveka, a on je pobegao u Mordor.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 40.4,
@@ -1969,6 +1969,87 @@
       "map_id": "map_middle_earth",
       "x": 25.3,
       "y": 21.2
+    }
+  },
+  {
+    "id": "fornost",
+    "name": "Fornost",
+    "name_original": "Fornost Erain (Norbury of the Kings)",
+    "aliases": [
+      "Fornost Erain",
+      "Kraljevski Grad na Severnim brdima",
+      "Norburi"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "arvedui"
+    ],
+    "notable_inhabitants": [],
+    "description": "Fornost (Fornost Erain, 'Severna tvrđava Kraljeva') bio je utvrđeni grad na Severnim brdima u Eriadoru i poslednja prestonica kraljevstva (Artedain)[artedain], severnog ogranka (Arnora)[arnor]. Nakon što je (Anuminas)[anuminas] opusteo, kraljevi su se preselili u Fornost, gde je čuvan i jedan od Palantira. Godine 1974. Trećeg doba (Veštac-kralj)[vestac_kralj] ga je osvojio i spalio, a poslednji kralj (Arvedui)[arvedui] pobegao je na sever. Iste godine vojska gondorskog kralja (Earnura)[earnur] i Vilovnjaka pod (Glorfindelom)[glorfindel] razbila je snage Angmara u Bici kod Fornosta, čime je kraljevstvo (Angmar)[angmar] uništeno. Grad je potom opusteo i narod ga je zvao Norburi, 'Mrtvi grad'.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 28,
+      "y": 23
+    }
+  },
+  {
+    "id": "artedain",
+    "name": "Artedain",
+    "name_original": "Arthedain",
+    "aliases": [
+      "Severno kraljevstvo Dúnedaina",
+      "Kraljevstvo Artedain"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "arvedui"
+    ],
+    "notable_inhabitants": [],
+    "description": "Artedain je bio najsevernije i najdugovečnije od tri kraljevstva nastala raspadom (Arnora)[arnor], a prostirao se između reka Baranduin i Lun, sa (Brilom)[bril] i Severnim brdima. Osnovan je 861. godine Trećeg doba, kada se Arnor posle smrti kralja Earendura podelio među njegovim sinovima, a najstariji među njima zadržao je kraljevsku lozu Isildurovu. Prvobitna prestonica bio je (Anuminas)[anuminas], a kasnije je dvor preseljen u (Fornost)[fornost]. Kraljevi Artedaina vekovima su zajedno sa (Kardolanom)[kardolan] ratovali protiv (Rudaura)[rudaur] oko (Amon Sûla)[amon_sul] i njegovog (Palantira)[palantiri]. Oko 1300. godine pojavio se (Angmar)[angmar] sa (Veštcem-kraljem)[vestac_kralj] na čelu, koji je pokorio Rudaur i uništio Kardolan. Artedain je opstajao uz pomoć Vilovnjaka iz Lindona, ali je 1974. godine Trećeg doba pao Fornost, a poslednji kralj (Arvedui)[arvedui] pobegao je na sever u (Forohel)[forohel]. Brod koji je poslao (Kirdan)[kirdan] da ga spase smrskan je u oluji, a Arvedui se udavio. Nedugo zatim vojska gondorskog kralja (Earnura)[earnur] i Vilovnjaka pod (Glorfindelom)[glorfindel] razbila je Angmar, ali je Artedain već bio izgubljen. Kraljevska loza opstala je kroz Poglavare Dúnedaina Severa.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 26,
+      "y": 24.5
+    }
+  },
+  {
+    "id": "kardolan",
+    "name": "Kardolan",
+    "name_original": "Cardolan",
+    "aliases": [
+      "Južno kraljevstvo Arnora",
+      "Kneževina Kardolan"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Kardolan je bio južno kraljevstvo nastalo raspadom (Arnora)[arnor], koje se prostiralo između reka Baranduin i Gvatlo i obuhvatalo Humke, drevno groblje Dúnedaina. Nastao je 861. godine Trećeg doba, kada se Arnor posle smrti kralja Earendura podelio na tri dela, a Kardolan je pripao jednom od njegovih sinova. Njime nisu vladali kraljevi nego prinčevi, a u njegovim granicama nalazila se i kula (Amon Sûl)[amon_sul] sa jednim od (Palantira)[palantiri]. Kardolan je u savezu sa (Artedainom)[artedain] vekovima ratovao protiv (Rudaura)[rudaur] oko vlasti nad starim Arnorom. Oko 1409. godine Trećeg doba (Veštac-kralj)[vestac_kralj] iz (Angmara)[angmar] napao je Kardolan, spalio Amon Sûl i ubio poslednjeg princa, a ostatak naroda branio se uz pomoć Artedaina. Godine 1636. Velika kuga opustošila je zemlju, a zle utvare iz Humki zaposele su opustele grobnice. Tako je Kardolan nestao kao kraljevstvo, a njegova zemlja ostala je gotovo bez ljudi.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 28,
+      "y": 34
+    }
+  },
+  {
+    "id": "rudaur",
+    "name": "Rudaur",
+    "name_original": "Rhudaur",
+    "aliases": [
+      "Istočno kraljevstvo Arnora",
+      "Kraljevstvo Rudaur"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Rudaur je bio istočno kraljevstvo nastalo raspadom (Arnora)[arnor], u surovom brdovitom kraju između Vetrobranskih brda i (Maglenih planina)[maglene_planine]. Nastao je 861. godine Trećeg doba, kada se Arnor posle smrti kralja Earendura podelio na tri dela. Bio je najslabije naseljen Dúnedainima, pa su zle Ljude brđane i njihovi poglavari vremenom preuzeli vlast i potisnuli kraljevsku lozu sa prestola. Rudaur je zbog toga postao neprijatelj susednih kraljevstava i ratovao je sa (Artedainom)[artedain] i (Kardolanom)[kardolan] oko (Amon Sûla)[amon_sul]. Brđani su se tajno povezali sa (Angmarom)[angmar] i služili njegovim namerama protiv Dúnedaina. U tim ratovima poginuo je jedan od kraljeva Artedaina. Pošto je (Angmar)[angmar] 1974. godine Trećeg doba konačno uništen, zemlja Rudaura ostala je pusta i prepuštena trolovima.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 40,
+      "y": 23
     }
   }
 ]

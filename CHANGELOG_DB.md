@@ -2,6 +2,10 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.7.0] - 2026-12-07
+- Nove lokacije: (Fornost)[fornost], (Artedain)[artedain], (Kardolan)[kardolan], (Rudaur)[rudaur].
+- Povezani opisi sa novim kraljevstvima: (Arnor)[arnor], (Angmar)[angmar], (Arvedui)[arvedui].
+
 ## [1.6.0] - 2026-12-07
 - Novi lik: (Earnur)[earnur].
 - Dopunjeni opisi: (Glorfindel)[glorfindel], (Veštac-kralj od Angmara)[vestac_kralj].
