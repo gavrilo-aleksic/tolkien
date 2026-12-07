@@ -188,5 +188,18 @@
       "Wizards"
     ],
     "description": "Istari (na kvenijskom 'Mudraci' ili 'Oni koji znaju') bili su sveti red (Majara)[majari] koje su (Valari)[valari] u Trećem dobu poslali u Srednju zemlju u obličju ostarelih Ljudi. Njihov zadatak bio je da savetuju, ujedinjuju i bodre Vilovnjake i Ljude u borbi protiv (Saurona)[mairon_sauron], bez upotrebe tiranije ili otvorenog ispoljavanja božanske moći. Red je zvanično brojao petoricu poslanika koje su odabrale Glavne Sile Valinora. Poglavar reda bio je vešti Kurumo — (Saruman Beli)[saruman], koji je kasnije pao u izdaju zaveden žudnjom za Prstenom. Najmudriji i najistrajniji među njima bio je Olorin — (Gandalf Sivi)[gandalf], koga su krasili milosrđe i nada, te je posle stradanja vraćen kao Gandalf Beli. Zaštitnik šuma i ptica bio je Aivendil — (Radagast Smeđi)[radagast], poslat na zahtev Valijere (Javane)[javana]. Dvojica preostalih bili su Plavi Čarobnjaci (Ithryn Luin) — Alatar i Palando, koji su otputovali na daleki istok Srednje zemlje kako bi ometali Sauronove saveze. Od čitavog reda, jedino je Gandalf u potpunosti ispunio zavet i vratio se preko Mora na Zapad."
+  },
+  {
+    "id": "lossoth",
+    "name": "Losoti (Snežni Ljudi)",
+    "name_original": "Lossoth (Snowmen of Forochel)",
+    "aliases": [
+      "Snežni Ljudi",
+      "Losoti",
+      "Snowmen of Forochel",
+      "Snežni Ljudi Forohela",
+      "Forodvaiti"
+    ],
+    "description": "Losoti (Snežni Ljudi Forohela) bili su primitivan, izdržljiv ljudski rod koji je obitavao u zaleđenim tundrama oko Ledenog zaliva (Forohel)[forohel] na krajnjem severozapadu Srednje zemlje. Bili su ostaci Forodvajta, drevnih Ljudi iz Prvog doba naviknutih na surovu hladnoću koju je (Melkor)[melkor] nekada širio sa severa. Gradili su kuće od zbijenog snega, nosili teška krzna foka i kretali se po ledu pomoću klizaljki od kostiju i psećih sanki. Posedovali su duboku mudrost preživljavanja u arktičkim uslovima i nepogrešiv osećaj za promene vetrova i leda. Pružili su sklonište poslednjem kralju (Arveduiju)[arvedui] kada je bežao od vojske (Vešca-kralja)[vestac_kralj]. Njihov poglavar uzalud je upozoravao Arveduija da se ne ukrcava na brod po zimskoj mećavi; u zalog zahvalnosti Arvedui mu je ostavio (Barahirov prsten)[barahirov_prsten], koji su Dúnedaini vekovima kasnije otkupili za veliko blago."
   }
 ]

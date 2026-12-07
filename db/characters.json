@@ -3517,5 +3517,43 @@
     "spouse": "ar_farazon",
     "children": [],
     "description": "Tar-Mirijela (na adunajskom Ar-Zimraphel) bila je kći kralja (Tar-Palantira)[tar_palantir] i zakonita naslednica kraljevskog žezla (Numenora)[numenor]. Nakon očeve smrti, njen brat od strica (Ar-Farazon)[ar_farazon] prisilio ju je na brak protiv njene volje i protiv zakona Numenora, uzurpiravši presto i promenivši njeno ime u Ar-Zimraphel. Mirijela je ostala verna u srcu tokom vladavine straha i Sauronovih ljudskih žrtava. Kada su podigli Veliku armadu i kada je usledio božanski gnev (Iluvatara)[eru_iluvatar], Mirijela je pokušala da se popne na sveti vrh (Meneltarme)[meneltarma], ali ju je džinovski plimni talas progutao na obroncima planine prilikom Potapanja Numenora."
+  },
+  {
+    "id": "arvedui",
+    "name": "Arvedui",
+    "name_original": "Arvedui (Last-king)",
+    "aliases": [
+      "Arvedui Poslednji Kralj",
+      "Arveduj",
+      "Poslednji Kralj Arnora",
+      "Kralj Artedaina"
+    ],
+    "race": "Čovek (Dúnadan)",
+    "house": "Loza Isildurova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Arvedui (čije ime znači 'Poslednji kralj', kako je pri njegovom rođenju prorekao vidovnjak Malbet) bio je petnaesti i poslednji vladar Artedaina i poslednji monarh Severnog Kraljevstva (Arnora)[arnor]. Vodio je ogorčene i dugotrajne odbrambene ratove protiv mračnih armija (Vešca-kralja od Angmara)[vestac_kralj]. Kada je Angmar 1974. godine Trećeg doba konačno probio odbranu i spalio prestonicu Fornost, Arvedui se sa nekolicinom vernih vitezova povukao na daleki sever u Ledeni zaliv (Forohel)[forohel], gde su mu sklonište i hranu pružili (Losoti)[lossoth] (Snežni Ljudi). U proleće je stigao spasilački brod koji je poslao gospodar (Kirdan)[kirdan], ali je mudri poglavar Losota upozoravao kralja da ne isplovljava po zimskoj mećavi. Arvedui nije poslušao savet, ali je poglavaru u znak zahvalnosti predao neprocenjivi (Barahirov prsten)[barahirov_prsten]. Čim je brod zaplovio, zahvatila ga je strahovita polarna oluja i smrskala o sante leda, a Arvedui se utopio u ledenom ponoru, ponevši sa sobom na dno mora i dva drevna (palantira)[palantiri]."
+  },
+  {
+    "id": "enerdhil",
+    "name": "Enerdhil",
+    "name_original": "Enerdhil",
+    "aliases": [
+      "Draguljar Gondolina"
+    ],
+    "race": "Vilovnjak (Noldor)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Enerdhil je bio noldorski draguljar iz skrivenog grada (Gondolina)[gondolin], poznat kao majstor obrade dragog kamenja. Prema Tolkinovim kasnijim spisima, izradio je zeleni vilovnjački kamen Elessar i poklonio ga (Idril)[idril]. Kamen je vekovima kasnije stigao do (Galadrijele)[galadrijela], koja ga je predala (Aragornu)[aragorn], po čijem je kraljevskom imenu Elesar kasnije postao poznat.",
+    "warnings": [
+      "Enerdhil se ne sme mešati sa tvorcem Elendilmira, čiji tvorac u izvorima nije imenovan. Njegova sudbina posle pada Gondolina nije poznata."
+    ]
   }
 ]

@@ -309,7 +309,8 @@
       "glorfindel",
       "aredela",
       "earendil",
-      "voronve"
+      "voronve",
+      "enerdhil"
     ],
     "description": "Gondolin je bio skriveni vilovnjački grad Noldora koga je podigao kralj (Turgon)[turgon] u tajnoj dolini Tumladen, opasanoj neprobojnim Okružujućim planinama. Grad je građen po uzoru na Tirion u Valinoru, sa sedam utvrđenih kapija i visokim belim kulama. Ulaz u grad čuvali su orlovi (Manvea)[manwe]. Tamo su se venčali (Tuor)[tuor] i (Idril)[idril], i rođen je (Earendil)[earendil]. Grad je pao izdajom (Meglina)[meglin], kada ga je napala Morgotova vojska predvođena Balrozima i zmajevima.",
     "coordinates": {
@@ -1483,7 +1484,7 @@
       "halbarad",
       "gilraena"
     ],
-    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u Anuminasu na jezeru Evendim. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: Artedain, Kardolan i Rudaur. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj Arvedui stradao je u ledenom zalivu Forohel, ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa, od kojih je potekao (Aragorn)[aragorn] koji je obnovio kraljevstvo.",
+    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u (Anuminasu)[anuminas] na jezeru Evendim. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: Artedain, Kardolan i Rudaur. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj (Arvedui)[arvedui] stradao je u ledenom zalivu (Forohel)[forohel], gde su mu sklonište pružili (Losoti)[lossoth], ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa, od kojih je potekao (Aragorn)[aragorn] koji je obnovio kraljevstvo.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 27.9,
@@ -1900,6 +1901,52 @@
       "map_id": "map_beleriand",
       "x": 22,
       "y": 45
+    }
+  },
+  {
+    "id": "forohel",
+    "name": "Ledeni zaliv Forohel",
+    "name_original": "Ice-bay of Forochel",
+    "aliases": [
+      "Forohel",
+      "Zaliv Forohel",
+      "Forochel",
+      "Ledeni zaliv"
+    ],
+    "type": "Regija",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Ledeni zaliv Forohel bio je prostrani, zaleđeni morski zaliv na dalekom severozapadu Srednje zemlje, okružen nepreglednim snežnim prostranstvima podno severnih ogranaka Plavih planina. Bio je dom primitivnog i izdržljivog naroda (Losota)[lossoth], poznatih kao Snežni Ljudi. U njegovim pogibeljnim vodama, ispunjenim pokretnim santama leda i iznenadnim polarnim mećavama, potonuo je spasilački brod sa poslednjim kraljem (Arveduijem)[arvedui], odnevši u dubine kralja i dva neprocenjiva vidokamena (palantira)[palantiri].",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 30,
+      "y": 9
+    }
+  },
+  {
+    "id": "anuminas",
+    "name": "Anuminas",
+    "name_original": "Annúminas (Tower of the West)",
+    "aliases": [
+      "Kula Zapada",
+      "Prestonica Arnora",
+      "Grad na jezeru Evendim"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "elendil"
+    ],
+    "notable_inhabitants": [
+      "isildur",
+      "aragorn"
+    ],
+    "description": "Anuminas je bio drevni grad i prva prestonica (Arnora)[arnor], koji je na obali jezera Evendim podigao Uzvišeni Kralj (Elendil)[elendil] pošto je stigao u Srednju zemlju. Ime mu znači 'Kula Zapada'. U njemu se čuvao glavni znak kraljevske vlasti Severnog Kraljevstva, (Skiptar Anuminasa)[skiptar_anuminasa]. Kada se Arnor raspao zbog razdora među prinčevima, prestonica je preseljena, a grad je opusteo i vremenom propao u ruševine. Posle Rata za Prsten, kralj (Aragorn)[aragorn] obnovio je Anuminas i ponovo ga učinio severnim središtem svog Ujedinjenog Kraljevstva.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 25.3,
+      "y": 21.2
     }
   }
 ]

@@ -2,6 +2,14 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.4.0] - 2026-12-07
+- Novi likovi: (Arvedui)[arvedui], (Enerdhil)[enerdhil].
+- Novi predmeti: (Zvezda Elendilova)[elendilmir], (Skiptar Anuminasa)[skiptar_anuminasa].
+- Nove lokacije: (Ledeni zaliv Forohel)[forohel], (Anuminas)[anuminas].
+- Nove rase i narodi: (Losoti)[lossoth].
+- Dopunjeni predmeti: (Barahirov prsten)[barahirov_prsten], (Palantiri)[palantiri].
+- Dopunjene lokacije: (Gondolin)[gondolin], (Arnor)[arnor].
+
 ## [1.3.0] - 2026-12-07
 - Novo porodično stablo: (Kraljevska loza Numenora)[kraljevi_numenora].
 - Novi likovi: (Tar-Aldarion)[aldarion], (Erendis)[erendis], (Tar-Ankalime)[ankalime], (Tar-Meneldur)[meneldur], (Ar-Farazon Zlatni)[ar_farazon], (Tar-Palantir)[tar_palantir], (Tar-Mirijela)[tar_mirijela], (Amandil)[amandil], (Gvindor)[gvindor], (Brandir Hromi)[brandir], (Eorl Mladi)[eorl_mladi], (Nimrodela)[nimrodela] i još 28 likova.
