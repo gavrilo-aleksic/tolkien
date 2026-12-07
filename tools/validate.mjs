@@ -7,7 +7,7 @@ const LOCATION_TYPES = ['Kraljevstvo', 'Grad', 'Tvrđava', 'Reka', 'Planina', '�
 const ITEM_TYPES = ['Prsten', 'Oružje', 'Mač', 'Dragulj', 'Artefakt', 'Ogrlica', 'Oklop', 'Brod', 'Relikvija', 'Knjiga', 'Predmet'];
 const CHARACTER_TYPES = ['character', 'place', 'group'];
 const GENDERS = ['muški', 'ženski', 'vanvremenski'];
-const SINGLE_RELATIONS = ['father', 'mother', 'spouse'];
+const SINGLE_RELATIONS = ['father', 'mother'];
 
 const errors = [];
 const warnings = [];
@@ -15,6 +15,7 @@ const warnings = [];
 const isString = v => typeof v === 'string' && v.trim().length > 0;
 const isNullableString = v => v === null || v === undefined || isString(v);
 const isStringArray = v => v === undefined || (Array.isArray(v) && v.every(isString));
+const toSpouseList = v => (Array.isArray(v) ? v : [v]).filter(Boolean);
 
 // Odredi fajlove za validaciju: argumenti komandne linije ili svi .json iz db/
 let filesToValidate = process.argv.slice(2);
@@ -94,6 +95,10 @@ databases.forEach((entities, filePath) => {
       if (!isNullableString(entity[key])) errors.push(`${id}: "${key}" mora biti string ili null`);
     });
 
+    if (!isNullableString(entity.spouse) && !(Array.isArray(entity.spouse) && entity.spouse.every(isString))) {
+      errors.push(`${id}: "spouse" mora biti string, niz stringova ili null`);
+    }
+
     ['aliases', 'children', 'warnings', 'rulers', 'notable_inhabitants', 'owners', 'notable_owners'].forEach(key => {
       if (!isStringArray(entity[key])) errors.push(`${id}: "${key}" mora biti niz stringova`);
     });
@@ -102,6 +107,7 @@ databases.forEach((entities, filePath) => {
     if (isCharacterDb) {
       const relationIds = [
         ...SINGLE_RELATIONS.map(key => [key, entity[key]]),
+        ...toSpouseList(entity.spouse).map(spouseId => ['spouse', spouseId]),
         ...(entity.children || []).map(childId => ['children', childId])
       ].filter(([, relId]) => relId);
 
@@ -114,12 +120,12 @@ databases.forEach((entities, filePath) => {
       });
 
       // Recipročni supružnik
-      if (entity.spouse) {
-        const spouseObj = entities.find(e => e.id === entity.spouse);
-        if (spouseObj && spouseObj.spouse !== id) {
-          warnings.push(`${id}: supružnik "${entity.spouse}" nema "spouse": "${id}"`);
+      toSpouseList(entity.spouse).forEach(spouseId => {
+        const spouseObj = entities.find(e => e.id === spouseId);
+        if (spouseObj && !toSpouseList(spouseObj.spouse).includes(id)) {
+          warnings.push(`${id}: supružnik "${spouseId}" nema "${id}" u "spouse"`);
         }
-      }
+      });
 
       // Recipročna deca
       (entity.children || []).forEach(childId => {

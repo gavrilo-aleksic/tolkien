@@ -91,6 +91,16 @@ node tools/add.mjs --update <<'EOF'
 EOF
 ```
 
+**Lik ima više supružnika:** `spouse` je niz id-jeva, redom kojim su brakovi sklopljeni. Za jednog supružnika ostaje običan string. Skript upisuje lik kod supružnika samo ako taj supružnik još nema nijednog; ako već ima drugog, prijavi `⚠ konflikt`, pa njegov `spouse` pošalji kao niz preko `--update`.
+
+```bash
+node tools/add.mjs --update <<'EOF'
+[
+  { "id": "finve", "spouse": ["mirijela", "indis"] }
+]
+EOF
+```
+
 **Dodavanje linka ili male ispravke u tekstu:** koristi `replace`. Ne šalji ceo opis preko `--update`, jer tako lako promeniš i ostatak teksta. Svaka zamena mora tačno jednom da se pojavi u polju; ako se pojavljuje više puta, proširi `old` okolnim rečima.
 
 ```bash
@@ -132,6 +142,7 @@ Polja koja ne pošalješ skript sam popuni (`null` ili `[]`) i složi u ispravan
 
 **Likovi (`characters`):** id, name, name_original, aliases, race, house, gender, father, mother, spouse, children, description, warnings.
 - `race`: tačna rasa, npr. `"Čovek (Gondorac)"`, `"Vilovnjak (Noldor)"`, `"Vala"`, `"Maja"`. Za Melkora i Saurona `"Pali Vala"` i `"Pali Maja"`. Nikada `"Ainur"`.
+- `spouse`: id supružnika, niz id-jeva ako ih je više (npr. `["mirijela", "indis"]`), ili `null`.
 - `gender`: `"muški"`, `"ženski"` ili `"vanvremenski"`. Skript po njemu odlučuje da li je lik `father` ili `mother` svojoj deci.
 - `description`: 7-10 rečenica sa ključnim događajima.
 

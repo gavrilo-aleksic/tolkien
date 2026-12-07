@@ -2,6 +2,9 @@
 
 Izmene frontend koda (`index.html`, `style.css`, `app.js`, `quiz.js`, `sw.js`...). Najnovija verzija je uvek na vrhu.
 
+## [1.2.1] - 2026-12-07
+- Profili i brzi uvid prikazuju sve supružnike lika kada ih ima više.
+
 ## [1.2.0] - 2026-12-04
 - Dodato dugme „📜 Izmene” sa dnevnikom izmena aplikacije i rečnika po verzijama.
 

@@ -218,6 +218,11 @@
       return entity.creator || entity.maker || null;
     }
 
+    static getSpouses(entity) {
+      if (!entity || !entity.spouse) return [];
+      return (Array.isArray(entity.spouse) ? entity.spouse : [entity.spouse]).filter(Boolean);
+    }
+
     static getItemOwners(entity) {
       if (!EntityRepository.isItem(entity)) return [];
       return entity.owners || entity.notable_owners || [];
@@ -771,7 +776,7 @@
       this.dom.charFamilyBar.hidden = EntityRepository.getType(char) !== DEFAULT_TYPE;
       this.renderFamilyRelation(this.dom.charFather, this.dom.famFatherWrap, char.father, repository);
       this.renderFamilyRelation(this.dom.charMother, this.dom.famMotherWrap, char.mother, repository);
-      this.renderFamilyRelation(this.dom.charSpouse, this.dom.famSpouseWrap, char.spouse, repository);
+      this.renderChildren(this.dom.charSpouse, this.dom.famSpouseWrap, EntityRepository.getSpouses(char), repository);
       this.renderChildren(this.dom.charChildren, this.dom.famChildrenWrap, char.children, repository);
 
       this.dom.itemInfoBar.hidden = !EntityRepository.isItem(char);
@@ -808,7 +813,7 @@
 
       // Veze unutar panela
       const relations = [];
-      if (entity.spouse) relations.push({ id: entity.spouse, label: 'Supružnik' });
+      EntityRepository.getSpouses(entity).forEach(s => relations.push({ id: s, label: 'Supružnik' }));
       if (entity.father) relations.push({ id: entity.father, label: 'Otac' });
       if (entity.mother) relations.push({ id: entity.mother, label: 'Majka' });
       if (entity.children) entity.children.forEach(c => relations.push({ id: c, label: 'Dete' }));

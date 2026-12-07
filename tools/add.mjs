@@ -129,6 +129,9 @@ const findNameMatches = entity => {
 };
 
 const addUnique = (list, value) => (list.includes(value) ? list : [...list, value]);
+const spouseList = value => (Array.isArray(value) ? value : [value]).filter(Boolean);
+const toSpouseValue = list => (list.length === 0 ? null : list.length === 1 ? list[0] : list);
+const formatSpouse = value => JSON.stringify(toSpouseValue(spouseList(value)));
 
 const syncRelations = (before, after) => {
   const { id } = after;
@@ -176,24 +179,26 @@ const syncRelations = (before, after) => {
     }
   });
 
-  if (before.spouse && before.spouse !== after.spouse) {
-    const oldSpouse = findIn(CHARACTERS, before.spouse);
-    if (oldSpouse && oldSpouse.spouse === id) {
-      oldSpouse.spouse = null;
-      log.push(`↔ ${oldSpouse.id}.spouse = null`);
+  const afterSpouses = spouseList(after.spouse);
+  spouseList(before.spouse).filter(spouseId => !afterSpouses.includes(spouseId)).forEach(spouseId => {
+    const oldSpouse = findIn(CHARACTERS, spouseId);
+    if (oldSpouse && spouseList(oldSpouse.spouse).includes(id)) {
+      oldSpouse.spouse = toSpouseValue(spouseList(oldSpouse.spouse).filter(otherId => otherId !== id));
+      log.push(`↔ ${oldSpouse.id}.spouse = ${formatSpouse(oldSpouse.spouse)}`);
       touched.add(oldSpouse.id);
     }
-  }
-  const spouse = after.spouse && findIn(CHARACTERS, after.spouse);
-  if (spouse && spouse.spouse !== id) {
+  });
+  afterSpouses.forEach(spouseId => {
+    const spouse = findIn(CHARACTERS, spouseId);
+    if (!spouse || spouseList(spouse.spouse).includes(id)) return;
     if (!spouse.spouse) {
       spouse.spouse = id;
       log.push(`↔ ${spouse.id}.spouse = ${id}`);
       touched.add(spouse.id);
     } else {
-      conflicts.push(`${spouse.id}: već ima spouse = "${spouse.spouse}", nije promenjeno (ako je ${id} drugi supružnik, navedi to u "warnings")`);
+      conflicts.push(`${spouse.id}: već ima spouse = ${formatSpouse(spouse.spouse)}, nije promenjeno (ako je ${id} drugi supružnik, pošalji ${spouse.id} preko --update sa nizom "spouse")`);
     }
-  }
+  });
 };
 
 const syncIncoming = entity => {
@@ -214,7 +219,7 @@ const syncIncoming = entity => {
         conflicts.push(`${other.id} navodi ${id} kao dete, a ${id} već ima ${slot} = "${entity[slot]}"`);
       }
     }
-    if (other.spouse === id && !entity.spouse) {
+    if (spouseList(other.spouse).includes(id) && !entity.spouse) {
       entity.spouse = other.id;
       log.push(`↔ ${id}.spouse = ${other.id}`);
       touched.add(other.id);
