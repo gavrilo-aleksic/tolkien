@@ -9,11 +9,15 @@ import {
   resolveFile,
   readDb,
   writeDb,
-  formatLine
+  formatLine,
+  toPlainText
 } from './db-lib.mjs';
 
 const ID_PATTERN = /^[a-z0-9_]+$/;
 const CHARACTERS = 'characters.json';
+const LOCATIONS = 'locations.json';
+const KINGDOM = 'Kraljevstvo';
+const SENTENCE_BREAK = /(?<=[.!?…])\s+(?=[\p{Lu}„"(])/u;
 
 const SCHEMAS = {
   'characters.json': {
@@ -33,17 +37,24 @@ const SCHEMAS = {
   }
 };
 
-const USAGE = `Upotreba: node tools/add.mjs <characters|races|locations|items> [opcije] < unos.json
+const USAGE = `Upotreba:
+  node tools/add.mjs <characters|races|locations|items> [--force] [--dry-run] <<'EOF' ... EOF
+  node tools/add.mjs --update [--dry-run] <<'EOF' ... EOF
+  node tools/add.mjs replace [--dry-run] <<'EOF' ... EOF
 
 Na ulazu (stdin) je JSON objekat ili niz objekata.
 
-  (bez opcije)   Dodaje nove unose. Odbija ako id već postoji ili ako se ime/alijas poklapa sa postojećim unosom.
-  --update       Menja postojeće unose po id-ju. Poslata polja ZAMENJUJU postojeća (nizove šalji kompletne).
+  <baza>         Dodaje nove unose u zadatu bazu. Odbija ako id već postoji ili ako se ime/alijas poklapa sa postojećim unosom.
+  --update       Menja postojeće unose po id-ju, u bilo kojoj bazi (bazu ne moraš da navodiš).
+                 Poslata polja ZAMENJUJU postojeća (nizove šalji kompletne).
+  replace        Zamenjuje tačan deo teksta: { "id": "...", "field": "description", "old": "...", "new": "..." }.
+                 "field" je podrazumevano "description". Odbija ako se "old" ne pojavljuje tačno jednom.
   --force        Dodaje unos i kada se ime poklapa sa postojećim (samo za različite entitete istog imena).
   --dry-run      Prikazuje šta bi se promenilo, bez upisa.
 
-Za likove skript sam ažurira recipročne veze (children kod roditelja, father/mother kod dece, spouse kod supružnika),
-zatim pokreće tools/validate.mjs. Ako validacija padne, sve izmene se poništavaju.`;
+Za likove skript sam ažurira recipročne veze (children kod roditelja, father/mother kod dece, spouse kod supružnika).
+Za svaki novi ili izmenjeni opis ispisuje broj rečenica i znakova.
+Na kraju pokreće tools/validate.mjs. Ako validacija padne, sve izmene se poništavaju.`;
 
 const fail = message => {
   console.error(message);
@@ -52,14 +63,22 @@ const fail = message => {
 
 const args = process.argv.slice(2);
 const flags = new Set(args.filter(arg => arg.startsWith('--')));
-const target = resolveFile(args.find(arg => !arg.startsWith('--')));
+const positional = args.filter(arg => !arg.startsWith('--'));
 const unknownFlags = [...flags].filter(flag => !['--update', '--force', '--dry-run'].includes(flag));
 
-if (!target || !SCHEMAS[target] || unknownFlags.length > 0) fail(USAGE);
-
+const isReplace = positional[0] === 'replace';
 const isUpdate = flags.has('--update');
 const isForce = flags.has('--force');
 const isDryRun = flags.has('--dry-run');
+const target = isReplace ? null : resolveFile(positional[0]);
+
+const isValidCall =
+  unknownFlags.length === 0 &&
+  positional.length <= 1 &&
+  !(isReplace && (isUpdate || isForce)) &&
+  (isReplace || (positional[0] ? Boolean(target && SCHEMAS[target]) : isUpdate));
+
+if (!isValidCall) fail(USAGE);
 
 let input;
 try {
@@ -85,6 +104,7 @@ const findAnywhere = id => {
 const log = [];
 const conflicts = [];
 const touched = new Set();
+const described = new Map();
 
 const buildNew = entry => {
   const schema = SCHEMAS[target];
@@ -211,15 +231,35 @@ entries.forEach((entry, index) => {
 
   const found = findAnywhere(entry.id);
 
+  if (isReplace) {
+    const field = entry.field || 'description';
+    if (!found) return problems.push(`${entry.id}: ne postoji u bazama`);
+    if (!SCHEMAS[found.file]) return problems.push(`${entry.id}: nalazi se u ${found.file}, koji se ne menja ovim alatom`);
+    if (typeof found.entity[field] !== 'string') return problems.push(`${entry.id}: polje "${field}" nije tekst`);
+    if (typeof entry.old !== 'string' || !entry.old) return problems.push(`${entry.id}: nedostaje "old"`);
+    if (typeof entry.new !== 'string') return problems.push(`${entry.id}: nedostaje "new"`);
+    const count = found.entity[field].split(entry.old).length - 1;
+    if (count !== 1) {
+      return problems.push(`${entry.id}: tekst "${entry.old}" se u "${field}" pojavljuje ${count} puta (mora tačno jednom; ${count === 0 ? 'proveri tačan tekst preko get' : 'proširi "old" okolnim rečima'})`);
+    }
+    found.entity[field] = found.entity[field].replace(entry.old, () => entry.new);
+    log.push(`~ ${entry.id}.${field}: "${entry.old}" → "${entry.new}"`);
+    touched.add(entry.id);
+    if (field === 'description') described.set(entry.id, { file: found.file, isNew: false });
+    return;
+  }
+
   if (isUpdate) {
     if (!found) return problems.push(`${entry.id}: ne postoji, za novi unos pokreni bez --update`);
-    if (found.file !== target) return problems.push(`${entry.id}: nalazi se u ${found.file}, ne u ${target}`);
+    if (target && found.file !== target) return problems.push(`${entry.id}: nalazi se u ${found.file}, ne u ${target}`);
+    if (!SCHEMAS[found.file]) return problems.push(`${entry.id}: nalazi se u ${found.file}, koji se ne menja ovim alatom`);
     const before = structuredClone(found.entity);
     const changed = Object.keys(entry).filter(key => JSON.stringify(found.entity[key]) !== JSON.stringify(entry[key]));
     Object.assign(found.entity, entry);
-    log.push(`~ ${entry.id} (${target}): ${changed.length ? changed.join(', ') : 'bez promena'}`);
+    log.push(`~ ${entry.id} (${found.file}): ${changed.length ? changed.join(', ') : 'bez promena'}`);
     touched.add(entry.id);
-    if (target === CHARACTERS) syncRelations(before, found.entity);
+    if (changed.includes('description')) described.set(entry.id, { file: found.file, isNew: false });
+    if (found.file === CHARACTERS) syncRelations(before, found.entity);
     return;
   }
 
@@ -239,6 +279,7 @@ entries.forEach((entry, index) => {
   targetDb.push(built);
   log.push(`+ ${built.id} (${target})`);
   touched.add(built.id);
+  described.set(built.id, { file: target, isNew: true });
   if (target === CHARACTERS) {
     syncIncoming(built);
     syncRelations({}, built);
@@ -247,10 +288,30 @@ entries.forEach((entry, index) => {
 
 if (problems.length > 0) fail(`${problems.map(p => `✖ ${p}`).join('\n')}\n\nNišta nije upisano.`);
 
+const describeLength = (id, { file, isNew }) => {
+  const entity = findAnywhere(id).entity;
+  const plain = toPlainText(entity.description).trim();
+  const sentences = plain.split(SENTENCE_BREAK).filter(part => part.trim()).length;
+  const stats = `${sentences} rečenica, ${plain.length} znakova`;
+  const isKingdom = file === LOCATIONS && entity.type === KINGDOM;
+  const rule =
+    file === CHARACTERS ? { max: 10, hint: 'lik: do 7-10 rečenica' } :
+    isKingdom ? { min: 8, minChars: 1000, hint: 'Kraljevstvo: 8-10 rečenica, oko 1000-1200 znakova' } :
+    file === LOCATIONS ? { min: 3, max: 5, hint: 'lokacija: 3-5 rečenica' } :
+    null;
+  if (!rule) return `ℹ ${id}: ${stats}`;
+  const tooShort = (rule.min && sentences < rule.min) || (rule.minChars && plain.length < rule.minChars);
+  const tooLong = isNew && rule.max && sentences > rule.max;
+  return `${tooShort || tooLong ? '⚠ dužina' : 'ℹ'} ${id}: ${stats} (${rule.hint})`;
+};
+
+const lengthLines = [...described].map(([id, info]) => describeLength(id, info));
+
 const changedFiles = [...databases].filter(([file, data]) => JSON.stringify(data) !== originals.get(file)).map(([file]) => file);
 
 log.forEach(line => console.log(line));
 conflicts.forEach(line => console.log(`⚠ konflikt: ${line}`));
+lengthLines.forEach(line => console.log(line));
 
 if (isDryRun) {
   [...touched].forEach(id => console.log(`\n// ${findAnywhere(id).file}\n${JSON.stringify(findAnywhere(id).entity, null, 2)}`));

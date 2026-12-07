@@ -45,3 +45,18 @@ export const formatLine = ({ file, entity }) => {
   const original = entity.name_original ? ` (${entity.name_original})` : '';
   return `${entity.id.padEnd(28)} ${file.replace('.json', '').padEnd(12)} ${entity.name}${original}`;
 };
+
+export const LINK_PATTERN = /\(([^)]+)\)\[([^\]]+)\]/g;
+
+export const toPlainText = text => (text || '').replace(LINK_PATTERN, '$1');
+
+export const normalizeWithMap = text => {
+  let normalized = '';
+  const origins = [];
+  [...text].forEach((char, index) => {
+    const part = normalize(char) || (char.trim() ? '' : ' ');
+    normalized += part;
+    for (let i = 0; i < part.length; i++) origins.push(index);
+  });
+  return { normalized, origins };
+};

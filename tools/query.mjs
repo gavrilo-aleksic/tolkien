@@ -6,15 +6,19 @@ import {
   searchNames,
   resolveFile,
   loadEntities,
-  formatLine
+  formatLine,
+  toPlainText,
+  normalizeWithMap
 } from './db-lib.mjs';
 
 const USAGE = `Upotreba: node tools/query.mjs <komanda> [argumenti]
 
   search <upit> [--limit N]   Pretraga po imenu, izvornom imenu i alijasima (kao u app.js, podrazumevano 8)
-  get <id> [id...]            Ispiše kompletne unose za zadate id-jeve
+  get <id> [id...] [--json]   Ispiše kompletne unose za zadate id-jeve (--json: čist JSON niz, bez komentara)
   ids [fajl]                  Spisak svih id-jeva (opciono samo iz jednog fajla, npr. items)
-  refs <id>                   Gde se id pominje (linkovi, rodbina, stabla, vlasnici...)`;
+  refs <id>                   Gde se id pominje (linkovi, rodbina, stabla, vlasnici...)
+  text <izraz> [--limit N]    Pretraga teksta opisa (kako je neko ime već napisano), podrazumevano 20
+  coords <map_id>             Sve lokacije sa pinom na mapi i njihove koordinate (x, y)`;
 
 const search = (query, limit) => {
   const normQ = normalize(query);
@@ -37,6 +41,34 @@ const get = ids => {
   const byId = new Map(loadEntities(ALL_SOURCES).map(record => [record.entity.id, record]));
   return ids.map(id => byId.get(id) || { id, missing: true });
 };
+
+const SNIPPET_RADIUS = 50;
+
+const textSearch = (phrase, limit) => {
+  const needle = normalize(phrase);
+  if (!needle) return [];
+  return loadEntities(ALL_SOURCES)
+    .map(record => {
+      const plain = toPlainText(record.entity.description);
+      const { normalized, origins } = normalizeWithMap(plain);
+      const first = normalized.indexOf(needle);
+      if (first === -1) return null;
+      const count = normalized.split(needle).length - 1;
+      const start = origins[first];
+      const end = origins[first + needle.length - 1] + 1;
+      const from = Math.max(0, start - SNIPPET_RADIUS);
+      const to = Math.min(plain.length, end + SNIPPET_RADIUS);
+      const snippet = `${from > 0 ? '…' : ''}${plain.slice(from, to)}${to < plain.length ? '…' : ''}`;
+      return { ...record, snippet, count };
+    })
+    .filter(Boolean)
+    .slice(0, limit);
+};
+
+const coords = mapId =>
+  loadEntities(ALL_SOURCES)
+    .filter(({ entity }) => entity.coordinates && entity.coordinates.map_id === mapId)
+    .sort((a, b) => a.entity.coordinates.y - b.entity.coordinates.y || a.entity.coordinates.x - b.entity.coordinates.x);
 
 const findRefs = (id, value, path, hits) => {
   if (typeof value === 'string') {
@@ -68,6 +100,13 @@ const fail = message => {
   process.exit(1);
 };
 
+const takeFlag = (args, name) => {
+  const index = args.indexOf(name);
+  if (index === -1) return false;
+  args.splice(index, 1);
+  return true;
+};
+
 const [command, ...args] = process.argv.slice(2);
 
 switch (command) {
@@ -80,8 +119,15 @@ switch (command) {
     break;
   }
   case 'get': {
+    const asJson = takeFlag(args, '--json');
     if (args.length === 0) fail(USAGE);
-    get(args).forEach(record => {
+    const records = get(args);
+    if (asJson) {
+      records.filter(record => record.missing).forEach(record => console.error(`✖ ${record.id}: ne postoji u bazi`));
+      console.log(JSON.stringify(records.filter(record => !record.missing).map(record => record.entity), null, 2));
+      break;
+    }
+    records.forEach(record => {
       if (record.missing) console.log(`✖ ${record.id}: ne postoji u bazi`);
       else console.log(`// ${record.file}\n${JSON.stringify(record.entity, null, 2)}`);
     });
@@ -100,6 +146,29 @@ switch (command) {
       results.length
         ? results.map(record => `${formatLine(record)}\n    ${record.paths.join(', ')}`).join('\n')
         : 'Nema referenci.'
+    );
+    break;
+  }
+  case 'text': {
+    const limit = takeOption(args, '--limit', 20);
+    const phrase = args.join(' ');
+    if (!phrase) fail(USAGE);
+    const results = textSearch(phrase, limit);
+    console.log(
+      results.length
+        ? results.map(record => `${formatLine(record)}${record.count > 1 ? ` (×${record.count})` : ''}\n    ${record.snippet}`).join('\n')
+        : 'Nema pronađenih rezultata.'
+    );
+    break;
+  }
+  case 'coords': {
+    if (!args[0]) fail(USAGE);
+    const maps = loadEntities(['maps.json']).map(({ entity }) => entity.id);
+    if (!maps.includes(args[0])) fail(`Nepoznata mapa: ${args[0]} (postoje: ${maps.join(', ')})`);
+    console.log(
+      coords(args[0])
+        .map(({ entity }) => `${entity.id.padEnd(28)} x ${String(entity.coordinates.x).padStart(5)}  y ${String(entity.coordinates.y).padStart(5)}  ${entity.name}`)
+        .join('\n')
     );
     break;
   }
