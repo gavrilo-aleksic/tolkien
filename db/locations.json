@@ -754,7 +754,7 @@
       "isildur",
       "anarion"
     ],
-    "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj Ar-Farazon pokušao je da napadne Valinor, zbog čega je Iluvatar potopio Numenor pod more.",
+    "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj (Ar-Farazon)[ar_farazon] pokušao je da napadne (Valinor)[valinor], zbog čega je Iluvatar potopio Numenor pod more.",
     "coordinates": {
       "map_id": "map_numenor",
       "x": 50,
@@ -1062,7 +1062,7 @@
     "notable_inhabitants": [
       "eovina"
     ],
-    "description": "Rohan (Zemlja Konjanika) bilo je prostrano travnato kraljevstvo Rohirima smešteno severno od Belih planina, sa prestonicom u (Meduseldu)[meduseld] u (Edorasu)[edoras]. Nastalo je kada je namesnik (Gondora)[gondor] Kirion poklonio ravnicu Kalenardon Eorlu Mladom u znak večnog saveza. Njihovi ratnici bili su neprevaziđeni konjanici koji su odigrali presudnu ulogu u Bici na (Pelenskim poljima)[pelenska_polja].",
+    "description": "Rohan (Zemlja Konjanika) bilo je prostrano travnato kraljevstvo Rohirima smešteno severno od Belih planina, sa prestonicom u (Meduseldu)[meduseld] u (Edorasu)[edoras]. Nastalo je kada je namesnik (Gondora)[gondor] (Kirion)[kirion] poklonio ravnicu Kalenardon (Eorlu Mladom)[eorl_mladi] u znak večnog saveza. Njihovi ratnici bili su neprevaziđeni konjanici koji su odigrali presudnu ulogu u Bici na (Pelenskim poljima)[pelenska_polja].",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 51.4,
@@ -1408,7 +1408,7 @@
       "imrahil"
     ],
     "notable_inhabitants": [],
-    "description": "Dol Amrot je bio utvrđeni primorski grad i sedište kneževine na kamenitom rtu zaliva Belfalas na jugozapadu (Gondora)[gondor]. Ime je dobio po noldorskom kralju Amrotu od Lorijena koji je tragično stradao u tim vodama tražeći svoju voljenu Nimrodelu. Prestoni dvor podigao je prvi knez Galador, sin Dúnadana Imrazora i vilovnjakinje Mitrelas, zbog čega je u žilama kneževa Dol Amrota tekla vilovnjačka krv. Grad je bio čuven po harfistima, brodograditeljima i elitnim oklopljenim Vitezovima Labuda sa belim barjacima. Tokom Rata za Prsten, knez (Imrahil)[imrahil] poveo je svoje vitezove u pomoć opkoljenom (Minas Tiritu)[minas_tirit], gde su odigrali presudnu ulogu u odbrani kapija i borbama na Pelenskim poljima.",
+    "description": "Dol Amrot je bio utvrđeni primorski grad i sedište kneževine na kamenitom rtu zaliva Belfalas na jugozapadu (Gondora)[gondor]. Ime je dobio po noldorskom kralju (Amrotu)[amrot] od Lorijena koji je tragično stradao u tim vodama tražeći svoju voljenu (Nimrodelu)[nimrodela]. Prestoni dvor podigao je prvi knez Galador, sin Dúnadana Imrazora i vilovnjakinje Mitrelas, zbog čega je u žilama kneževa Dol Amrota tekla vilovnjačka krv. Grad je bio čuven po harfistima, brodograditeljima i elitnim oklopljenim Vitezovima Labuda sa belim barjacima. Tokom Rata za Prsten, knez (Imrahil)[imrahil] poveo je svoje vitezove u pomoć opkoljenom (Minas Tiritu)[minas_tirit], gde su odigrali presudnu ulogu u odbrani kapija i borbama na Pelenskim poljima.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 45.4,
@@ -1874,7 +1874,7 @@
     "region": "Belerijand",
     "rulers": [],
     "notable_inhabitants": [],
-    "description": "Izvori Ivrina (Eithel Ivrin), poznati i kao Bazeni ili Jezero Ivrin, bila su sveta vrela i kristalna jezerca podno južnih padina planina Ered Vetrin, iz kojih je nastajala reka Narog. Ova vrela bila su pod trajnim blagoslovom Gospodara voda (Ulma)[ulmo], a njihove penušave vode imale su moć isceljenja telesnih i duševnih rana. Tamo je vilovnjak Gvindor doveo rastrojenog (Turina)[turin] nakon pogibije (Belega)[beleg], gde se Turin napio lekovite vode i povratio razum. Kasnije je zmaj (Glaurung)[glaurung] na pohodu ka (Nargotrondu)[nargotrond] zatrovao izvore svojim smrtonosnim dahom i pretvorio cvetne obale u beživotnu, smrznutu pustoš. Kada su tuda prolazili (Tuor)[tuor] i njegov vodič (Voronve)[voronve] na putu ka (Gondolinu)[gondolin], zatekli su opustošene bazene, kraj kojih su u snežnoj tmini spazili mračnog jahača sa crnim mačem ne sluteći da je to sam Turin.",
+    "description": "Izvori Ivrina (Eithel Ivrin), poznati i kao Bazeni ili Jezero Ivrin, bila su sveta vrela i kristalna jezerca podno južnih padina planina Ered Vetrin, iz kojih je nastajala reka Narog. Ova vrela bila su pod trajnim blagoslovom Gospodara voda (Ulma)[ulmo], a njihove penušave vode imale su moć isceljenja telesnih i duševnih rana. Tamo je vilovnjak (Gvindor)[gvindor] doveo rastrojenog (Turina)[turin] nakon pogibije (Belega)[beleg], gde se Turin napio lekovite vode i povratio razum. Kasnije je zmaj (Glaurung)[glaurung] na pohodu ka (Nargotrondu)[nargotrond] zatrovao izvore svojim smrtonosnim dahom i pretvorio cvetne obale u beživotnu, smrznutu pustoš. Kada su tuda prolazili (Tuor)[tuor] i njegov vodič (Voronve)[voronve] na putu ka (Gondolinu)[gondolin], zatekli su opustošene bazene, kraj kojih su u snežnoj tmini spazili mračnog jahača sa crnim mačem ne sluteći da je to sam Turin.",
     "coordinates": {
       "map_id": "map_beleriand",
       "x": 26.5,

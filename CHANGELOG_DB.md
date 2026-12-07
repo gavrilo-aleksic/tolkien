@@ -2,6 +2,13 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.3.0] - 2026-12-07
+- Novo porodično stablo: (Kraljevska loza Numenora)[kraljevi_numenora].
+- Novi likovi: (Tar-Aldarion)[aldarion], (Erendis)[erendis], (Tar-Ankalime)[ankalime], (Tar-Meneldur)[meneldur], (Ar-Farazon Zlatni)[ar_farazon], (Tar-Palantir)[tar_palantir], (Tar-Mirijela)[tar_mirijela], (Amandil)[amandil], (Gvindor)[gvindor], (Brandir Hromi)[brandir], (Eorl Mladi)[eorl_mladi], (Nimrodela)[nimrodela] i još 28 likova.
+- Dopunjeni opisi likova: (Turin)[turin], (Elros)[elros], (Finduilas)[finduilas], (Elendil)[elendil], (Isildur)[isildur].
+- Dopunjene lokacije: (Numenor)[numenor], (Rohan)[rohan], (Dol Amrot)[dol_amrot], (Izvori Ivrina)[ivrin].
+- Dopunjen predmet: (Palantiri)[palantiri].
+
 ## [1.2.0] - 2026-12-04
 - Nove lokacije: (Izvori Ivrina)[ivrin], (Šuma Nuat)[nuat].
 - Dopunjeni opisi: (Turin)[turin], (Tuor)[tuor], (Voronve)[voronve].

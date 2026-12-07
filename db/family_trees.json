@@ -20,20 +20,46 @@
               "spouse_id": "nerdanela",
               "spouse_name": "Nerdanela Mudra",
               "children": [
-                { "char_id": "maedros", "name": "Maedros Visoki", "title": "Gospodar Himringa" },
-                { "char_id": "maglor", "name": "Maglor Pevač", "title": "Gospodar Maglorovog Klanca" },
-                { "char_id": "kelegorm", "name": "Kelegorm Svetli", "title": "Gospodar Himlada" },
-                { "char_id": "karantir", "name": "Karantir Tamni", "title": "Gospodar Targeliona" },
+                {
+                  "char_id": "maedros",
+                  "name": "Maedros Visoki",
+                  "title": "Gospodar Himringa"
+                },
+                {
+                  "char_id": "maglor",
+                  "name": "Maglor Pevač",
+                  "title": "Gospodar Maglorovog Klanca"
+                },
+                {
+                  "char_id": "kelegorm",
+                  "name": "Kelegorm Svetli",
+                  "title": "Gospodar Himlada"
+                },
+                {
+                  "char_id": "karantir",
+                  "name": "Karantir Tamni",
+                  "title": "Gospodar Targeliona"
+                },
                 {
                   "char_id": "kurufin",
                   "name": "Kurufin Vešti",
                   "title": "Otac Kelebrimborov",
                   "children": [
-                    { "char_id": "kelebrimbor", "name": "Kelebrimbor", "title": "Kovač Tri Vilovnjačka Prstena u Eregionu" }
+                    {
+                      "char_id": "kelebrimbor",
+                      "name": "Kelebrimbor",
+                      "title": "Kovač Tri Vilovnjačka Prstena u Eregionu"
+                    }
                   ]
                 },
-                { "char_id": "amrod", "name": "Amrod" },
-                { "char_id": "amras", "name": "Amras" }
+                {
+                  "char_id": "amrod",
+                  "name": "Amrod"
+                },
+                {
+                  "char_id": "amras",
+                  "name": "Amras"
+                }
               ]
             }
           ]
@@ -52,7 +78,11 @@
                   "name": "Fingon Hrabri",
                   "title": "Uzvišeni Kralj Noldora nakon Fingolfina",
                   "children": [
-                    { "char_id": "gil_galad", "name": "Ereinion Gil-galad", "title": "Poslednji Uzvišeni Kralj Noldora" }
+                    {
+                      "char_id": "gil_galad",
+                      "name": "Ereinion Gil-galad",
+                      "title": "Poslednji Uzvišeni Kralj Noldora"
+                    }
                   ]
                 },
                 {
@@ -66,7 +96,11 @@
                       "spouse_id": "tuor",
                       "spouse_name": "Tuor Eladar",
                       "children": [
-                        { "char_id": "earendil", "name": "Earendil Moreplovac", "title": "Polu-vilovnjak" }
+                        {
+                          "char_id": "earendil",
+                          "name": "Earendil Moreplovac",
+                          "title": "Polu-vilovnjak"
+                        }
                       ]
                     }
                   ]
@@ -77,7 +111,11 @@
                   "spouse_id": "eol",
                   "spouse_name": "Eol Mračni Vilovnjak",
                   "children": [
-                    { "char_id": "meglin", "name": "Meglin", "title": "Gospodar Krtica u Gondolinu" }
+                    {
+                      "char_id": "meglin",
+                      "name": "Meglin",
+                      "title": "Gospodar Krtica u Gondolinu"
+                    }
                   ]
                 }
               ]
@@ -89,15 +127,30 @@
               "spouse_id": "earvena",
               "spouse_name": "Earvena od Alkvalondea",
               "children": [
-                { "char_id": "finrod", "name": "Finrod Felagund", "title": "Kralj Nargotronda" },
-                { "char_id": "angrod", "name": "Angrod", "title": "Gospodar Dordoniona" },
-                { "char_id": "aegnor", "name": "Aegnor", "title": "Gospodar Dordoniona" },
+                {
+                  "char_id": "finrod",
+                  "name": "Finrod Felagund",
+                  "title": "Kralj Nargotronda"
+                },
+                {
+                  "char_id": "angrod",
+                  "name": "Angrod",
+                  "title": "Gospodar Dordoniona"
+                },
+                {
+                  "char_id": "aegnor",
+                  "name": "Aegnor",
+                  "title": "Gospodar Dordoniona"
+                },
                 {
                   "char_id": "orodret",
                   "name": "Orodret",
                   "title": "Kralj Nargotronda nakon Finroda",
                   "children": [
-                    { "char_id": "finduilas", "name": "Finduilas Faelivrin" }
+                    {
+                      "char_id": "finduilas",
+                      "name": "Finduilas Faelivrin"
+                    }
                   ]
                 },
                 {
@@ -113,7 +166,11 @@
                       "spouse_id": "elrond",
                       "spouse_name": "Elrond",
                       "children": [
-                        { "char_id": "arvena", "name": "Arvena Undomijela", "title": "Večernja Zvezda" }
+                        {
+                          "char_id": "arvena",
+                          "name": "Arvena Undomijela",
+                          "title": "Večernja Zvezda"
+                        }
                       ]
                     }
                   ]
@@ -157,8 +214,16 @@
                   "spouse_id": "earendil",
                   "spouse_name": "Earendil Moreplovac",
                   "children": [
-                    { "char_id": "elrond", "name": "Elrond", "title": "Gospodar Rivendela" },
-                    { "char_id": "elros", "name": "Elros Tar-Minjatur", "title": "Prvi Kralj Numenora" }
+                    {
+                      "char_id": "elrond",
+                      "name": "Elrond",
+                      "title": "Gospodar Rivendela"
+                    },
+                    {
+                      "char_id": "elros",
+                      "name": "Elros Tar-Minjatur",
+                      "title": "Prvi Kralj Numenora"
+                    }
                   ]
                 }
               ]
@@ -225,8 +290,14 @@
                       "spouse_id": "elvinga",
                       "spouse_name": "Elvinga",
                       "children": [
-                        { "char_id": "elrond", "name": "Elrond Polu-vilovnjak" },
-                        { "char_id": "elros", "name": "Elros Tar-Minjatur" }
+                        {
+                          "char_id": "elrond",
+                          "name": "Elrond Polu-vilovnjak"
+                        },
+                        {
+                          "char_id": "elros",
+                          "name": "Elros Tar-Minjatur"
+                        }
                       ]
                     }
                   ]
@@ -265,7 +336,10 @@
                   "name": "Dior Eluhil",
                   "title": "Kralj Dorijata",
                   "children": [
-                    { "char_id": "elvinga", "name": "Elvinga" }
+                    {
+                      "char_id": "elvinga",
+                      "name": "Elvinga"
+                    }
                   ]
                 }
               ]
@@ -437,5 +511,214 @@
         ]
       }
     ]
+  },
+  {
+    "id": "kraljevi_numenora",
+    "name": "Kraljevska loza Numenora (Loza Elrosova)",
+    "name_original": "The Line of Elros: Kings of Númenor",
+    "description": "Potpuni rodoslov dvadeset pet vladara ostrva Numenor prema 'Nedovršenim pričama', od prvog kralja Elrosa Tar-Minjatura do potapanja ostrva pod Ar-Farazonom, uključujući bočnu lozu Gospodara Andunije.",
+    "root": {
+      "char_id": "elros",
+      "name": "Elros Tar-Minjatur",
+      "title": "I Kralj Numenora (S.A. 32–442)",
+      "children": [
+        {
+          "char_id": "vardamir",
+          "name": "Vardamir Nolimon",
+          "title": "II Kralj Numenora (odrekao se vlasti u korist sina)",
+          "children": [
+            {
+              "char_id": "tar_amandil",
+              "name": "Tar-Amandil",
+              "title": "III Kralj Numenora (S.A. 442–590)",
+              "children": [
+                {
+                  "char_id": "tar_elendil",
+                  "name": "Tar-Elendil",
+                  "title": "IV Kralj Numenora (S.A. 590–740)",
+                  "children": [
+                    {
+                      "char_id": "silmarien",
+                      "name": "Silmarijena",
+                      "title": "Gospa od Andunije (pretkinja loze Vernih)",
+                      "children": [
+                        {
+                          "char_id": "amandil",
+                          "name": "Amandil",
+                          "title": "Poslednji Gospodar Andunije (otplovio na Zapad)",
+                          "children": [
+                            {
+                              "char_id": "elendil",
+                              "name": "Elendil Visoki",
+                              "title": "Prvi Uzvišeni Kralj Arnora i Gondora"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "char_id": "meneldur",
+                      "name": "Tar-Meneldur",
+                      "title": "V Kralj Numenora (S.A. 740–883)",
+                      "children": [
+                        {
+                          "char_id": "aldarion",
+                          "name": "Tar-Aldarion",
+                          "title": "VI Kralj Numenora (Moreplovac, S.A. 883–1075)",
+                          "spouse_id": "erendis",
+                          "spouse_name": "Erendis (Žena moreplovca)",
+                          "children": [
+                            {
+                              "char_id": "ankalime",
+                              "name": "Tar-Ankalime",
+                              "title": "VII Vladar i Prva Vladajuća Kraljica (S.A. 1075–1280)",
+                              "children": [
+                                {
+                                  "char_id": "tar_anarion",
+                                  "name": "Tar-Anarion",
+                                  "title": "VIII Kralj Numenora (S.A. 1280–1394)",
+                                  "children": [
+                                    {
+                                      "char_id": "tar_surion",
+                                      "name": "Tar-Surion",
+                                      "title": "IX Kralj Numenora (S.A. 1394–1556)",
+                                      "children": [
+                                        {
+                                          "char_id": "tar_telperien",
+                                          "name": "Tar-Telperijena",
+                                          "title": "X Vladar i Druga Vladajuća Kraljica (S.A. 1556–1731)",
+                                          "children": [
+                                            {
+                                              "char_id": "tar_minastir",
+                                              "name": "Tar-Minastir",
+                                              "title": "XI Kralj Numenora (poslao flotu Gil-galadu, S.A. 1731–1869)",
+                                              "children": [
+                                                {
+                                                  "char_id": "tar_kirijatan",
+                                                  "name": "Tar-Kirijatan",
+                                                  "title": "XII Kralj Numenora (Brodograditelj, S.A. 1869–2029)",
+                                                  "children": [
+                                                    {
+                                                      "char_id": "tar_atanamir",
+                                                      "name": "Tar-Atanamir Veliki",
+                                                      "title": "XIII Kralj Numenora (pojava prve Senke, S.A. 2029–2221)",
+                                                      "children": [
+                                                        {
+                                                          "char_id": "tar_ankalimon",
+                                                          "name": "Tar-Ankalimon",
+                                                          "title": "XIV Kralj Numenora (rascep na Kraljeve Ljude i Verne)",
+                                                          "children": [
+                                                            {
+                                                              "char_id": "tar_telemajte",
+                                                              "name": "Tar-Telemajte",
+                                                              "title": "XV Kralj Numenora (S.A. 2386–2526)",
+                                                              "children": [
+                                                                {
+                                                                  "char_id": "tar_vanimelde",
+                                                                  "name": "Tar-Vanimelda",
+                                                                  "title": "XVI Vladar i Treća Vladajuća Kraljica (S.A. 2526–2637)",
+                                                                  "children": [
+                                                                    {
+                                                                      "char_id": "tar_alkarin",
+                                                                      "name": "Tar-Alkarin",
+                                                                      "title": "XVII Kralj Numenora (S.A. 2637–2737)",
+                                                                      "children": [
+                                                                        {
+                                                                          "char_id": "tar_kalmakil",
+                                                                          "name": "Tar-Kalmakil",
+                                                                          "title": "XVIII Kralj Numenora (Ar-Belzagar, S.A. 2737–2825)",
+                                                                          "children": [
+                                                                            {
+                                                                              "char_id": "tar_ardamin",
+                                                                              "name": "Tar-Ardamin",
+                                                                              "title": "XIX Kralj Numenora (Ar-Abattârik, S.A. 2825–2899)",
+                                                                              "children": [
+                                                                                {
+                                                                                  "char_id": "ar_adunahor",
+                                                                                  "name": "Ar-Adunahor",
+                                                                                  "title": "XX Kralj Numenora (Gospodar Zapada, S.A. 2899–2962)",
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "char_id": "ar_zimraton",
+                                                                                      "name": "Ar-Zimraton",
+                                                                                      "title": "XXI Kralj Numenora (S.A. 2962–3033)",
+                                                                                      "children": [
+                                                                                        {
+                                                                                          "char_id": "ar_sakaltor",
+                                                                                          "name": "Ar-Sakaltor",
+                                                                                          "title": "XXII Kralj Numenora (S.A. 3033–3102)",
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "char_id": "ar_gimilzor",
+                                                                                              "name": "Ar-Gimilzor",
+                                                                                              "title": "XXIII Kralj Numenora (progonioc Vernih, S.A. 3102–3177)",
+                                                                                              "children": [
+                                                                                                {
+                                                                                                  "char_id": "tar_palantir",
+                                                                                                  "name": "Tar-Palantir",
+                                                                                                  "title": "XXIV Vladar Numenora (Pokajnik, S.A. 3177–3255)",
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "char_id": "tar_mirijela",
+                                                                                                      "name": "Tar-Mirijela",
+                                                                                                      "title": "Zakonita Kraljica Numenora (Ar-Zimraphel, S.A. 3255–3319)",
+                                                                                                      "spouse_id": "ar_farazon",
+                                                                                                      "spouse_name": "Ar-Farazon Zlatni"
+                                                                                                    }
+                                                                                                  ]
+                                                                                                },
+                                                                                                {
+                                                                                                  "char_id": "ar_farazon",
+                                                                                                  "name": "Ar-Farazon Zlatni",
+                                                                                                  "title": "XXV i Poslednji Kralj Numenora (uzurpator, S.A. 3255–3319)",
+                                                                                                  "spouse_id": "tar_mirijela",
+                                                                                                  "spouse_name": "Tar-Mirijela"
+                                                                                                }
+                                                                                              ]
+                                                                                            }
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

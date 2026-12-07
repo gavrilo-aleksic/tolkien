@@ -1306,7 +1306,7 @@
     "mother": "morvena",
     "spouse": "nijenora",
     "children": [],
-    "description": "Turin Turambar, sin (Hurina)[hurin] i (Morvene)[morvena], bio je tragični junak Prvog doba čiji je život obeležila kletva (Melkora)[melkor]. Odrastao je kao štićenik kralja (Tingola)[tingol] u (Dorijatu)[dorijat], gde se sprijateljio sa vilovnjačkim strelcem (Belegom)[beleg]. Zbog ponosa i zlosrećnog nesporazuma napustio je dvor i postao vođa odmetnika na brdu Amon Rud, gde ih je izdao patuljak (Mim)[mim]. U tragičnoj noćnoj zbrci nehotično je ubio svog najvernijeg prijatelja Belega njegovim sopstvenim mačem (Anglaholom)[anglahol]. Nakon što je zalečio slomljeni um na (Izvorima Ivrina)[ivrin], Kao vojskovođa Nargotronda doneo je propast gradu izgradnjom mosta. U šumi Brehil ubio je Oca Zmajeva (Glaurunga)[glaurung], ali mu je zmaj na samrti otkrio strašnu istinu da mu je trudna supruga Ninijela zapravo rođena sestra (Nijenora)[nijenora]. Skrhan užasom, bacio se na sopstveni mač."
+    "description": "Turin Turambar, sin (Hurina)[hurin] i (Morvene)[morvena], bio je tragični junak Prvog doba čiji je život obeležila kletva (Melkora)[melkor]. Odrastao je kao štićenik kralja (Tingola)[tingol] u (Dorijatu)[dorijat], gde se sprijateljio sa vilovnjačkim strelcem (Belegom)[beleg]. Zbog ponosa i zlosrećnog nesporazuma napustio je dvor i postao vođa odmetnika na brdu Amon Rud, gde ih je izdao patuljak (Mim)[mim]. U tragičnoj noćnoj zbrci nehotično je ubio svog najvernijeg prijatelja Belega njegovim sopstvenim mačem (Anglaholom)[anglahol]. Nakon što je zalečio slomljeni um na (Izvorima Ivrina)[ivrin], Kao vojskovođa Nargotronda doneo je propast gradu izgradnjom mosta. U šumi (Brehil)[brehil] pod vođstvom (Brandira)[brandir] ubio je Oca Zmajeva (Glaurunga)[glaurung], ali mu je zmaj na samrti otkrio strašnu istinu da mu je trudna supruga Ninijela zapravo rođena sestra (Nijenora)[nijenora]. Skrhan užasom, bacio se na sopstveni mač."
   },
   {
     "id": "nijenora",
@@ -1419,7 +1419,9 @@
     "father": "earendil",
     "mother": "elvinga",
     "spouse": null,
-    "children": [],
+    "children": [
+      "vardamir"
+    ],
     "description": "Elros, brat blizanac (Elronda)[elrond], bio je sin (Earendila)[earendil] i (Elvinge)[elvinga]. Kada su Valari ponudili Polu-vilovnjacima izbor rase, Elros je izabrao sudbinu Smrtnih Ljudi. Zbog zasluga njegovih roditelja u Ratu Besnih, Valari su njemu i njegovom narodu dodelili ostrvo Numenor uz višestruko produžen životni vek. Krunisan je kao Tar-Minjatur, prvi Uzvišeni Kralj Numenora, i vladao je pravedno četiri stotine i deset godina. Preko njega potiče kraljevska loza Numenorejaca, iz koje su u kasnijim dobima proistekli vladari Arnora i Gondora, zaključno sa Aragornom."
   },
   {
@@ -1573,7 +1575,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Finduilas Faelivrin bila je kći kralja (Orodreta)[orodret] i princeza Nargotronda. Zbog svoje nežne lepote i hoda poput sunca na jezeru Ivrin, Vilovnjaci su je zvali Faelivrin. Bila je zaručena za Gwindora, ali se nakon njegovog povratka u nju zaljubio (Turin)[turin], prema kome je i sama gajila duboku ljubav. Prilikom Pada Nargotronda zarobili su je orci. Dok su je vodili u Angband, Turin zaveden lažima zmaja (Glaurunga)[glaurung] nije krenuo za njom. Kada su ljudi iz Brehila pokušali da je oslobode na prelazima Teiglina, orci su je prikovali kopljem za drvo kod Haudh-en-Elleth."
+    "description": "Finduilas Faelivrin bila je kći kralja (Orodreta)[orodret] i princeza Nargotronda. Zbog svoje nežne lepote i hoda poput sunca na jezeru Ivrin, Vilovnjaci su je zvali Faelivrin. Bila je zaručena za (Gvindora)[gvindor], ali se nakon njegovog povratka u nju zaljubio (Turin)[turin], prema kome je i sama gajila duboku ljubav. Prilikom Pada Nargotronda zarobili su je orci. Dok su je vodili u Angband, Turin zaveden lažima zmaja (Glaurunga)[glaurung] nije krenuo za njom. Kada su ljudi iz Brehila pokušali da je oslobode na prelazima Teiglina, orci su je prikovali kopljem za drvo kod Haudh-en-Elleth."
   },
   {
     "id": "irmo_lorien",
@@ -1885,14 +1887,14 @@
     "race": "Čovek (Numenorejac)",
     "house": "Loza Elrosa / Kuća Andunije",
     "gender": "muški",
-    "father": null,
+    "father": "amandil",
     "mother": null,
     "spouse": null,
     "children": [
       "isildur",
       "anarion"
     ],
-    "description": "Elendil Visoki bio je vođa Vernih Numenorejaca i sin Amandila, poslednjeg gospodara Andunije. Kada je oholi kralj Ar-Farazon zaveo Numenor u propast pod Sauronovim uticajem, Elendil je sa sinovima (Isildurom)[isildur] i (Anarionom)[anarion] na devet brodova pobegao od Potapanja Numenora u Srednju zemlju. Tamo je osnovao kraljevstva Arnor na severu i Gondor na jugu, postavši prvi Uzvišeni Kralj Dúnedaina. Sa kraljem (Gil-galadom)[gil_galad] sklopio je Poslednji Savez Vilovnjaka i Ljudi. U podnožju Planine Usuda lično se borio sa (Sauronom)[mairon_sauron] i pao u boju, pri čemu se njegov mač Narsil slomio pod njegovim telom."
+    "description": "Elendil Visoki bio je vođa Vernih Numenorejaca i sin (Amandila)[amandil], poslednjeg gospodara Andunije. Kada je oholi kralj (Ar-Farazon)[ar_farazon] zaveo Numenor u propast pod Sauronovim uticajem, Elendil je sa sinovima (Isildurom)[isildur] i (Anarionom)[anarion] na devet brodova pobegao od Potapanja Numenora u Srednju zemlju. Tamo je osnovao kraljevstva Arnor na severu i Gondor na jugu, postavši prvi Uzvišeni Kralj Dúnedaina. Sa kraljem (Gil-galadom)[gil_galad] sklopio je Poslednji Savez Vilovnjaka i Ljudi. U podnožju Planine Usuda lično se borio sa (Sauronom)[mairon_sauron] i pao u boju, pri čemu se njegov mač Narsil slomio pod njegovim telom."
   },
   {
     "id": "isildur",
@@ -1907,7 +1909,9 @@
     "father": "elendil",
     "mother": null,
     "spouse": null,
-    "children": [],
+    "children": [
+      "elendur"
+    ],
     "description": "Isildur je bio stariji sin (Elendila)[elendil], hrabri princ koji je u Numenoru rizikovao život da spase mladicu Belog Drveta Nimleta pre nego što ga je Sauron spalio. U Srednjoj zemlji osnovao je grad Minas Itil i vladao Gondorom zajedno sa bratom (Anarionom)[anarion]. U opsadi Barad-dura, nakon očeve pogibije, odlomkom mača Narsila odsekao je Jedinstveni Prsten sa Sauronove ruke. Odbio je savete (Elronda)[elrond] da uništi Prsten u vatri Planine Usuda, zadržavši ga kao nasledstvo svog roda. Na putu na sever upao je u zasedu orka na Poljima Perunika, gde ga je Prsten izdao skliznuvši sa prsta u reci Anduin, ostavivši ga na milost orkovskim strelama."
   },
   {
@@ -2763,5 +2767,755 @@
     "spouse": "sem",
     "children": [],
     "description": "Rozeta „Rozi” Koton bila je kći Tomlina Kotona i dugogodišnja tiha ljubav hobita (Semvajsa Gemdžija)[sem] u Okrugu. Dok je Sem bio na pogibeljnom pohodu ka Planini Usuda sa (Frodom)[frodo], Rozi je sa svojom porodicom trpela ugnjetavanje pod tiranijom razbojnika koje je predvodio (Saruman)[saruman]. Po Semovom povratku i pobedi u Bici u Uzvoju, njih dvoje su se venčali na proleće i nastanili na dvoru Bagrem sa Frodom. U srećnom i dugom braku rodila je Semu trinaestoro dece, među kojima je prvenica bila Elanora Lepa. Služila je kao stub domaćinstva i podrška Semu tokom njegovih mnogobrojnih mandata na mestu gradonačelnika Okruga. Njena smrt u dubokoj starosti navela je ožalošćenog Sema da, kao poslednji živi Nosilac Prstena, preda Crvenu knjigu kćeri Elanori i otplovi preko Mora na Zapad."
+  },
+  {
+    "id": "aldarion",
+    "name": "Tar-Aldarion",
+    "name_original": "Tar-Aldarion (Anardil)",
+    "aliases": [
+      "Aldarion",
+      "Andarion",
+      "Kralj Moreplovac",
+      "Gospodar Brodova",
+      "Anardil"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "meneldur",
+    "mother": null,
+    "spouse": "erendis",
+    "children": [
+      "ankalime"
+    ],
+    "description": "Tar-Aldarion (rođen kao Anardil) bio je šesti kralj (Numenora)[numenor], znamenit kao najveći pomorac i graditelj brodova u ranoj istoriji ostrva. Njegova neumoljiva ljubav prema Pučini navela ga je da osnuje čuveni Ceh pomoraca i provede decenije ploveći do Srednje zemlje, gde je sklopio trajno prijateljstvo sa Uzvišenim Kraljem (Gil-galadom)[gil_galad] i doneo sadnice malorna. Oženio se lepom, ali ponosnom (Erendisom)[erendis], Gospom Zapadnih zemalja, no njihov brak se raspao zbog Aldarionove neugasive čežnje za morem i dugih odsustava. Iz tog braka dobio je kćer jedinicu (Tar-Ankalimu)[ankalime]. Kako bi omogućio da ga kći nasledi na prestolu, izmenio je drevni zakon Numenora, uvevši pravo prvorodstva bez obzira na pol. Za vreme svoje vladavine osnovao je luku Vinyalondë na reci Gvatlo i upozorio oca (Tar-Meneldura)[meneldur] na buđenje nove Senke na istoku.",
+    "warnings": [
+      "U Nedovršenim pričama pripovest 'Aldarion i Erendis: Žena moreplovca' predstavlja jedini sačuvani opširni tekst o unutrašnjem životu, običajima i bračnim krizama kraljevske loze Numenora pre pojave Zla."
+    ]
+  },
+  {
+    "id": "erendis",
+    "name": "Erendis",
+    "name_original": "Erendis (Tar-Elestirnë)",
+    "aliases": [
+      "Žena moreplovca",
+      "Gospa Zapadnih zemalja",
+      "Tar-Elestirnë"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Dúnedaini Numenora",
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "aldarion",
+    "children": [
+      "ankalime"
+    ],
+    "description": "Erendis, kći Beregara iz Zapadnih zemalja Numenora, bila je supruga kralja (Tar-Aldariona)[aldarion] i majka prve vladajuće kraljice (Tar-Ankalime)[ankalime]. Zbog izuzetne lepote i dijamanta koji je nosila na čelu podarena joj je titula Tar-Elestirnë ('Gospa Zvezdane Krune'). Volela je tišinu, drveće i zelena polja Emerijena, gajeći duboki prezir i ljubomoru prema Moru koje joj je neprestano otimalo muža. Nakon niza Aldarionovih dugogodišnjih pomorskih putovanja, njihova ljubav prerasla je u hladnu gorčinu i potpuni razlaz. Povukla se na svoje imanje u Emerijenu gde je podučila kćer Ankalimu nepoverenju prema muškarcima. U poznoj starosti, shvativši da i dalje žudi za Aldarionom, tajno se uputila u luku Romeni, ali se tragično utopila u vodama zaliva."
+  },
+  {
+    "id": "ankalime",
+    "name": "Tar-Ankalime",
+    "name_original": "Tar-Ancalimë (Emerwen)",
+    "aliases": [
+      "Ankalime",
+      "Emerwen Ar-Nandë",
+      "Prva Vladajuća Kraljica",
+      "Pastirica"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "ženski",
+    "father": "aldarion",
+    "mother": "erendis",
+    "spouse": null,
+    "children": [
+      "tar_anarion"
+    ],
+    "description": "Tar-Ankalime bila je sedmi vladar i prva vladajuća kraljica u istoriji (Numenora)[numenor], kći kralja (Tar-Aldariona)[aldarion] i (Erendise)[erendis]. Odrasla je pod snažnim uticajem majčine gorčine na imanju u Emerijenu, živeći neko vreme povučeno pod tajnim imenom pastirice Emerven. Nasledila je presto zahvaljujući izmeni zakona koju je sproveo njen otac, odbacivši mnoge prosce pre nego što je pod pritiskom sklopila formalni brak sa Halakarom od Hjarastornija. Odlikovala se izuzetnom inteligencijom, lepotom i hladnom, proračunatom voljom. Tokom svoje duge vladavine prekinula je očevu politiku slanja pomoći i resursa kralju (Gil-galadu)[gil_galad] u Srednjoj zemlji, usmerivši se isključivo na unutrašnje blagostanje samog ostrva."
+  },
+  {
+    "id": "meneldur",
+    "name": "Tar-Meneldur",
+    "name_original": "Tar-Meneldur (Írimon)",
+    "aliases": [
+      "Meneldur",
+      "Irimon",
+      "Kralj Astronom",
+      "Elentirmo"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_elendil",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "aldarion"
+    ],
+    "description": "Tar-Meneldur (rođen kao Írimon) bio je peti kralj (Numenora)[numenor], poznat kao dubokoumni mudrac, zakonodavac i strastveni astronom. Podigao je visoku osmatračku kulu na severu ostrva u Forostaru, odakle je noćima posmatrao kretanje nebeskih tela i zvezda koje je postavila (Varda)[varda]. Iako je u početku sa strepnjom i negodovanjem gledao na pomorske avanture svog sina (Tar-Aldariona)[aldarion], prepoznao je njegov državnički dar. Kada je od kralja (Gil-galada)[gil_galad] primio pismo upozorenja o mračnoj sili koja se budi u Srednjoj zemlji, Meneldur je uvideo da dolaze teška ratna vremena i mudro abdicirao u korist svog sina moreplovca, smatrajući ga spremnijim za predstojeće izazove."
+  },
+  {
+    "id": "gvindor",
+    "name": "Gvindor",
+    "name_original": "Gwindor",
+    "aliases": [
+      "Gwindor",
+      "Knez Nargotronda"
+    ],
+    "race": "Vilovnjak (Noldor)",
+    "house": "Gospodari Nargotronda",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Gvindor, sin Guilinov, bio je hrabri noldorski velmoža iz (Nargotronda)[nargotrond] i zaručnik princeze (Finduilas)[finduilas]. U Bici Nebrojenih Suza, podstaknut gnevom zbog zverskog pogubljenja rođenog brata Gelmira pred očima vojske, samovoljno je jurnuo na neprijatelja i probio se do samih dveri (Angbanda)[angband]. Tamo je pao u višegodišnje ropstvo u rudnicima (Morgota)[melkor], gde je oronuo i izgubio šaku pre nego što je uspeo da pobegne. U šumi Taur-nu-Fuin pronašao je zabludelog (Turina)[turin] i pomogao (Belegu)[beleg] da ga oslobodi. Nakon Belegove tragične smrti, doveo je rastrojenog Turina na svete (Izvore Ivrina)[ivrin] gde mu je iscelio um, a potom ga uveo u Nargotrond. Iako je patio gledajući kako ga Finduilas zaboravlja zbog ljubavi prema Turinu, ostao je plemenit; uzaludno se protivio izgradnji kamenog mosta preko Naroga koji je doneo propast gradu, i junački poginuo u Bici kod Tumhalada."
+  },
+  {
+    "id": "brandir",
+    "name": "Brandir Hromi",
+    "name_original": "Brandir the Lame",
+    "aliases": [
+      "Brandir",
+      "Poglavar Brehila"
+    ],
+    "race": "Čovek (Kuća Haletina)",
+    "house": "Kuća Haletina",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Brandir Hromi, sin Handirov, bio je blagi i miroljubivi poglavar naroda Haladina u šumi (Brehil)[brehil] tokom poznog Prvog doba. Zbog hromosti od detinjstva nije bio vičan maču, ali je bio mudar iscelitelj i pravedan vođa koji je nastojao da očuva svoj narod skrivanjem od orka. Kada je na grobu (Finduilas)[finduilas] pronađena obamrla i rastrojena devojka bez sećanja, Brandir ju je negovao, nazvao Ninijela i iskreno je zavoleo. Nakon što se ona udala za (Turina)[turin] Turambara, Brandir je svedočio pogubnom dvoboju na liticama Kabed-en-Arasa gde je zmaj (Glaurung)[glaurung] pred izdisaj otkrio Ninijeli da je rođena Turinova sestra (Nijenora)[nijenora]. Kada je Brandir to saopštio Turinu, razjareni junak ga je u slepom gnevu lažno optužio za zlobnu laž i usmrtio mačem, pre nego što je shvatio istinu i sam se bacio na oštricu."
+  },
+  {
+    "id": "saeros",
+    "name": "Saros",
+    "name_original": "Saeros",
+    "aliases": [
+      "Saeros",
+      "Savetnik kralja Tingola"
+    ],
+    "race": "Vilovnjak (Nandor)",
+    "house": "Dvor Dorijata",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Saros je bio ponosni i oholi Vilovnjak iz roda Nandora koji se uzdigao do položaja visokog savetnika kralja Elu (Tingola)[tingol] u (Dorijatu)[dorijat]. Gajio je duboku netrpeljivost i zavist prema smrtnim Ljudima, a naročito prema (Turinu)[turin], koga je kralj Tingol prihvatio kao usvojenog sina. Tokom jedne gozbe u Menegrotu javno je uvredio Turina i žene Kuće Hadorove, izazvavši mladićev gnev. Sledećeg jutra Saros je iz zasede mučki napao Turina u šumi sa mačem i štitom, ali ga je Turin savladao, razoružao i naterao da nag trči kroz šumu. U paničnom strahu pred goniocem, Saros je pokušao da preskoči duboki kanjon reke Eskalduin, ali se okliznuo i razbio na oštrim stenama u rečnom ponoru, što je dovelo do Turinovog samovoljnog odlaska u odmetništvo."
+  },
+  {
+    "id": "amrot",
+    "name": "Amrot",
+    "name_original": "Amroth",
+    "aliases": [
+      "Kralj Lorijena",
+      "Amroth"
+    ],
+    "race": "Vilovnjak (Sindar)",
+    "house": "Vladari Lotlorijena",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Amrot, sin Amdira, bio je plemeniti vilovnjački kralj (Lotlorijena)[lotlorijen] u Drugom i Trećem dobu, po kome je brdo Kerin Amrot dobilo ime. Negovao je duboku i neprolaznu ljubav prema šumskoj vili (Nimrodeli)[nimrodela], koja je odbijala brak sa njim dokle god je rat i strah pretio njihovoj postojbini. Kada su Patuljci probudili Balroga u (Moriji)[morija] i tama se nadvila nad šumom, pristao je da sa njom napusti Srednju zemlju i otplovi na Zapad. Čekao ju je na brodu u južnoj luci (Pelargiru)[pelargir] i zalivu Belfalas, ali je Nimrodela zalutala u Belim planinama. Kada je iznenadna jesenja oluja pokidala užad i ponela brod na otvoreno more, Amrot je u očajanju skočio u pobesnele talase vičući njeno ime i pokušao da dopliva natrag do obale, gde se utopio. U znak sećanja na njega, rt i zamak na obali prozvani su (Dol Amrot)[dol_amrot].",
+    "warnings": [
+      "U Nedovršenim pričama Tolkin razmatra dve verzije njegovog porekla: u jednoj je sin Amdira (Sindar), dok je u ranijim beleškama smatran sinom Galadrijele i Keleborna."
+    ]
+  },
+  {
+    "id": "nimrodela",
+    "name": "Nimrodela",
+    "name_original": "Nimrodel",
+    "aliases": [
+      "Nimrodel",
+      "Gospa od Lorijena"
+    ],
+    "race": "Vilovnjak (Nandor)",
+    "house": null,
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Nimrodela je bila lepa šumska Vilovnjakinja iz roda Nandora koja je živela u kućici na granama uz bistre vodopade reke Nimrodel u (Lotlorijenu)[lotlorijen]. Volela je drevni mir šuma i govorila isključivo izvornim šumskim jezikom, tugujući zbog dolaska noldorskih prognanika i orkovskih pretnji. Bila je zaručnica kralja (Amrota)[amrot], ali je odbijala da napusti šumu sve dok senka Morije nije postala smrtonosna. Krenuvši na jug ka lukama Belfalasa gde ju je Amrot čekao, zalutala je i nestala u divljim klancima Belih planina. Prema predanju, zaspala je od iscrpljenosti kraj planinskog izvora koji ju je podsetio na zavičaj i više nikada nije pronađena, postavši tema mnogih tužnih vilovnjačkih pesama koje je u Trećem dobu pevao (Legolas)[legolas]."
+  },
+  {
+    "id": "elendur",
+    "name": "Elendur",
+    "name_original": "Elendur",
+    "aliases": [
+      "Sin Isildurov",
+      "Elendil Nalik"
+    ],
+    "race": "Čovek (Dúnadan)",
+    "house": "Loza Isildurova",
+    "gender": "muški",
+    "father": "isildur",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Elendur je bio najstariji sin kralja (Isildura)[isildur] i unuk (Elendila)[elendil] Visokog, rođen u Numenoru pre njegovog potapanja. Zbog plemenitosti, stasa i mudrosti narod ga je nazivao 'Elendil Nalik', a odlikovao se bezgraničnom odanošću svom ocu. Borio se u Ratu Poslednjeg Saveza i učestvovao u opsadi Barad-dûra. Tokom povratka na sever kroz dolinu reke (Anduin)[anduin], njihovu četu su iznenada napale nepregledne orkovske horde u Bici na Glatkim poljima. Dok su branioci ginuli pod kišom strela, Elendur je preklinjao oca da stavi (Jedinstveni Prsten)[jedinstveni_prsten], postane nevidljiv i pobegne kako Mračni teret ne bi pao neprijatelju u šake. Nakon Isildurovog odlaska, Elendur je preuzeo zapovedništvo i hrabro pao boreći se do poslednjeg daha uz vitezove Dúnedaina."
+  },
+  {
+    "id": "ohtar",
+    "name": "Ohtar",
+    "name_original": "Ohtar",
+    "aliases": [
+      "Štitonoša Isildurov",
+      "Čuvar Krhotina"
+    ],
+    "race": "Čovek (Dúnadan)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Ohtar je bio odani štitonoša i vitez kralja (Isildura)[isildur] tokom njegovog zlosrećnog marša ka Arnoru. Kada su horde orka opkolile kraljevsku četu na Glatkim poljima i kada je poraz postao neizbežan, Isildur mu je poverio sveti zadatak da po svaku cenu spase krhotine kraljevskog mača (Narsila)[anduril_narsil]. Zajedno sa jednim pratiocem, Ohtar se pod okriljem noći probio kroz neprijateljske linije pre nego što je kralj poginuo. Nakon mukotrpnog putovanja kroz neprohodne pustare i planinske prevoje, bezbedno je doneo krhotine mača u (Rivendel)[rivendel] Isildurovom najmlađem sinu Valandilu i gospodaru (Elrondu)[elrond], osiguravši očuvanje najveće kraljevske relikvije Dúnedaina."
+  },
+  {
+    "id": "kirion",
+    "name": "Kirion",
+    "name_original": "Cirion",
+    "aliases": [
+      "Kirion Namesnik",
+      "Dvanaesti Vladajući Namesnik"
+    ],
+    "race": "Čovek (Gondorac)",
+    "house": "Loza Namesnika Gondora",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Kirion je bio dvanaesti Vladajući Namesnik (Gondora)[gondor] u Trećem dobu, znamenit po državničkoj mudrosti i odvažnosti u trenucima najveće krize. Kada su divlje horde Balhota i orka preplavile severne granice i opkolile gondorsku vojsku, poslao je šestoricu očajničkih jahača na daleki sever tražeći pomoć od srodnog naroda Eoteoda. Kada je (Eorl Mladi)[eorl_mladi] stigao i doneo trijumf u Bici na Polju Kelebranta, Kirion je doneo vizionarsku odluku: poklonio je opustelu ravnicu Kalenardon Eorlovom narodu, gde je osnovano kraljevstvo (Rohan)[rohan]. Na Elendilovom grobu na brdu Halifirijen položio je večni Kirionov Zavet o uzajamnoj odbrani i savezu dva naroda, koji je ostao svetinja sve do kraja Trećeg doba."
+  },
+  {
+    "id": "eorl_mladi",
+    "name": "Eorl Mladi",
+    "name_original": "Eorl the Young",
+    "aliases": [
+      "Eorl",
+      "Gospodar Eoteoda",
+      "Prvi Kralj Rohana"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": "Kuća Eorlova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Eorl Mladi, sin Leoda, bio je poglavar severnjačkog naroda Eoteoda u dolinama Anduina i rodonačelnik vladarske dinastije kraljeva (Rohana)[rohan]. Zbog mladosti i zlatne kose nazvan je Mladi, a proslavio se ukroćivanjem Felarofa, prvog od mitskih konja mearasa koji su razumeli ljudski govor. Kada je primio poziv u pomoć od Namesnika (Kiriona)[kirion], poveo je sedam hiljada oklopljenih konjanika na usiljeni marš ka jugu. Iznenadnim jurišem sa leđa razbio je neprijateljske armije u Bici na Polju Kelebranta i spasao Gondor od propasti. U znak zahvalnosti primio je zemlju Kalenardon i položio Zavet Eorlov na Halifirijenu, postavši prvi kralj Marke. Poginuo je u borbi sa Istočnjacima na Voldojskim ravnicama i sahranjen u prvoj humci ispred (Edorasa)[edoras].",
+    "warnings": [
+      "U Nedovršenim pričama detaljno je zabeleženo Kirionovo i Eorlovo sklapanje saveza na Halifirijenu, kao i geografija i istorija dolaska Eoteoda sa severa."
+    ]
+  },
+  {
+    "id": "elfhelm",
+    "name": "Elfhelm",
+    "name_original": "Elfhelm",
+    "aliases": [
+      "Maršal Istočne Marke",
+      "Kapetan Rohana"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Elfhelm je bio odvažni kapetan i potonji maršal (Rohana)[rohan] tokom Rata za Prsten. U Bici na Gazovima Izena zapovedao je konjicom iz Edorasa, borio se uz princa (Teodreda)[teodred] i junački branio njegovo telo od orka nakon prinčeve pogibije. Zadržao je odstupnicu pred nadmoćnim silama Izengarda i povukao svoje trupe u red. Tokom pohoda na Gondor predvodio je jedan od tri velika puka jahača kralja (Teodena)[teoden]. Nije se protivio prisustvu tajanstvenog vojnika Dernhelma, odnosno kneginje (Eovine)[eovina] i hobita (Merija)[meri] u svojim redovima, okrenuvši glavu i dopustivši im da jašu u boj. Na Pelenskim poljima jurišao je na desnom krilu vojske, a nakon rata kralj (Eomer)[eomer] postavio ga je za Maršala Istočne Marke."
+  },
+  {
+    "id": "grimbold",
+    "name": "Grimbold",
+    "name_original": "Grimbold of Grimslade",
+    "aliases": [
+      "Grimbold od Grimzlejda",
+      "Vojvoda Zapadnog Prevoja"
+    ],
+    "race": "Čovek (Rohanac)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Grimbold od Grimzlejda bio je prekaljeni oficir i zamenik zapovednika (Erkenbranda)[erkenbrand] na Zapadnom Prevoju Rohana. Odigrao je herojsku ulogu u Bici na Gazovima Izena, gde je nakon pada princa (Teodreda)[teodred] držao odbrambeni bedem od štitova na zapadnoj obali reke protiv juriša Sarumanovih Uruk-haia. Njegova čelična disciplina omogućila je mnogim konjanicima da se povuku u Helmov ponor. U maršu Rohirima ka Minas Tiritu zapovedao je trećim pukom konjice. Tokom silovitog okršaja na Pelenskim poljima predvodio je pešake i konjanike u samom srcu neprijateljskih redova, gde je junački poginuo u borbi, ostavši upamćen u pesmama Rohana o palim vitezovima."
+  },
+  {
+    "id": "gan_buri_gan",
+    "name": "Gan-buri-Gan",
+    "name_original": "Ghân-buri-Ghân",
+    "aliases": [
+      "Poglavar Vosa",
+      "Vođa Drúedaina"
+    ],
+    "race": "Čovek (Drúadan)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Gan-buri-Gan bio je poglavar drevnog naroda Drúedaina (Divljih Ljudi ili Vosa) koji su obitavali u gustim prašumama Drúadanske šume podno Belih planina. Odlikovao se zdepastim stasom, oštrom pronicljivošću i dubokim poznavanjem skrivenih staza divljine, gajeći iskonsku mržnju prema orcima koje je nazivao gorkim neprijateljima. Kada je kralj (Teoden)[teoden] sa konjicom žurio u pomoć opkoljenom Minas Tiritu, Gan-buri-Gan je stupio pred kralja i ponudio pomoć svog naroda. Proveo je čitavu vojsku Rohirima kroz tajnu, zaboravljenu dolinu Kamenih kola, omogućivši im da zaobiđu mordorske zasede i neopaženo izbiju na Pelenska polja. U znak zahvalnosti, kralj (Aragorn)[aragorn] Elesar je po krunisanju zakonom proglasio Drúadansku šumu večnim i neprikosnovenim posedom Gan-buri-Gana i njegovog naroda."
+  },
+  {
+    "id": "ar_farazon",
+    "name": "Ar-Farazon Zlatni",
+    "name_original": "Ar-Pharazôn the Golden (Tar-Calion)",
+    "aliases": [
+      "Ar-Pharazôn",
+      "Tar-Kalion",
+      "Farazon Zlatni",
+      "Poslednji Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": "tar_mirijela",
+    "children": [],
+    "description": "Ar-Farazon Zlatni (na kvenijskom Tar-Calion) bio je dvadeset četvrti i poslednji kralj (Numenora)[numenor], najmoćniji i najoholiji tiranin među Ljudima. Nasilno je uzurpirao presto oženivši svoju sestru od strica Tar-Mírijelu protiv njene volje. Sa nepreglednom ratnom flotom iskrcao se u Umbaru i primorao samog (Saurona)[mairon_sauron] da se ponizno preda bez borbe. Dovodi Saurona kao zarobljenika u (Armenelos)[armelos], gde je lukavi Maja brzo postao kraljev glavni savetnik i zaveo ga kultom obožavanja (Melkora)[melkor] i ljudskim žrtvama. Iz straha od starosti i smrti, Sauron ga je ubedio da sagradi Veliku armadu i napadne besmrtne zemlje (Valinora)[valinor] kako bi silom oteo večni život. Kada je stupio na obale Amana, (Eru Iluvatar)[eru_iluvatar] je promenio oblik sveta, potopio Numenor pod okean, a Farazona i njegovu vojsku zatrpao pod odvaljenim planinama u Pećinama Zaboravljenih do Poslednje Bitke."
+  },
+  {
+    "id": "amandil",
+    "name": "Amandil",
+    "name_original": "Amandil",
+    "aliases": [
+      "Gospodar Andunije",
+      "Vođa Vernih"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Loza Elrosa / Kuća Andunije",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "elendil"
+    ],
+    "description": "Amandil, sin Numendilov, bio je osamnaesti i poslednji gospodar kneževine Andunije na zapadu (Numenora)[numenor], otac (Elendila)[elendil] Visokog i deda (Isildura)[isildur] i (Anariona)[anarion]. U mladosti je bio bliski prijatelj kralja (Ar-Farazona)[ar_farazon], ali se otvoreno usprotivio Sauronovom mračnom kultu i stao na čelo proganjanih Vernih Numenorejaca. Kada je saznao da kralj priprema napad na Valinor, shvatio je da ostrvu preti potpuno uništenje. Poput svog slavnog pretka (Earendila)[earendil], doneo je očajničku odluku da sa tri verna sluge tajno isplovi noću na malom brodu ka Zabranjenom Zapadu, kako bi izmolio milost i oproštaj od (Valara)[valari]. Njegova sudbina ostala je obavijena tajnom, ali je njegovom sinu Elendilu pošlo za rukom da na devet brodova sačuva preživele i utemelji kraljevstva Dúnedaina u Srednjoj zemlji."
+  },
+  {
+    "id": "vardamir",
+    "name": "Vardamir Nolimon",
+    "name_original": "Vardamir Nólimon",
+    "aliases": [
+      "Vardamir",
+      "Nólimon",
+      "Drugi Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "elros",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_amandil"
+    ],
+    "description": "Vardamir Nólimon bio je najstariji sin kralja (Elrosa)[elros] Tar-Minjatura. Odlikovao se velikom ljubavlju prema drevnim predanjima i učenosti Eldara, zbog čega je prozvan Nólimon ('Učeni'). Kada je njegov otac umro nakon četiri veka vladavine, Vardamir je već bio u dubokoj starosti i odbio je da lično primi žezlo, smesta prepustivši presto svom sinu (Tar-Amandilu)[tar_amandil]. Ipak, zvanično se u analima Numenora vodi kao drugi kralj koji je vladao jednu godinu, čime je uspostavio drevni plemeniti običaj da numenorejski kraljevi predaju vlast naslednicima pre nego što ih sustigne staračka nemoć."
+  },
+  {
+    "id": "tar_amandil",
+    "name": "Tar-Amandil",
+    "name_original": "Tar-Amandil",
+    "aliases": [
+      "Treći Kralj Numenora",
+      "Amandil Stariji"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "vardamir",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_elendil"
+    ],
+    "description": "Tar-Amandil bio je treći kralj (Numenora)[numenor], unuk (Elrosa)[elros] Tar-Minjatura i sin (Vardamira)[vardamir] Nólimona. Vladao je sto četrdeset osam godina u periodu mira, prosperiteta i ranog procvata numenorejske kulture i pomorstva. Za vreme njegove duge i mudre vladavine narod Edajna se umnožio i naselio sve delove ostrva, dok su se prijateljske veze sa Vilovnjacima sa Zapada i kraljem (Gil-galadom)[gil_galad] u Srednjoj zemlji produbljivale. Poštujući očev primer, predao je kraljevsko žezlo svom sinu (Tar-Elendilu)[tar_elendil] pre svoje smrti."
+  },
+  {
+    "id": "tar_elendil",
+    "name": "Tar-Elendil",
+    "name_original": "Tar-Elendil (Parmaitë)",
+    "aliases": [
+      "Četvrti Kralj Numenora",
+      "Parmaitë"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_amandil",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "silmarien",
+      "meneldur"
+    ],
+    "description": "Tar-Elendil, nazvan Parmaitë ('Pisaće Ruke'), bio je četvrti kralj (Numenora)[numenor], učenjak i pisac koji je sastavio mnoge rane zapise o tradiciji Edajna. Za vreme njegove vladavine numenorejski moreplovac Veantur prvi put je zaplovio natrag u Srednju zemlju i prispeo u Sive Luke kod gospodara (Kirdana)[kirdan]. Njegova najstarija kći bila je (Silmarijena)[silmarien], od koje je potekla znamenita loza Gospodara Andunije i potonji kraljevi (Elendil)[elendil] i (Aragorn)[aragorn]. Po tadašnjem zakonu koji je davao prednost muškim naslednicima, krunu je nasledio njegov sin (Tar-Meneldur)[meneldur]."
+  },
+  {
+    "id": "silmarien",
+    "name": "Silmarijena",
+    "name_original": "Silmariën",
+    "aliases": [
+      "Silmariën",
+      "Gospa od Andunije",
+      "Pretkinja Kraljeva"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Loza Elrosa / Kuća Andunije",
+    "gender": "ženski",
+    "father": "tar_elendil",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Silmarijena je bila najstarije dete kralja (Tar-Elendila)[tar_elendil] i unuka (Tar-Amandila)[tar_amandil]. Iako po tadašnjim običajima Numenora nije mogla da nasledi kraljevsko žezlo koje je pripalo njenom mlađem bratu (Tar-Menelduru)[meneldur], Silmarijena je postala rodonačelnica najplemenitije loze na ostrvu. Njen sin Valandil postao je prvi Gospodar Andunije na zapadnoj obali Numenora. Preko njene loze sačuvan je čuveni (Barahirov prsten)[barahirov_prsten] i verna tradicija poštovanja Vilovnjaka i Valara, koja je vekovima kasnije preko (Amandila)[amandil] dovela do spasenja Vernih pod vođstvom (Elendila)[elendil] Visokog."
+  },
+  {
+    "id": "tar_anarion",
+    "name": "Tar-Anarion",
+    "name_original": "Tar-Anárion",
+    "aliases": [
+      "Osmi Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": null,
+    "mother": "ankalime",
+    "spouse": null,
+    "children": [
+      "tar_surion"
+    ],
+    "description": "Tar-Anarion bio je osmi kralj (Numenora)[numenor], sin kraljice (Tar-Ankalime)[ankalime] i Halakara od Hjarastornija. Iako je trpeo pritisak majčine hladne i teške naravi, nasledio je krunu i vladao mirno osamdeset četiri godine. Za vreme njegove vladavine Numenor je održavao trgovačke veze i stabilnost, a Anarion je predao žezlo svom mlađem sinu (Tar-Surionu)[tar_surion], nakon što su se njegove dve starije sestre odrekle prava na presto."
+  },
+  {
+    "id": "tar_surion",
+    "name": "Tar-Surion",
+    "name_original": "Tar-Súrion",
+    "aliases": [
+      "Deveti Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_anarion",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_telperien"
+    ],
+    "description": "Tar-Surion bio je deveti kralj (Numenora)[numenor], mlađi sin kralja (Tar-Anariona)[tar_anarion]. Vladao je u doba kada su se u Srednjoj zemlji kovali Prstenovi Moći i kada je (Sauron)[mairon_sauron] počeo da širi svoj mračni uticaj među Ljudima na istoku i jugu. Održavao je odbrambenu pripravnost ostrva i predao vlast svojoj starijoj kćeri (Tar-Telperijeni)[tar_telperien]."
+  },
+  {
+    "id": "tar_telperien",
+    "name": "Tar-Telperijena",
+    "name_original": "Tar-Telperiën",
+    "aliases": [
+      "Druga Vladajuća Kraljica",
+      "Telperien"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "ženski",
+    "father": "tar_surion",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Tar-Telperijena bila je deseti vladar i druga vladajuća kraljica (Numenora)[numenor], kći kralja (Tar-Suriona)[tar_surion]. Bila je dugovečna i ponosna vladarka koja je odbila da se uda i nije ostavila potomstvo. Tokom njene duge vladavine Sauron je napao Eregion i pobio kovače Prstenova Moći. Pošto nije imala dece, nasledio ju je njen sinovac (Tar-Minastir)[tar_minastir], sin njenog mlađeg brata Isilma."
+  },
+  {
+    "id": "tar_minastir",
+    "name": "Tar-Minastir",
+    "name_original": "Tar-Minastir",
+    "aliases": [
+      "Jedanaesti Kralj Numenora",
+      "Spasitelj Vilovnjaka"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_kirijatan"
+    ],
+    "description": "Tar-Minastir bio je jedanaesti kralj (Numenora)[numenor], sin princa Isilma i sinovac kraljice (Tar-Telperijene)[tar_telperien]. Voleo je Vilovnjake i sagradio visoku kulu na brdu Oromet odakle je gledao ka Zapadu. Kada je (Sauron)[mairon_sauron] opustošio Eregion i pritisnuo Uzvišenog Kralja (Gil-galada)[gil_galad], Minastir je poslao ogromnu numenorejsku ratnu flotu u Srednju zemlju. Numenorejske trupe su do nogu potukle Sauronove armije u Bici kod reke Gvatlo i proterale Mračnog Gospodara u Mordor. Nasledio ga je sin (Tar-Kirijatan)[tar_kirijatan]."
+  },
+  {
+    "id": "tar_kirijatan",
+    "name": "Tar-Kirijatan",
+    "name_original": "Tar-Ciryatan (The Shipbuilder)",
+    "aliases": [
+      "Dvanaesti Kralj Numenora",
+      "Brodograditelj"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_minastir",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_atanamir"
+    ],
+    "description": "Tar-Kirijatan (Brodograditelj) bio je dvanaesti kralj (Numenora)[numenor], sin (Tar-Minastira)[tar_minastir]. Sagradio je moćnu flotu velikih brodova i plovio daleko na jug i istok Srednje zemlje, gde je nametnuo teške poreze domorodačkim narodima i počeo da gomila zlato i drago kamenje. Za vreme njegove vladavine među Numenorejcima su se javili prvi znaci oholosti i pohlepe. Pod pritiskom je predao žezlo svom sinu (Tar-Atanamiru)[tar_atanamir]."
+  },
+  {
+    "id": "tar_atanamir",
+    "name": "Tar-Atanamir Veliki",
+    "name_original": "Tar-Atanamir the Great",
+    "aliases": [
+      "Trinaesti Kralj Numenora",
+      "Atanamir Neumoljivi"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_kirijatan",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_ankalimon"
+    ],
+    "description": "Tar-Atanamir Veliki bio je trinaesti kralj (Numenora)[numenor], pod čijom se vladavinom prvi put javno pojavila Senka nad ostrvom. Bio je ohol i pohlepan vladar koji je otvoreno prigovarao Zabrani Valara i tražio besmrtnost. Odbacio je savete glasnika koje je poslao (Manve)[manwe], postavši prvi kralj koji je odbio da dobrovoljno preda žezlo pre smrti, držeći se vlasti do svog poslednjeg daha u staračkom rastrojstvu. Nasledio ga je sin (Tar-Ankalimon)[tar_ankalimon]."
+  },
+  {
+    "id": "tar_ankalimon",
+    "name": "Tar-Ankalimon",
+    "name_original": "Tar-Ancalimon",
+    "aliases": [
+      "Četrnaesti Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_atanamir",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_telemajte"
+    ],
+    "description": "Tar-Ankalimon bio je četrnaesti kralj (Numenora)[numenor], sin (Tar-Atanamira)[tar_atanamir]. Za vreme njegove vladavine došlo je do dubokog i trajnog rascepa u narodu Numenora: većina se priklonila Kraljevim Ljudima koji su odbacivali Vilovnjake i kvenijski jezik, dok je manjina ostala verna Valarima (Verni ili Elendili) pod zaštitom Gospodara Andunije. Prestao je da održava hram na (Meneltarmi)[meneltarma]. Nasledio ga je sin (Tar-Telemajte)[tar_telemajte]."
+  },
+  {
+    "id": "tar_telemajte",
+    "name": "Tar-Telemajte",
+    "name_original": "Tar-Telemmaitë",
+    "aliases": [
+      "Petnaesti Kralj Numenora",
+      "Ljubitelj Srebra"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_ankalimon",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_vanimelde"
+    ],
+    "description": "Tar-Telemajte bio je petnaesti kralj (Numenora)[numenor], sin (Tar-Ankalimona)[tar_ankalimon]. Bio je poznat po opsesivnoj ljubavi prema srebru i retkom metalu mitrilu, terajući svoje podanike da neumorno tragaju za rudama u Srednjoj zemlji. Vladao je sto četrdeset godina, a nasledila ga je kći (Tar-Vanimelda)[tar_vanimelde]."
+  },
+  {
+    "id": "tar_vanimelde",
+    "name": "Tar-Vanimelda",
+    "name_original": "Tar-Vanimeldë",
+    "aliases": [
+      "Šesnaesti Vladar Numenora",
+      "Treća Vladajuća Kraljica"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "ženski",
+    "father": "tar_telemajte",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_alkarin"
+    ],
+    "description": "Tar-Vanimelda bila je šesnaesti vladar i treća vladajuća kraljica (Numenora)[numenor], kći (Tar-Telemajtea)[tar_telemajte]. Nije marila za državničke poslove i vladavinu, posvetivši se muzici, plesu i raskoši, dok je stvarnu vlast vršio njen suprug Herukalmo. Nakon njene smrti Herukalmo je na prevaru zadržao žezlo, pre nego što je presto preuzeo njihov zakoniti sin (Tar-Alkarin)[tar_alkarin]."
+  },
+  {
+    "id": "tar_alkarin",
+    "name": "Tar-Alkarin",
+    "name_original": "Tar-Alcarin",
+    "aliases": [
+      "Sedamnaesti Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": null,
+    "mother": "tar_vanimelde",
+    "spouse": null,
+    "children": [
+      "tar_kalmakil"
+    ],
+    "description": "Tar-Alkarin bio je sedamnaesti kralj (Numenora)[numenor], sin kraljice (Tar-Vanimelde)[tar_vanimelde]. Povratio je žezlo nakon očeve uzurpacije i vladao sto godina. Tokom njegove vladavine Senka nad Numenorom je nastavila da se produbljuje, a jaz između Kraljevih Ljudi i Vernih postajao je sve širi. Nasledio ga je sin (Tar-Kalmakil)[tar_kalmakil]."
+  },
+  {
+    "id": "tar_kalmakil",
+    "name": "Tar-Kalmakil",
+    "name_original": "Tar-Calmacil (Ar-Belzagar)",
+    "aliases": [
+      "Osamnaesti Kralj Numenora",
+      "Ar-Belzagar"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_alkarin",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_ardamin"
+    ],
+    "description": "Tar-Kalmakil bio je osamnaesti kralj (Numenora)[numenor], poznat kao veliki vojskovođa koji je u mladosti osvojio prostrane obale Srednje zemlje i potisnuo Sauronove snage. Bio je prvi kralj koji je uzeo i zvanično adunajsko ime — Ar-Belzagar. Nasledio ga je sin (Tar-Ardamin)[tar_ardamin]."
+  },
+  {
+    "id": "tar_ardamin",
+    "name": "Tar-Ardamin",
+    "name_original": "Tar-Ardamin (Ar-Abattârik)",
+    "aliases": [
+      "Devetnaesti Kralj Numenora",
+      "Ar-Abattârik"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_kalmakil",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "ar_adunahor"
+    ],
+    "description": "Tar-Ardamin (na adunajskom Ar-Abattârik) bio je devetnaesti kralj (Numenora)[numenor], sin (Tar-Kalmakila)[tar_kalmakil]. Vladao je sedamdeset četiri godine u vreme kada se neprijateljstvo prema Valarima sve otvorenije ispoljavalo na dvoru u Armenelosu. Nasledio ga je sin (Ar-Adunahor)[ar_adunahor].",
+    "warnings": [
+      "U Dodacima Gospodara Prstenova Tar-Ardamin je slučajno izostavljen sa spiska kraljeva, ali je u Nedovršenim pričama potvrđen kao devetnaesti vladar Numenora."
+    ]
+  },
+  {
+    "id": "ar_adunahor",
+    "name": "Ar-Adunahor",
+    "name_original": "Ar-Adûnakhôr (Tar-Herunúmen)",
+    "aliases": [
+      "Dvadeseti Kralj Numenora",
+      "Gospodar Zapada"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "tar_ardamin",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "ar_zimraton"
+    ],
+    "description": "Ar-Adunahor bio je dvadeseti kralj (Numenora)[numenor] i prvi koji je preuzeo presto isključivo pod adunajskim imenom umesto kvenijskog. Njegovo ime značilo je 'Gospodar Zapada', što su Verni smatrali vrhuncem bogohuljenja jer je ta titula pripadala isključivo (Manveu)[manwe]. Zabranio je upotrebu vilovnjačkih jezika na dvoru i proglasio dolazak vilovnjačkih lađa izdajom. Nasledio ga je sin (Ar-Zimraton)[ar_zimraton]."
+  },
+  {
+    "id": "ar_zimraton",
+    "name": "Ar-Zimraton",
+    "name_original": "Ar-Zimrathon (Tar-Hostamir)",
+    "aliases": [
+      "Dvadeset prvi Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "ar_adunahor",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "ar_sakaltor"
+    ],
+    "description": "Ar-Zimraton (Tar-Hostamir) bio je dvadeset prvi kralj (Numenora)[numenor], sin (Ar-Adunahora)[ar_adunahor]. Nastavio je očevu politiku gušenja vilovnjačkog jezika i progona Vernih, udaljavajući Numenor sve dalje od saveza sa Eldarima. Vladao je sedamdeset jednu godinu, a nasledio ga je sin (Ar-Sakaltor)[ar_sakaltor]."
+  },
+  {
+    "id": "ar_sakaltor",
+    "name": "Ar-Sakaltor",
+    "name_original": "Ar-Sakalthôr (Tar-Falassion)",
+    "aliases": [
+      "Dvadeset drugi Kralj Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "ar_zimraton",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "ar_gimilzor"
+    ],
+    "description": "Ar-Sakaltor (Tar-Falassion) bio je dvadeset drugi kralj (Numenora)[numenor], sin (Ar-Zimratona)[ar_zimraton]. Njegova vladavina protekla je u senci sve dublje tmine i verskog razdora na ostrvu, a nasledio ga je njegov sin (Ar-Gimilzor)[ar_gimilzor]."
+  },
+  {
+    "id": "ar_gimilzor",
+    "name": "Ar-Gimilzor",
+    "name_original": "Ar-Gimilzôr (Tar-Telemnar)",
+    "aliases": [
+      "Dvadeset treći Kralj Numenora",
+      "Progonioc Vernih"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "ar_sakaltor",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_palantir"
+    ],
+    "description": "Ar-Gimilzor bio je dvadeset treći kralj (Numenora)[numenor] i najljući protivnik Vernih pre pada carstva. Potpuno je zabranio upotrebu vilovnjačkih jezika, zapustio Beli Drvo i zabranio prinose na svetoj gori (Meneltarmi)[meneltarma]. Nasilno je preselio sve preostale Verne sa zapada ostrva pod prismotru u istočnu luku Romeni. Iz braka sa kraljicom Inzilbet, potajnom pripadnicom Vernih, rodio se njegov stariji sin (Tar-Palantir)[tar_palantir] koji je pokušao da pokaje kraljevstvo, i mlađi sin Gimilhad, otac zloglasnog (Ar-Farazona)[ar_farazon]."
+  },
+  {
+    "id": "tar_palantir",
+    "name": "Tar-Palantir",
+    "name_original": "Tar-Palantir (Inziladûn)",
+    "aliases": [
+      "Dvadeset četvrti Vladar Numenora",
+      "Pokajnik",
+      "Inziladûn"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "muški",
+    "father": "ar_gimilzor",
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "tar_mirijela"
+    ],
+    "description": "Tar-Palantir (rođen kao Inziladûn) bio je dvadeset četvrti vladar (Numenora)[numenor], koji se pod uticajem majke Inzilbet iskreno pokajao za grehe svojih predaka. Uzeo je kraljevsko ime na kvenijskom jeziku, ponovo negovao Beli Drvo Nimlet i redovno prinosio molitve Eruu na (Meneltarmi)[meneltarma]. Često se peo na kulu kralja Minastira nadajući se dolasku lađa sa Zapada, ali oproštaj nije stigao jer se većina naroda nije pokajala. Njegova kći jedinica bila je zakonita naslednica krune (Tar-Mirijela)[tar_mirijela]. Posle Palantirove smrti, njegov sinovac (Ar-Farazon)[ar_farazon] nasilno je prigrabio presto."
+  },
+  {
+    "id": "tar_mirijela",
+    "name": "Tar-Mirijela",
+    "name_original": "Tar-Míriel (Ar-Zimraphel)",
+    "aliases": [
+      "Tar-Míriel",
+      "Ar-Zimraphel",
+      "Pravedna Kraljica Numenora"
+    ],
+    "race": "Čovek (Numenorejac)",
+    "house": "Kraljevska kuća Numenora",
+    "gender": "ženski",
+    "father": "tar_palantir",
+    "mother": null,
+    "spouse": "ar_farazon",
+    "children": [],
+    "description": "Tar-Mirijela (na adunajskom Ar-Zimraphel) bila je kći kralja (Tar-Palantira)[tar_palantir] i zakonita naslednica kraljevskog žezla (Numenora)[numenor]. Nakon očeve smrti, njen brat od strica (Ar-Farazon)[ar_farazon] prisilio ju je na brak protiv njene volje i protiv zakona Numenora, uzurpiravši presto i promenivši njeno ime u Ar-Zimraphel. Mirijela je ostala verna u srcu tokom vladavine straha i Sauronovih ljudskih žrtava. Kada su podigli Veliku armadu i kada je usledio božanski gnev (Iluvatara)[eru_iluvatar], Mirijela je pokušala da se popne na sveti vrh (Meneltarme)[meneltarma], ali ju je džinovski plimni talas progutao na obroncima planine prilikom Potapanja Numenora."
   }
 ]
