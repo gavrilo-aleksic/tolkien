@@ -317,7 +317,10 @@
     "gender": "muški",
     "father": null,
     "mother": null,
-    "spouse": "mirijela",
+    "spouse": [
+      "mirijela",
+      "indis"
+    ],
     "children": [
       "feanor",
       "fingolfin",

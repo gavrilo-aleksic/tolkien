@@ -2,6 +2,11 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [2.0.0] - 2026-12-07
+- Polje „spouse” sada može da sadrži više supružnika: (Finve)[finve] je povezan i sa (Mirijelom)[mirijela] i sa (Indis)[indis].
+- Nove lokacije: (Humke)[humke], (Tarbad)[tarbad], (Erijador)[erijador], (Lindon)[lindon].
+- Dopunjeni alijasi: (Osirijand)[osirijand].
+
 ## [1.7.0] - 2026-12-07
 - Nove lokacije: (Fornost)[fornost], (Artedain)[artedain], (Kardolan)[kardolan], (Rudaur)[rudaur].
 - Povezani opisi sa novim kraljevstvima: (Arnor)[arnor], (Angmar)[angmar], (Arvedui)[arvedui].

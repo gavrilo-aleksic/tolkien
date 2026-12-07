@@ -581,7 +581,7 @@
     "name_original": "Ossiriand",
     "aliases": [
       "Zemlja Sedam Reka",
-      "Lindon",
+      "Lindon (staro ime iz Prvog doba)",
       "Zeleni Vilovnjaci"
     ],
     "type": "Regija",
@@ -2050,6 +2050,86 @@
       "map_id": "map_middle_earth",
       "x": 40,
       "y": 23
+    }
+  },
+  {
+    "id": "humke",
+    "name": "Humke",
+    "name_original": "Barrow-downs (Tyrn Gorthad)",
+    "aliases": [
+      "Tyrn Gorthad",
+      "Humke Kardolana"
+    ],
+    "type": "Znamenitost",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Humke (Tyrn Gorthad) bile su niz travnatih brda između Stare šume i (Brila)[bril], drevno groblje (Dúnedaina)[dunedajni] u (Kardolanu)[kardolan]. Posle ratova sa (Angmarom)[angmar] i Velike kuge 1636. godine Trećeg doba grobovi su ostali bez zaštite, a zle utvare zaposele su opustele grobnice. U jednoj od njih utvara je zarobila Hobite (Froda)[frodo], (Sema)[sem], (Merija)[meri] i (Pipina)[pipin] na putu ka Rivendelu, a spasao ih je (Tom Bombadil)[tom_bombadil]. Iz blaga umrlih Tom im je poklonio drevne numenorejske bodeže, nekada kovane za borbu protiv Angmara.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 29.8,
+      "y": 32.2
+    }
+  },
+  {
+    "id": "tarbad",
+    "name": "Tarbad",
+    "name_original": "Tharbad",
+    "aliases": [
+      "Tharbad",
+      "Grad na Gvatlu"
+    ],
+    "type": "Grad",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Tarbad (Tharbad) bio je drevni grad i rečna luka na južnoj granici (Kardolana)[kardolan], na mestu gde Zeleni put prelazi reku Gvatlo. Još u vreme (Arnora)[arnor] bio je najvažniji prelaz i pristanište na putu između severnih i južnih zemalja Erijadora. Posle Velike kuge 1636. godine Trećeg doba grad je gotovo opusteo, a velike poplave 2912. godine razorile su most i naselje. Od njega su ostale samo ruševine i plićak kroz koji su putnici i dalje prelazili reku.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 30,
+      "y": 41
+    }
+  },
+  {
+    "id": "erijador",
+    "name": "Erijador",
+    "name_original": "Eriador",
+    "aliases": [
+      "Eriador"
+    ],
+    "type": "Regija",
+    "region": "Srednja zemlja",
+    "rulers": [],
+    "notable_inhabitants": [],
+    "description": "Erijador (Eriador) bila je prostrana, retko naseljena zemlja na severozapadu Srednje zemlje, između Plavih planina i (Maglenih planina)[maglene_planine]. U njoj su se nalazili (Lindon)[lindon], kraljevstvo (Arnor)[arnor] sa (Artedainom)[artedain], (Kardolanom)[kardolan] i (Rudaurom)[rudaur], kao i (Okrug)[okrug], (Bril)[bril] i (Rivendel)[rivendel]. Posle pada Arnora zemlja je opustela, a njome su lutali samo rendžeri Severa, potomci Dúnedaina. Kroz Erijador su se protezali Veliki istočni put i Zeleni put, kojima su putovali Hobiti iz Okruga i Nosioci Prstena.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 34,
+      "y": 31
+    }
+  },
+  {
+    "id": "lindon",
+    "name": "Lindon",
+    "name_original": "Lindon",
+    "aliases": [
+      "Forlindon i Harlindon",
+      "Vilovnjačko kraljevstvo na zapadu"
+    ],
+    "type": "Kraljevstvo",
+    "region": "Srednja zemlja",
+    "rulers": [
+      "gil_galad",
+      "kirdan"
+    ],
+    "notable_inhabitants": [
+      "elrond"
+    ],
+    "description": "Lindon je bio vilovnjačko kraljevstvo na krajnjem zapadu Srednje zemlje, ostatak (Belerijanda)[belerijand] zapadno od Plavih planina koji je preživeo potop. Posle Rata Gneva ovde su se okupili preživeli (Noldori)[noldori] i (Sindari)[sindari] pod vlašću Uzvišenog Kralja (Gil-galada)[gil_galad]. Na obali Zaliva Lun podignute su (Sive Luke)[sive_luke], kojima je upravljao (Kirdan Brodograditelj)[kirdan], a zemlja je bila podeljena na Forlindon severno i Harlindon južno od zaliva. U Lindonu je boravio i (Elrond)[elrond], Gil-galadov glasnik, pre nego što je osnovao utočište Rivendel. Kada je (Sauron)[mairon_sauron] u Drugom dobu opustošio Eregion i pritisnuo Gil-galada, Lindon je spasla tek flota koju je poslao (Tar-Minastir)[tar_minastir]. Vojska Lindona učestvovala je u Poslednjem Savezu, u kome je Gil-galad poginuo na padinama Planine Usuda. Posle njegove smrti Lindonom je upravljao Kirdan, a u Trećem dobu Vilovnjaci iz Lindona pomagali su Artedainu protiv Angmara. Na istočnim granicama kraljevstva, u Plavim planinama, imali su svoje rudnike i (Patuljci)[patuljci], koji su s Vilovnjacima održavali dobre odnose. Posle Rata za Prsten odavde su otplovili poslednji Nosioci Prstena, a Lindon se vremenom ispraznio.",
+    "coordinates": {
+      "map_id": "map_middle_earth",
+      "x": 16,
+      "y": 26.5
     }
   }
 ]
