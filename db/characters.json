@@ -3551,9 +3551,210 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Enerdhil je bio noldorski draguljar iz skrivenog grada (Gondolina)[gondolin], poznat kao majstor obrade dragog kamenja. Prema Tolkinovim kasnijim spisima, izradio je zeleni vilovnjački kamen Elessar i poklonio ga (Idril)[idril]. Kamen je vekovima kasnije stigao do (Galadrijele)[galadrijela], koja ga je predala (Aragornu)[aragorn], po čijem je kraljevskom imenu Elesar kasnije postao poznat.",
+    "description": "Enerdhil je bio noldorski draguljar iz skrivenog grada (Gondolina)[gondolin], poznat kao majstor obrade dragog kamenja. Prema Tolkinovim kasnijim spisima, izradio je zeleni vilovnjački kamen Elessar i poklonio ga (Idril)[idril]. Kamen je kasnije stigao do (Galadrijele)[galadrijela], koja ga je predala (Aragornu)[aragorn]. Po tom kamenu Aragorn je dobio kraljevsko ime Elessar.",
     "warnings": [
-      "Enerdhil se ne sme mešati sa tvorcem Elendilmira, čiji tvorac u izvorima nije imenovan. Njegova sudbina posle pada Gondolina nije poznata."
+      "Enerdhil je poznat samo kao tvorac kamena Elessar. Sudbina kamena između Idril i Galadrijele kao i Enerdhilova sudbina posle pada Gondolina nisu jasno opisane."
+    ]
+  },
+  {
+    "id": "eldakar",
+    "name": "Eldakar",
+    "name_original": "Eldacar (Vinitharya)",
+    "aliases": [
+      "Vinitarija",
+      "Kralj Gondora",
+      "Prognani kralj"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "valakar",
+    "mother": "vidumavi",
+    "spouse": null,
+    "children": [
+      "ornendil",
+      "aldamir"
+    ],
+    "description": "Eldakar je bio kralj Gondora, sin kralja (Valakara)[valakar] i (Vidumavi)[vidumavi], kćeri severnjačkog kralja Vidugavije iz Rovaniona. Zbog majke iz naroda Severnjaka, na severu je bio poznat kao Vinitarija, a gondorsko plemstvo ga je smatralo polukrvnim naslednikom koji nije dostojan prestola. Iz tog nezadovoljstva izbio je Rat među rođacima, u kome je pobunjenike predvodio zapovednik flote (Kastamir)[kastamir]. (Osgilijat)[osgilijat] je tokom opsade zapaljen, a u požaru je izgubljen jedan od palantira. Eldakar je pobegao na sever, u Rovanion, među majčin narod. Kastamir je deset godina vladao Gondorom kao uzurpator, ali ga je surovost okrenula protiv sopstvenih pristalica. Eldakar se vratio sa severnjačkom vojskom, ubio Kastamira u bici kod Prelaza Erui i povratio presto. Kastamirovi sinovi pobegli su u Umbar, gde su postali gusari i odakle su vekovima napadali Gondor. Imao je sinove (Ornendila)[ornendil] i (Aldamira)[aldamir].",
+    "warnings": [
+      "Tolkin ga imenuje kao Eldacar, a na severu kao Vinitharya, pa se u izvorima javljaju oba oblika."
+    ]
+  },
+  {
+    "id": "valakar",
+    "name": "Valakar",
+    "name_original": "Valacar",
+    "aliases": [
+      "Kralj Gondora"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "romendakil_ii",
+    "mother": null,
+    "spouse": "vidumavi",
+    "children": [
+      "eldakar"
+    ],
+    "description": "Valakar je bio kralj Gondora i sin (Romendakila II)[romendakil_ii]. Kao mladić boravio je kao izaslanik među Severnjacima u Rovanionu, gde se oženio (Vidumavi)[vidumavi], kćerkom tamošnjeg kralja Vidugavije. Taj brak gondorsko plemstvo nikada nije prihvatilo, a njihov sin (Eldakar)[eldakar] izazvao je Rat među rođacima.",
+    "warnings": [
+      "Izvori retko navode detalje Valakarovog života, pa su ovde navedeni samo događaji vezani za Eldakara."
+    ]
+  },
+  {
+    "id": "vidumavi",
+    "name": "Vidumavi",
+    "name_original": "Vidumavi",
+    "aliases": [
+      "Kći kralja Rovaniona"
+    ],
+    "race": "Čovek (Severnjak)",
+    "house": null,
+    "gender": "ženski",
+    "father": null,
+    "mother": null,
+    "spouse": "valakar",
+    "children": [
+      "eldakar"
+    ],
+    "description": "Vidumavi je bila kći severnjačkog kralja Vidugavije iz Rovaniona i supruga gondorskog kralja (Valakara)[valakar]. Iz tog braka rođen je (Eldakar)[eldakar], čije je severnjačko poreklo po majci bilo povod da gondorsko plemstvo povede Rat među rođacima.",
+    "warnings": [
+      "Izvori navode samo njeno poreklo i brak, bez daljih detalja o njenom životu."
+    ]
+  },
+  {
+    "id": "kastamir",
+    "name": "Kastamir",
+    "name_original": "Castamir the Usurper",
+    "aliases": [
+      "Uzurpator",
+      "Kastamir Uzurpator",
+      "Zapovednik flote"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Kastamir je bio zapovednik gondorske flote i unuk (Kalimehtara)[kalimehtar], mlađeg brata kralja (Romendakila II)[romendakil_ii], pa srodnik kraljevske kuće. Predvodio je pobunu protiv kralja (Eldakara)[eldakar] u Ratu među rođacima. Pobunjenici su zauzeli (Osgilijat)[osgilijat] i naterali Eldakara u izgnanstvo, a Kastamir je deset godina vladao Gondorom kao uzurpator. Okrutnost njegove vlasti okrenula je Gondorce protiv njega, a Eldakar ga je pri povratku ubio u bici kod Prelaza Erui. Njegovi sinovi pobegli su u Umbar, gde su postali gusari i napadali Gondor, a njegovi praunuci bili su (Angamajte)[angamajte] i (Sangahjando)[sangahjando].",
+    "warnings": [
+      "Kastamirov otac, Kalimehtarov sin, nije imenovan u izvorima, pa su \"father\" i \"children\" ostali prazni, a veza sa praunucima navedena je samo u opisu."
+    ]
+  },
+  {
+    "id": "romendakil_ii",
+    "name": "Romendakil II",
+    "name_original": "Rómendacil II (Minalcar)",
+    "aliases": [
+      "Minalkar"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [
+      "valakar"
+    ],
+    "description": "Romendakil II bio je gondorski kralj i otac kralja (Valakara)[valakar]. Imao je mlađeg brata (Kalimehtara)[kalimehtar], čiji je unuk bio uzurpator (Kastamir)[kastamir].",
+    "warnings": [
+      "Ovde su zabeležene samo porodične veze potrebne za lozu Valakara i Kastamira."
+    ]
+  },
+  {
+    "id": "kalimehtar",
+    "name": "Kalimehtar",
+    "name_original": "Calimehtar",
+    "aliases": [],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Kalimehtar je bio mlađi brat gondorskog kralja (Romendakila II)[romendakil_ii] i deda uzurpatora (Kastamira)[kastamir].",
+    "warnings": [
+      "Kastamirov otac, Kalimehtarov sin, nije imenovan u izvorima, pa Kalimehtar nema upisanu decu."
+    ]
+  },
+  {
+    "id": "angamajte",
+    "name": "Angamajte",
+    "name_original": "Angamaitë",
+    "aliases": [
+      "Gusar iz Umbara"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Angamajte je bio gusarski vođa iz Umbara i praunuk (Kastamira)[kastamir], uzurpatora koga je pobedio kralj (Eldakar)[eldakar]. Kao i njegov saborac (Sangahjando)[sangahjando], pripadao je potomcima Kastamirovih sinova, koji su iz Umbara napadali Gondor.",
+    "warnings": [
+      "Veza sa Kastamirom navedena je samo u opisu, jer imena dva posredna pretka nisu poznata."
+    ]
+  },
+  {
+    "id": "sangahjando",
+    "name": "Sangahjando",
+    "name_original": "Sangahyando",
+    "aliases": [
+      "Gusar iz Umbara"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": null,
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Sangahjando je bio gusarski vođa iz Umbara i praunuk (Kastamira)[kastamir], uzurpatora koga je pobedio kralj (Eldakar)[eldakar]. Kao i njegov saborac (Angamajte)[angamajte], pripadao je potomcima Kastamirovih sinova, koji su iz Umbara napadali Gondor.",
+    "warnings": [
+      "Veza sa Kastamirom navedena je samo u opisu, jer imena dva posredna pretka nisu poznata."
+    ]
+  },
+  {
+    "id": "ornendil",
+    "name": "Ornendil",
+    "name_original": "Ornendil",
+    "aliases": [
+      "Princ Gondora"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "eldakar",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Ornendil je bio sin kralja (Eldakara)[eldakar] i brat (Aldamira)[aldamir]. Odrastao je u vreme Rata među rođacima, u kome je njegov otac izgubio presto od uzurpatora (Kastamira)[kastamir].",
+    "warnings": [
+      "Ovde je zabeležena samo njegova veza sa Eldakarom; detalji o njegovoj sudbini nisu potvrđeni."
+    ]
+  },
+  {
+    "id": "aldamir",
+    "name": "Aldamir",
+    "name_original": "Aldamir",
+    "aliases": [
+      "Kralj Gondora"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": "eldakar",
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Aldamir je bio sin kralja (Eldakara)[eldakar] i brat (Ornendila)[ornendil]. Kasnije je i sam postao kralj Gondora.",
+    "warnings": [
+      "Ovde je zabeležena samo njegova veza sa Eldakarom; ostali događaji njegove vladavine nisu upisani."
     ]
   }
 ]

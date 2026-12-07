@@ -2,6 +2,11 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.5.0] - 2026-12-07
+- Novi likovi: (Eldakar)[eldakar], (Valakar)[valakar], (Vidumavi)[vidumavi], (Kastamir)[kastamir], (Romendakil II)[romendakil_ii], (Kalimehtar)[kalimehtar], (Angamajte)[angamajte], (Sangahjando)[sangahjando], (Ornendil)[ornendil], (Aldamir)[aldamir].
+- Dopunjen opis: (Enerdhil)[enerdhil].
+- Dopunjena lokacija: (Gondor)[gondor].
+
 ## [1.4.0] - 2026-12-07
 - Novi likovi: (Arvedui)[arvedui], (Enerdhil)[enerdhil].
 - Novi predmeti: (Zvezda Elendilova)[elendilmir], (Skiptar Anuminasa)[skiptar_anuminasa].
