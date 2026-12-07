@@ -2,6 +2,11 @@
 
 Izmene unosa u bazama u folderu `db/`. Najnovija verzija je uvek na vrhu.
 
+## [1.6.0] - 2026-12-07
+- Novi lik: (Earnur)[earnur].
+- Dopunjeni opisi: (Glorfindel)[glorfindel], (Veštac-kralj od Angmara)[vestac_kralj].
+- Proširene istorije kraljevstava: (Numenor)[numenor], (Dorijat)[dorijat], (Nargotrond)[nargotrond], (Eregion)[eregion], (Lotlorijen)[lotlorijen], (Mordor)[mordor] i još 6 lokacija, sa dopunjenim vladarima i stanovnicima.
+
 ## [1.5.0] - 2026-12-07
 - Novi likovi: (Eldakar)[eldakar], (Valakar)[valakar], (Vidumavi)[vidumavi], (Kastamir)[kastamir], (Romendakil II)[romendakil_ii], (Kalimehtar)[kalimehtar], (Angamajte)[angamajte], (Sangahjando)[sangahjando], (Ornendil)[ornendil], (Aldamir)[aldamir].
 - Dopunjen opis: (Enerdhil)[enerdhil].

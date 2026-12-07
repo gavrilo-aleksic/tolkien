@@ -52,7 +52,7 @@
       "ingve",
       "finarfin"
     ],
-    "description": "Valinor je blagoslovena postojbina (Valara)[valari] i (Majara)[majari] na zapadnom kontinentu Amanu, iza moćnih planina Pelori. To je zemlja večnog mira, lepote i svetlosti, gde smrtna bića ne stare niti išta vene. U njemu su cvetala (Dva Drveta Valinora)[dva_drveta] pre nego što ih je uništio (Melkor)[melkor]. Nakon pobune Noldora i Rodoubijanja u (Alkvalondeu)[alkvalonde], Valinor je bio ograđen Začaranim morima sve dok (Earendil)[earendil] nije doneo (Silmaril)[silmarili] i izmolio pomoć. Prilikom Potapanja Numenora, Valinor je zauvek uklonjen iz krugova sveta i dostupan je samo vilovnjačkim belim lađama.",
+    "description": "Valinor je blagoslovena postojbina (Valara)[valari] i (Majara)[majari] na zapadnom kontinentu Amanu, iza moćnih planina Pelori, koje su Valari podigli da zaštite svoj dom od (Melkora)[melkor]. To je zemlja večnog mira, lepote i svetlosti, gde smrtna bića ne stare niti išta vene. Vladaju njime kralj (Manve)[manwe] i kraljica (Varda)[varda] sa vrha (Tanikvetila)[tanikvetil]. U njegovim dvoranama borave kovač (Aule)[aule], (Javana)[javana], lovac (Orome)[orome], (Tulkas)[tulkas], sudija (Namo Mandos)[namo_mandos], (Nijena)[niena], (Irmo Lorijen)[irmo_lorien], (Este)[este], (Vaire)[vaire], (Vana)[vana] i (Nesa)[nesa]. U njemu su cvetala (Dva Drveta Valinora)[dva_drveta] pre nego što ih je uništio (Melkor)[melkor]. Vilovnjaci su se nastanili u (Tirionu)[tirion], gde su Noldori, nakon izgnanstva većine svojih knezova, ostali pod vlašću (Finarfina)[finarfin], dok su (Vanjari)[vanjari] pod kraljem (Ingveom)[ingve] živeli na obroncima Tanikvetila. Nakon pobune Noldora i Rodoubijanja u (Alkvalondeu)[alkvalonde], Valinor je bio ograđen Začaranim morima sve dok (Earendil)[earendil] nije doneo (Silmaril)[silmarili] i izmolio pomoć. Prilikom Potapanja (Numenora)[numenor], Valinor je zauvek uklonjen iz krugova sveta i dostupan je samo vilovnjačkim belim lađama.",
     "coordinates": {
       "map_id": "map_aman",
       "x": 42,
@@ -255,7 +255,7 @@
       "nimlota",
       "turin"
     ],
-    "description": "Dorijat (Zemlja Pojasa) bilo je tajno i zaštićeno šumsko kraljevstvo (Sindara)[sindari] u središtu Belerijanda, kojim su vladali kralj Elu (Tingol)[tingol] i Maja (Melijana)[melijana]. Kraljevstvo su činile prostrane bukove šume Neldoret i Region, zaštićene 'Melijaninim Pojasom' — neprobojnom magijskom mrežom kroz koju nijedno biće nije moglo proći protiv kraljeve volje. Prestonica je bila podzemna palata (Menegrot)[menegrot]. Uništen je u Drugom Rodoubijanju kada su Feanorovi sinovi napali kralja (Diora)[dior] radi Silmarila.",
+    "description": "Dorijat (Zemlja Pojasa) bilo je tajno i zaštićeno šumsko kraljevstvo (Sindara)[sindari] u središtu Belerijanda, kojim su vladali kralj Elu (Tingol)[tingol] i Maja (Melijana)[melijana]. Osnovano je kada je Tingol, očaran Melijaninim pevanjem u šumi (Nan Elmot)[nan_elmot], ostao uz nju i postao gospodar Sindara. Kraljevstvo su činile prostrane bukove šume Neldoret i Region, zaštićene 'Melijaninim Pojasom' — neprobojnom magijskom mrežom kroz koju nijedno biće nije moglo proći protiv kraljeve volje. Prestonica je bila podzemna palata (Menegrot)[menegrot], koju su uz pomoć patuljaka iz (Nogroda)[nogrod] i (Belegosta)[belegost] isklesali u pećini iznad reke Esgalduin. Na dvoru su živeli kraljeva kći (Lutijena)[lutijena], plemić (Keleborn)[celeborn] i pesnik (Daeron)[daeron], a granice su čuvali kapetani (Beleg)[beleg] i (Mablung)[mablung]. Ovde je kao Tingolov štićenik odrastao i (Turin)[turin]. Kada su patuljci iz Nogroda ubili Tingola zbog (Nauglamira)[nauglamir], Melijana je napustila Dorijat i Pojas je pao. Obnovu kraljevstva započeo je (Dior)[dior] sa kraljicom (Nimlotom)[nimlota], ali mu je Nauglamir sa Silmarilom doneo propast. Uništen je u Drugom Rodoubijanju kada su Feanorovi sinovi napali kralja (Diora)[dior] radi Silmarila.",
     "coordinates": {
       "map_id": "map_beleriand",
       "x": 50,
@@ -334,9 +334,10 @@
     ],
     "notable_inhabitants": [
       "finduilas",
-      "turin"
+      "turin",
+      "gvindor"
     ],
-    "description": "Nargotrond je bilo moćno podzemno kraljevstvo Noldora koje je kralj (Finrod Felagund)[finrod] osnovao u pećinama iznad reke Narog, po ugledu na Menegrot. Grad su klesali patuljci, podarivši Finrodu nadimak Felagund (Klesar Pećina). Nakon Finrodove žrtve za (Berena)[beren], presto je preuzeo (Orodret)[orodret]. Dolaskom (Turina)[turin] sagrađen je veliki kameni most preko Naroga koji je otkrio tajnu lokaciju grada i omogućio zmaju (Glaurungu)[glaurung] i orcima da ga osvoje i razore.",
+    "description": "Nargotrond je bilo moćno podzemno kraljevstvo Noldora koje je kralj (Finrod Felagund)[finrod] osnovao u pećinama iznad reke Narog, po ugledu na (Menegrot)[menegrot]. Grad su klesali patuljci iz Plavih planina, podarivši Finrodu nadimak Felagund (Klesar Pećina). Kraljevstvo je vekovima ostalo skriveno od Morgotovih uhoda i okupljalo je izbeglice iz severnih zemalja. Kada su (Kelegorm)[kelegorm] i (Kurufin)[kurufin] pokušali da ovde zavedu vlast, narod ih je proterao. Nakon Finrodove žrtve za (Berena)[beren], presto je preuzeo (Orodret)[orodret], dok je njegova kći (Finduilas)[finduilas] bila zaručena za (Gvindora)[gvindor], koji se vratio iz ropstva u Angbandu. Dolaskom (Turina)[turin] kraljevstvo je napustilo politiku skrivanja i otvoreno zaratilo sa Morgotom. Zbog toga je sagrađen veliki kameni most preko Naroga koji je otkrio tajnu lokaciju grada i omogućio zmaju (Glaurungu)[glaurung] i orcima da ga osvoje i razore. Orodret je poginuo u bici na Tumhaladu, a Finduilas su orci odveli u ropstvo, dok je grad ostao pust i opljačkan.",
     "coordinates": {
       "map_id": "map_beleriand",
       "x": 31.6,
@@ -748,14 +749,21 @@
     "type": "Kraljevstvo",
     "region": "Numenor",
     "rulers": [
-      "elros"
+      "elros",
+      "aldarion",
+      "tar_minastir",
+      "tar_atanamir",
+      "tar_palantir",
+      "tar_mirijela",
+      "ar_farazon"
     ],
     "notable_inhabitants": [
       "elendil",
       "isildur",
-      "anarion"
+      "anarion",
+      "amandil"
     ],
-    "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj (Ar-Farazon)[ar_farazon] pokušao je da napadne (Valinor)[valinor], zbog čega je Iluvatar potopio Numenor pod more.",
+    "description": "Numenor (Zemlja na Zapadu) bilo je zvezdasto ostrvo u Velikom Moru koje su Valari podigli iz dubina i darovali (Edajnima)[edajni] kao nagradu za njihovu vernost protiv Morgota. Prvi kralj bio je (Elros)[elros], brat blizanac (Elronda)[elrond], koji je kao Tar-Minjatur osnovao dinastiju i prestonicu (Armenelos)[armelos]. Numenorejci su postali najmoćniji pomorci i graditelji među Ljudima, a veliki brodograditelj (Tar-Aldarion)[aldarion] poveo ih je prema obalama Srednje zemlje i sklopio prijateljstvo sa (Gil-galadom)[gil_galad]. Kralj (Tar-Minastir)[tar_minastir] poslao je flotu u pomoć Vilovnjacima protiv Saurona, ali je kasnije moć počela da kvari kraljeve, pa se (Tar-Atanamir Veliki)[tar_atanamir] otvoreno pobunio protiv Valarske zabrane. Verni, među kojima su bili (Amandil)[amandil] i njegov sin (Elendil)[elendil], bili su sve češće proganjani. Pokajnik (Tar-Palantir)[tar_palantir] pokušao je da vrati stari put, ali ga je zbacio sinovac (Ar-Farazon)[ar_farazon], koji je nasilno oženio njegovu kćer (Tar-Mirijelu)[tar_mirijela]. Krajem Drugog doba, pod zlim uticajem zarobljenog (Saurona)[mairon_sauron], poslednji kralj (Ar-Farazon)[ar_farazon] pokušao je da napadne (Valinor)[valinor], zbog čega je Iluvatar potopio Numenor pod more. Elendil i njegovi sinovi (Isildur)[isildur] i (Anarion)[anarion] spasli su se na devet brodova u Srednju zemlju.",
     "coordinates": {
       "map_id": "map_numenor",
       "x": 50,
@@ -818,9 +826,10 @@
     ],
     "notable_inhabitants": [
       "celeborn",
-      "galadrijela"
+      "galadrijela",
+      "elrond"
     ],
-    "description": "Eregion (Zemlja Božikovine) bilo je noldorsko kraljevstvo kovača u Drugom dobu, smešteno podno zapadnih kapija Morije. Pod vođstvom (Kelebrimbora)[kelebrimbor], vilovnjački kovači Gvaith-i-Mírdain sarađivali su sa patuljcima Kazad-duma. Tamo je došao (Sauron)[mairon_sauron] prerušen u Anatara i podučio ih kovanju Prstenova Moći. Kada je Sauron iskovao Jedinstveni Prsten, napao je i sravnio Eregion sa zemljom.",
+    "description": "Eregion (Zemlja Božikovine) bilo je noldorsko kraljevstvo kovača u Drugom dobu, smešteno podno zapadnih kapija (Morije)[morija]. Osnovali su ga Noldori željni mitrila, a vodio ih je (Kelebrimbor)[kelebrimbor], unuk (Feanora)[feanor]. Neko vreme su u njemu boravili i (Keleborn)[celeborn] i (Galadrijela)[galadrijela]. Pod Kelebrimborovim vođstvom, vilovnjački kovači Gvaith-i-Mírdain sarađivali su sa patuljcima Kazad-duma, a prestonica Ost-in-Edil postala je središte zanata. Tamo je došao (Sauron)[mairon_sauron] prerušen u Anatara i podučio ih kovanju Prstenova Moći. Kelebrimbor je potom sam, bez Sauronove pomoći, iskovao tri Prstena Vilovnjaka: (Narju)[narja], (Neniju)[nenija] i (Viliju)[vilija]. Kada je Sauron iskovao Jedinstveni Prsten, Vilovnjaci su osetili izdaju i sakrili svoje prstenove. Sauron je napao i sravnio Eregion sa zemljom, a Kelebrimbora je zarobio i smrtno izmučio. (Elrond)[elrond] je preživeo, povukao se sa ostacima naroda na sever i osnovao (Rivendel)[rivendel].",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 37.9,
@@ -866,11 +875,15 @@
     "type": "Kraljevstvo",
     "region": "Srednja zemlja",
     "rulers": [
+      "amrot",
       "celeborn",
       "galadrijela"
     ],
-    "notable_inhabitants": [],
-    "description": "Lotlorijen (Zlatna Šuma) bilo je čarobno vilovnjačko kraljevstvo između reka Anduin i Srebrne žile, dom Šumskih Vilovnjaka Galadhrima pod vlašću (Galadrijele)[galadrijela] i (Keleborna)[celeborn]. Šuma je bila čuvena po divovskom drveću malorn sa zlatnim lišćem. Zahvaljujući moći prstena Nenije koji je Galadrijela nosila, vreme je u Lorijenu teklo drugačije i nijedno zlo nije moglo ući bez njene dozvole.",
+    "notable_inhabitants": [
+      "haldir",
+      "nimrodela"
+    ],
+    "description": "Lotlorijen (Zlatna Šuma) bilo je čarobno vilovnjačko kraljevstvo između reka (Anduin)[anduin] i Srebrne žile, dom Šumskih Vilovnjaka Galadhrima pod vlašću (Galadrijele)[galadrijela] i (Keleborna)[celeborn]. U starija vremena zvalo se Laurelindorenan, a Silvanskim Vilovnjacima vladali su sindarski kraljevi. Poslednji među njima bio je (Amrot)[amrot], koji se zaljubio u vilovnjakinju (Nimrodelu)[nimrodela]. Kada je Nimrodela nestala na putu ka jugu, Amrot ju je tražio sve do mora i izgubio se u talasima, a Lotlorijen je ostao bez kralja. Galadrijela i Keleborn preuzeli su vlast u Trećem dobu i učinili Lorijen poslednjim utočištem Vilovnjaka u Srednjoj zemlji. Šuma je bila čuvena po divovskom drveću malorn sa zlatnim lišćem, a granice su čuvali stražari poput (Haldira)[haldir]. Zahvaljujući moći prstena Nenije koji je Galadrijela nosila, vreme je u Lorijenu teklo drugačije i nijedno zlo nije moglo ući bez njene dozvole. Njeno (Staklo)[galadrijelino_staklo] pokazivalo je ono što jeste, što je bilo i što bi moglo biti. Nakon Rata za Prsten, Galadrijela je razorila zidine (Dol Guldura)[dol_guldur], a kada su se Tri Prstena ugasila, šuma je postepeno ostala pusta.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 52.1,
@@ -918,7 +931,7 @@
       "vestac_kralj",
       "seloba"
     ],
-    "description": "Mordor (Crna Zemlja) bilo je Sauronovo mračno carstvo na jugoistoku Srednje zemlje, opasano neprobojnim planinskim lancima Ered Litui i Ephel Duath. U njegovom središtu nalazila se vulkanska ravnica Gorgorot sa (Planinom Usuda)[planina_usuda] i kulom (Barad-dûr)[barad_dur]. Na severozapadu se nalazio uski prolaz Moranon (Crne Dveri). Uništenjem Jedinstvenog Prstena temelji Mordora su se urušili i carstvo je zauvek zbrisano.",
+    "description": "Mordor (Crna Zemlja) bilo je Sauronovo mračno carstvo na jugoistoku Srednje zemlje, opasano neprobojnim planinskim lancima Ered Litui i Ephel Duath. U njegovom središtu nalazila se vulkanska ravnica Gorgorot sa (Planinom Usuda)[planina_usuda] i kulom (Barad-dûr)[barad_dur]. Na severozapadu se nalazio uski prolaz (Moranon)[moranon] (Crne Dveri). (Sauron)[mairon_sauron] se ovde nastanio oko 1000. godine Drugog doba i u vatrama Usude iskovao Jedinstveni Prsten. U Poslednjem savezu, Vilovnjaci i Ljudi pod (Gil-galadom)[gil_galad] i (Elendilom)[elendil] opsedali su Barad-dûr, a (Isildur)[isildur] mu je odsekao Prsten sa ruke. Vekovima su Gondorci čuvali granice Mordora, ali je 2002. godine Trećeg doba pao (Minas Itil)[minas_itil], koji je postao Minas Morgul, tvrđava (Vešca-kralja)[vestac_kralj] i ostalih Nazgûla. Planinskim klancem (Kirit Ungola)[kirit_ungol] vladala je (Šeloba)[seloba], poslednja kći Ungolijante, a Sauron se oko 2951. godine otvoreno vratio u svoju zemlju. Na kraju Rata za Prsten, (Frodo)[frodo] i (Sem)[sem] doneli su Prsten do Planine Usude, gde je uništen. Uništenjem Jedinstvenog Prstena temelji Mordora su se urušili i carstvo je zauvek zbrisano.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 79.3,
@@ -1057,13 +1070,16 @@
     "type": "Kraljevstvo",
     "region": "Srednja zemlja",
     "rulers": [
+      "eorl_mladi",
       "teoden",
       "eomer"
     ],
     "notable_inhabitants": [
-      "eovina"
+      "eovina",
+      "teodred",
+      "grima_crvjezik"
     ],
-    "description": "Rohan (Zemlja Konjanika) bilo je prostrano travnato kraljevstvo Rohirima smešteno severno od Belih planina, sa prestonicom u (Meduseldu)[meduseld] u (Edorasu)[edoras]. Nastalo je kada je namesnik (Gondora)[gondor] (Kirion)[kirion] poklonio ravnicu Kalenardon (Eorlu Mladom)[eorl_mladi] u znak večnog saveza. Njihovi ratnici bili su neprevaziđeni konjanici koji su odigrali presudnu ulogu u Bici na (Pelenskim poljima)[pelenska_polja].",
+    "description": "Rohan (Zemlja Konjanika) bilo je prostrano travnato kraljevstvo Rohirima smešteno severno od Belih planina, sa prestonicom u (Meduseldu)[meduseld] u (Edorasu)[edoras]. Nastalo je kada je namesnik (Gondora)[gondor] (Kirion)[kirion] poklonio ravnicu Kalenardon (Eorlu Mladom)[eorl_mladi] u znak večnog saveza, nakon što su Eoteodi pritekli u pomoć Gondoru u bici na Kelebrantu. Eorl je postao prvi kralj Marke, a njegovi potomci vladali su iz Meduselda na brdu iznad Edorasa, odgajajući velike čopore konja. Njihovi ratnici bili su neprevaziđeni konjanici koji su odigrali presudnu ulogu u Bici na (Pelenskim poljima)[pelenska_polja]. Pred kraj Trećeg doba, kralj (Teoden)[teoden] pao je pod uticaj savetnika (Grime Crvjezika)[grima_crvjezik], koji je služio (Sarumanu)[saruman] iz obližnjeg (Izengarda)[izengard]. Njegov sin (Teodred)[teodred] poginuo je braneći granice, a (Gandalf)[gandalf] je kralja oslobodio tame. Preporođeni Teoden odbranio je narod u (Helmovom Ponoru)[helmov_ponor] i krenuo u pomoć Gondoru, gde je poginuo na Pelenskim poljima. Krunu je preuzeo njegov sestrić (Eomer)[eomer], a njegova sestra (Eovina)[eovina] ostala je zapamćena kao ona koja je pobedila (Vešca-kralja)[vestac_kralj]. Rohan je ostao verni saveznik obnovljenog Gondora.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 51.4,
@@ -1171,12 +1187,14 @@
     "region": "Srednja zemlja",
     "rulers": [
       "torin_hrastostit",
-      "smaug"
+      "smaug",
+      "dain_gvozdenstopa"
     ],
     "notable_inhabitants": [
-      "gloin"
+      "gloin",
+      "balin"
     ],
-    "description": "Erebor (Samotna Planina) bilo je bogato patuljačko Kraljevstvo pod Planinom istočno od Mrke šume. U Trećem dobu planinu je napao i osvojio zmaj (Smaug)[smaug], pobivši mnoge Patuljke i zgrabivši njihovo zlato i dragulj Arkenkamen. Kraljevstvo je povratio (Torin Hrastostit)[torin_hrastostit] uz pomoć (Bilba Baginsa)[bilbo] i (Gandalfa)[gandalf], nakon čega je zmaj ubijen u Jezergradu.",
+    "description": "Erebor (Samotna Planina) bilo je bogato patuljačko Kraljevstvo pod Planinom istočno od (Mrke šume)[mrka_suma]. Osnovali su ga Durinovi Patuljci, prognani iz Morije, kada se kralj Trajin I nastanio u planini i u njenim dubinama pronašao (Arkenkamen)[arkamen]. Kraljevstvo je cvetalo trgujući sa Ljudima iz obližnjeg (Dejla)[dejl], a njegovi zanatlije bili su na glasu po tvorevinama od zlata i dragog kamenja. U Trećem dobu planinu je napao i osvojio zmaj (Smaug)[smaug], pobivši mnoge Patuljke i zgrabivši njihovo zlato i dragulj Arkenkamen. Preživeli, predvođeni kraljem Trorom, lutali su po svetu kao izgnanici. Njegov unuk (Torin Hrastostit)[torin_hrastostit] krenuo je u povratak sa dvanaestoricom pratilaca, među kojima su bili (Balin)[balin] i (Gloin)[gloin]. Kraljevstvo je povratio Torin uz pomoć (Bilba Baginsa)[bilbo] i (Gandalfa)[gandalf], nakon čega je zmaj ubijen u Jezergradu. U Bici Pet Armija Torin je poginuo, a krunu je preuzeo njegov rođak (Dain Gvozdenstopa)[dain_gvozdenstopa], koji je obnovio Erebor i vladao njime u miru i blagostanju.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 78.6,
@@ -1451,14 +1469,16 @@
       "anarion",
       "denetor",
       "aragorn",
-      "eldakar"
+      "eldakar",
+      "earnur",
+      "kastamir"
     ],
     "notable_inhabitants": [
       "boromir",
       "faramir",
       "beregond"
     ],
-    "description": "Gondor (Zemlja Kamena) bilo je slavnije i dugovečnije od dva Južna Kraljevstva Dúnedaina u Srednjoj zemlji, koje su nakon potapanja (Numenora)[numenor] osnovala braća (Isildur)[isildur] i (Anarion)[anarion] pod vrhovnom krunom svog oca (Elendila)[elendil]. Prostiralo se uz reku (Anduin)[anduin] i obuhvatalo prestoni (Osgilijat)[osgilijat], grad kule (Minas Tirit)[minas_tirit] i pokrajinu (Itilijen)[itilijen]. Vekovima je stajalo kao neprobojni bedem Zapada protiv snaga (Mordora)[mordor] i istočnjačkih hordi. Nakon izumiranja loze kraljeva Anariona, kraljevstvom su mudro upravljali nasledni Vladajući Namesnici iz Kuće Húrinove, sve do (Denetora II)[denetor]. Nakon Rata za Prsten krunu je obnovio kralj (Aragorn)[aragorn] Elesar, sjedinivši Gondor i Arnor u Ujedinjeno Kraljevstvo.",
+    "description": "Gondor (Zemlja Kamena) bilo je slavnije i dugovečnije od dva Južna Kraljevstva Dúnedaina u Srednjoj zemlji, koje su nakon potapanja (Numenora)[numenor] osnovala braća (Isildur)[isildur] i (Anarion)[anarion] pod vrhovnom krunom svog oca (Elendila)[elendil]. Prostiralo se uz reku (Anduin)[anduin] i obuhvatalo prestoni (Osgilijat)[osgilijat], grad kule (Minas Tirit)[minas_tirit] i pokrajinu (Itilijen)[itilijen]. Anarion je poginuo u opsadi Barad-dûra, a Isildur je nakon Poslednjeg saveza uzeo Prsten i pao na putu na sever, pa je južno kraljevstvo ostalo Anarionovoj lozi. Vekovima je stajalo kao neprobojni bedem Zapada protiv snaga (Mordora)[mordor] i istočnjačkih hordi. U Razdoru Rodbine, kralj (Eldakar)[eldakar], sin Severnjakinje, bio je zbačen od uzurpatora (Kastamira)[kastamir], ali je iz izgnanstva povratio presto. Kralj (Earnur)[earnur] nestao je u Minas Morgulu prihvativši izazov (Vešca-kralja)[vestac_kralj] i ostavio presto bez naslednika. Nakon izumiranja loze kraljeva Anariona, kraljevstvom su mudro upravljali nasledni Vladajući Namesnici iz Kuće Húrinove, sve do (Denetora II)[denetor], oca (Boromira)[boromir] i (Faramira)[faramir], dok je Citadelu čuvao stražar (Beregond)[beregond]. Nakon Rata za Prsten krunu je obnovio kralj (Aragorn)[aragorn] Elesar, sjedinivši Gondor i Arnor u Ujedinjeno Kraljevstvo.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 51.4,
@@ -1478,6 +1498,7 @@
     "rulers": [
       "elendil",
       "isildur",
+      "arvedui",
       "aratorn",
       "aragorn"
     ],
@@ -1485,7 +1506,7 @@
       "halbarad",
       "gilraena"
     ],
-    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u (Anuminasu)[anuminas] na jezeru Evendim. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: Artedain, Kardolan i Rudaur. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj (Arvedui)[arvedui] stradao je u ledenom zalivu (Forohel)[forohel], gde su mu sklonište pružili (Losoti)[lossoth], ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa, od kojih je potekao (Aragorn)[aragorn] koji je obnovio kraljevstvo.",
+    "description": "Arnor (Zemlja Kralja) bilo je Severno Kraljevstvo prognanih Dúnedaina koje je u Eriadoru osnovao Uzvišeni Kralj (Elendil)[elendil] na kraju Drugog doba sa prestonicom u (Anuminasu)[anuminas] na jezeru Evendim. Nakon Elendilove pogibije u Poslednjem savezu, krunu je nasledio (Isildur)[isildur], ali ga je Prsten zaveo i on je poginuo na reci (Anduin)[anduin]. Nasledili su ga njegovi potomci, a jedan od (Palantira)[palantiri] čuvao se u kuli na (Amon Sûlu)[amon_sul]. Nakon smrti desetog kralja Earendura, Arnor se usled razdora među prinčevima podelio na tri manja carstva: Artedain, Kardolan i Rudaur. To je iskoristio zli (Veštac-kralj)[vestac_kralj] osnovavši (Angmar)[angmar] na severu i vekovnim ratovima uništio sva tri ogranka. Poslednji kralj (Arvedui)[arvedui] stradao je u ledenom zalivu (Forohel)[forohel], gde su mu sklonište pružili (Losoti)[lossoth], ali je Isildurova kraljevska loza opstala kroz tajne Poglavare Dúnedaina Severa. Poglavar (Aratorn II)[aratorn] i (Gilraena)[gilraena] dobili su sina (Aragorna)[aragorn], kog je odgajao (Elrond)[elrond] u (Rivendelu)[rivendel]. Rendžer (Halbarad)[halbarad] bio je njegov najodaniji zamenik. Aragorn je kasnije obnovio kraljevstvo u celini.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 27.9,
@@ -1506,7 +1527,7 @@
       "vestac_kralj"
     ],
     "notable_inhabitants": [],
-    "description": "Angmar (Gvozdeni Dom) bilo je surovo i zlokobno kraljevstvo na krajnjem severu (Maglenih planina)[maglene_planine], koje je oko 1300. godine Trećeg doba osnovao gospodar Nazgûla, od tada poznat kao (Veštac-kralj od Angmara)[vestac_kralj]. Sa prestonim utvrđenjem u Karn Dûmu, okupio je orke, planinske trolove i zle Ljude brđane sa jedinim ciljem da uništi podeljeno severno kraljevstvo (Arnor)[arnor]. Kroz više od šest vekova krvavih ratova Angmar je spalio kulu (Amon Sûl)[amon_sul], uništio Kardolan i sravnio prestonicu Fornost. Ipak, nedugo nakon pada kraljevstva, združena vojska Vilovnjaka pod (Glorfindelom)[glorfindel] i gondorskih trupa pod generalom Earnurom do nogu je potukla snage Angmara u Bici kod Fornosta, zbrisavši to mračno carstvo sa lica zemlje.",
+    "description": "Angmar (Gvozdeni Dom) bilo je surovo i zlokobno kraljevstvo na krajnjem severu (Maglenih planina)[maglene_planine], koje je oko 1300. godine Trećeg doba osnovao gospodar Nazgûla, od tada poznat kao (Veštac-kralj od Angmara)[vestac_kralj]. Sa prestonim utvrđenjem u Karn Dûmu, okupio je orke, planinske trolove i zle Ljude brđane sa jedinim ciljem da uništi podeljeno severno kraljevstvo (Arnor)[arnor]. Kroz više od šest vekova krvavih ratova Angmar je spalio kulu (Amon Sûl)[amon_sul], uništio Kardolan i sravnio prestonicu Fornost. Njegova vladavina oslanjala se na strah i mračne čini, a saveznici su mu bili Ljudi iz Rudaura koji su služili njegovim namerama. Godine 1974. Trećeg doba pao je Fornost, a poslednji kralj Arnora (Arvedui)[arvedui] pobegao je na sever. Ipak, nedugo nakon pada kraljevstva, združena vojska Vilovnjaka pod (Glorfindelom)[glorfindel] i gondorskih trupa pod generalom (Earnurom)[earnur] do nogu je potukla snage Angmara u Bici kod Fornosta, zbrisavši to mračno carstvo sa lica zemlje. Glorfindel je tada prorekao da Veštac-kralj neće pasti od ruke nijednog čoveka, a on je pobegao u Mordor.",
     "coordinates": {
       "map_id": "map_middle_earth",
       "x": 40.4,

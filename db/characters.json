@@ -1813,7 +1813,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Glorfindel je bio plemić Gondolina i vođa Kuće Zlatnog Cveta, slavan po junaštvu i zlatnoj kosi. Prilikom Pada Gondolina, pokrivao je odstupnicu izbeglicama koje su predvodili (Tuor)[tuor] i (Idril)[idril] kroz klanac Kirith Toronath. Tamo se sukobio sa Balrogom u legendarnom dvoboju na litici i pobedio neman, ali je zajedno sa njom pao u ponor. Zbog njegove nesebične žrtve, Valari su mu povratili telo u Amanu i poslali ga nazad u Srednju zemlju u Drugom dobu. U Trećem dobu služio je (Elrondu)[elrond] u Rivendelu i spasao (Froda)[frodo] od Crnih Jahača na gazu Bruinena.",
+    "description": "Glorfindel je bio plemić Gondolina i vođa Kuće Zlatnog Cveta, slavan po junaštvu i zlatnoj kosi. Prilikom Pada Gondolina, pokrivao je odstupnicu izbeglicama koje su predvodili (Tuor)[tuor] i (Idril)[idril] kroz klanac Kirith Toronath. Tamo se sukobio sa Balrogom u legendarnom dvoboju na litici i pobedio neman, ali je zajedno sa njom pao u ponor. Zbog njegove nesebične žrtve, Valari su mu povratili telo u Amanu i poslali ga nazad u Srednju zemlju u Drugom dobu. U Trećem dobu služio je (Elrondu)[elrond] u Rivendelu i spasao (Froda)[frodo] od Crnih Jahača na gazu Bruinena. U Trećem dobu, u ratu protiv Angmara, prorekao je da Veštac-kralj neće pasti od ruke nijednog muškarca, što se ispunilo kada ga je ubila (Eovina)[eovina]. U tom ratu borio se i kralj (Earnur)[earnur].",
     "warnings": [
       "Tolkin je u kasnijim esejima potvrdio da je Glorfindel iz Gondolina i Glorfindel iz Rivendela jedna te ista ličnost koja je reinkarnirana u Valinoru i poslata nazad u Srednju zemlju."
     ]
@@ -2293,7 +2293,7 @@
     "mother": null,
     "spouse": null,
     "children": [],
-    "description": "Veštac-kralj od Angmara bio je najmoćniji među devetoricom Ljudi koje je (Sauron)[mairon_sauron] iskvario Prstenovima Moći, pretvorivši ih u Nazgûle (Utvare Prstena). U Trećem dobu osnovao je carstvo Angmar na severu i uništio kraljevstvo Arnor. Bio je Sauronov vrhovni vojskovođa u Ratu za Prsten, ranio je (Froda)[frodo] na Vetrobranu i predvodio opsadu Minas Tirita. Slavno Glorfindelovo proročanstvo tvrdilo je da ga ne može ubiti nijedan živi muškarac; ubila ga je (Eovina)[eovina] uz pomoć hobita (Merija)[meri] u Bici na Pelenskim poljima."
+    "description": "Veštac-kralj od Angmara bio je najmoćniji među devetoricom Ljudi koje je (Sauron)[mairon_sauron] iskvario Prstenovima Moći, pretvorivši ih u Nazgûle (Utvare Prstena). U Trećem dobu osnovao je carstvo Angmar na severu i uništio kraljevstvo Arnor. Bio je Sauronov vrhovni vojskovođa u Ratu za Prsten, ranio je (Froda)[frodo] na Vetrobranu i predvodio opsadu Minas Tirita. Glorfindelovo proročanstvo, izrečeno u ratu u kome se borio kralj (Earnur)[earnur], tvrdilo je da ga ne može ubiti nijedan živi muškarac; ubila ga je (Eovina)[eovina] uz pomoć hobita (Merija)[meri] u Bici na Pelenskim poljima."
   },
   {
     "id": "seloba",
@@ -3755,6 +3755,25 @@
     "description": "Aldamir je bio sin kralja (Eldakara)[eldakar] i brat (Ornendila)[ornendil]. Kasnije je i sam postao kralj Gondora.",
     "warnings": [
       "Ovde je zabeležena samo njegova veza sa Eldakarom; ostali događaji njegove vladavine nisu upisani."
+    ]
+  },
+  {
+    "id": "earnur",
+    "name": "Earnur",
+    "name_original": "Eärnur",
+    "aliases": [
+      "Poslednji kralj Gondora"
+    ],
+    "race": "Čovek (Dúnadan / Gondorac)",
+    "house": "Kuća Elendilova",
+    "gender": "muški",
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "description": "Earnur je bio kralj Gondora i sin kralja Earnila II. Pre nego što je postao kralj, predvodio je gondorsku pomoć severnim Dúnedainima u ratu protiv (Veštac-kralja)[vestac_kralj] i kraljevstva (Angmar)[angmar], gde je zajedno sa Vilovnjacima razbio Angmarsku vojsku. Kada je Veštac-kralj bežao s bojišta, (Glorfindel)[glorfindel] je prorekao da ga neće ubiti nijedan muškarac. Veštac-kralj je kasnije u (Minas Morgulu)[minas_itil] izazvao Earnura na dvoboj. Earnur je prihvatio izazov, odjahao u grad i više se nikada nije vratio. Kako nije ostavio naslednika, presto je ostao prazan, a Gondorom su vladali Namesnici.",
+    "warnings": [
+      "Opis se oslanja na Dodatke Gospodara prstenova. Otac Earnil II nije upisan kao lik, pa je \"father\" ostao prazan, a godine su namerno izostavljene."
     ]
   }
 ]
